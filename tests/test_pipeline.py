@@ -161,3 +161,30 @@ def test_v3_request_and_tag_stripping():
     words = [{"text": "[dramatically]", "start": 0, "end": 0.1}, {"text": "Toh", "start": 0.2, "end": 0.4},
              {"text": "sun.", "start": 0.4, "end": 0.7}]
     assert [w["text"] for w in voices._strip_tags(words)] == ["Toh", "sun."]
+
+
+# ---------- added: numbers, Hindi-script voice lines, speed ----------
+
+from pipeline.numbers import speak  # noqa: E402
+
+
+def test_numbers_spoken_the_hinglish_way():
+    assert speak("February 2026 mein") == "February twenty-twenty-six mein"
+    assert speak("2005 mein") == "two-thousand-five mein"
+    assert speak("phone 2% pe") == "phone two-percent pe"
+    assert speak("83 dollar ka") == "eighty-three dollar ka"
+    assert speak("100 raatein, 100 kahaniyan.") == "sau raatein, sau kahaniyan."
+    assert speak("Woh Episode 21 mein.") == "Woh Episode twenty-one mein."
+
+
+def test_voice_line_must_match_word_for_word():
+    data = json.loads(EP1.read_text())
+    data["scenes"][0]["lines"][0]["voice"] = "बहुत छोटा"
+    _, problems = validate(data)
+    assert any("word for word" in p for p in problems)
+
+
+def test_spread_keeps_caption_words():
+    words = [{"text": "क", "start": 1.0, "end": 1.5}, {"text": "ख", "start": 1.6, "end": 2.0}]
+    out = voices._spread(["Toh", "sun", "zara"], words)
+    assert [w["text"] for w in out] == ["Toh", "sun", "zara"] and out[0]["start"] == 1.0 and out[-1]["end"] <= 2.0

@@ -24,6 +24,8 @@ aliases:
   Kaplan: Kap-lan
   Bengaluru: Benga-loo-ru
   Tokyo: Toh-kyo
+  AI: A-I
+  TV: T-V
 
 # Capitalised words that need no alias (so the review page does not flag them).
 known:

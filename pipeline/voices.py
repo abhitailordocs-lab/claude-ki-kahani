@@ -16,6 +16,7 @@ import requests
 
 from .common import VIDEO, build_dir, ep_dir, load_config, read_json, require_env, write_json
 from . import sound
+from .numbers import speak as spoken_numbers
 from .pronounce import for_voice
 from .schema import tts_text, validate
 
@@ -127,19 +128,37 @@ def _elevenlabs(text: str, speaker: str, emotion: str, cfg: dict, out: Path,
     raise SystemExit(last)
 
 
-def _trim(path: Path, words: list[dict]) -> list[dict]:
-    """Cut the dead air before the first word and after the last one, so pauses come only from the timeline."""
+def _trim(path: Path, words: list[dict], tempo: float = 1.0) -> list[dict]:
+    """Cut the dead air before the first word and after the last one (so pauses come only from the timeline),
+    and change the character's speaking speed without changing their pitch."""
     if not words:
         return words
     head = max(0.0, words[0]["start"] - 0.04)
     end = words[-1]["end"] + 0.12
-    if head < 0.03 and end >= _duration(path) - 0.05:
+    if head < 0.03 and end >= _duration(path) - 0.05 and abs(tempo - 1) < 0.005:
         return words
     tmp = path.with_suffix(".trim.mp3")
+    af = ["-af", f"atempo={tempo:.3f}"] if abs(tempo - 1) >= 0.005 else []
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ss", f"{head:.3f}", "-to", f"{end:.3f}",
-                    "-c:a", "libmp3lame", "-q:a", "2", str(tmp)], check=True)
+                    *af, "-c:a", "libmp3lame", "-q:a", "2", str(tmp)], check=True)
     tmp.replace(path)
-    return [{"text": w["text"], "start": round(w["start"] - head, 3), "end": round(w["end"] - head, 3)} for w in words]
+    return [{"text": w["text"], "start": round((w["start"] - head) / tempo, 3),
+             "end": round((w["end"] - head) / tempo, 3)} for w in words]
+
+
+def _spread(shown: list[str], words: list[dict]) -> list[dict]:
+    """Caption words differ from what was voiced (a Hindi-script voice line): spread the caption words over the
+    spoken time, in proportion to their length."""
+    if not words or not shown:
+        return words
+    t0, t1 = words[0]["start"], words[-1]["end"]
+    total = sum(len(w) + 1 for w in shown)
+    out, t = [], t0
+    for w in shown:
+        d = (t1 - t0) * (len(w) + 1) / total
+        out.append({"text": w, "start": round(t, 3), "end": round(t + d * 0.92, 3)})
+        t += d
+    return out
 
 
 def gap_before(prev, cur, cfg: dict) -> float:
@@ -203,7 +222,9 @@ def run(ep: int, mock: bool = False) -> dict:
         elif k > 0:
             t += gap_before(flat[k - 1][2], ln, cfg)
         spoken = tts_text(ln.text)          # what captions show
-        voiced = for_voice(spoken)          # what the voice engine reads (pronunciation fixes)
+        # what the voice engine reads: the line's own voice version if it has one (Hindi words in Hindi script),
+        # with numbers written out as words and pronunciation fixes applied
+        voiced = for_voice(spoken_numbers(tts_text(ln.voice) if ln.voice else spoken))
         path = lines_dir / f"{k:03d}_{ln.speaker}.mp3"
         if mock:
             words = _mock(voiced, path)
@@ -212,11 +233,13 @@ def run(ep: int, mock: bool = False) -> dict:
                 ok = 0 <= j < len(flat) and flat[j][2].speaker == ln.speaker
                 return for_voice(tts_text(flat[j][2].text)) if ok else ""
             words = _elevenlabs(voiced, ln.speaker, ln.emotion, cfg, path, ctx(k - 1), ctx(k + 1))
-            words = _trim(path, words)
+            words = _trim(path, words, cfg["voices"]["cast"][ln.speaker].get("tempo", 1.0))
         shown = spoken.split()
         if len(words) == len(shown):        # captions keep the real spelling
             for w, real in zip(words, shown):
                 w["text"] = real
+        else:
+            words = _spread(shown, words)
         dur = _duration(path)
         abs_words = [{"text": w["text"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)} for w in words]
         pops = []

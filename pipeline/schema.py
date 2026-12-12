@@ -46,6 +46,7 @@ class Line(BaseModel):
     text: str = Field(min_length=1)
     pop: list[Pop] = []
     pause_before: Optional[float] = Field(default=None, ge=0, le=3)  # seconds; leave out for automatic
+    voice: Optional[str] = None  # how the voice should read the line (Hindi words in Hindi script); captions use text
 
 
 class NameCard(BaseModel):
@@ -126,6 +127,9 @@ def validate(data: dict) -> tuple[Script | None, list[str]]:
             problems.append(f"scene {s.id}: name_card.line is out of range")
         for i, ln in enumerate(s.lines):
             words += len(ln.text.split())
+            if ln.voice and len(ln.voice.split()) != len(ln.text.split()):
+                problems.append(f"scene {s.id} line {i}: voice has {len(ln.voice.split())} words but text has "
+                                f"{len(ln.text.split())}; keep them word for word")
             if ln.emotion.lower() not in EMOTIONS:
                 problems.append(f"scene {s.id} line {i}: emotion '{ln.emotion}' is not one of {', '.join(EMOTIONS)}")
             tokens = {_norm(w) for w in ln.text.split()}

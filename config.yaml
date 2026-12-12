@@ -34,10 +34,11 @@ voices:
   # Voice Library alternatives (need a paid ElevenLabs plan for API use):
   #   dadi wSMP2ehaozb5I36yi8vg (Dulari Didi), bunty 983MWEFpvTx7pRXpZTVF (Shubham Aware),
   #   dadaji xZp4zaaBzoWhWxxrcAij (Danish Khan - Expressive Old Voice)
+  # tempo = speaking speed after voicing (1.1 = 10% faster), pitch stays the same
   cast:
-    dadi:   { voice_id: "eXk2BZpyxJpeg8IuA4jV", stability: 0.55, similarity_boost: 0.8, style: 0.35, v3_stability: 0.5 }
-    bunty:  { voice_id: "kPb5iDzV4TeylFA58QyT", stability: 0.40, similarity_boost: 0.8, style: 0.55, v3_stability: 0.0 }
-    dadaji: { voice_id: "5lePJl7NPOHNA6GWqETP", stability: 0.60, similarity_boost: 0.8, style: 0.30, v3_stability: 0.5 }
+    dadi:   { voice_id: "eXk2BZpyxJpeg8IuA4jV", stability: 0.55, similarity_boost: 0.8, style: 0.35, v3_stability: 0.5, tempo: 1.1 }
+    bunty:  { voice_id: "kPb5iDzV4TeylFA58QyT", stability: 0.40, similarity_boost: 0.8, style: 0.55, v3_stability: 0.0, tempo: 1.0 }
+    dadaji: { voice_id: "5lePJl7NPOHNA6GWqETP", stability: 0.60, similarity_boost: 0.8, style: 0.30, v3_stability: 0.5, tempo: 1.0 }
   gap_between_lines: 0.25    # default pause between two speakers; quick replies, cut-ins and dramatic beats adjust it
   gap_between_scenes: 1.0    # pause between scenes (the whoosh plays here)
 

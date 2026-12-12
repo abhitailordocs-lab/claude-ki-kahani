@@ -24,6 +24,8 @@ Never add, print or commit any API key. Never push to `main` except the re-check
 4. **Write the script** to `episodes/epNNN/script.json`, same format as Episode 1, following `style_guide.md`:
    900 to 1,100 spoken words, Hinglish, Dadi tells the story, Bunty interrupts, Dadaji one punchline,
    each line's `emotion` from the Delivery list in the style guide and pauses only where needed,
+   a word-for-word `voice` version of every line (Hindi words in Devanagari, English words in English,
+   numbers as digits; see "Pronunciation and pace" in the style guide),
    pop words in CAPS with an icon each (pick icon names from `ICON_SHORTLIST` in `pipeline/schema.py`),
    exactly 2 scenes with `"short": true`, real people only on name cards and never with invented dialogue,
    every source listed. Use only facts from your research file.

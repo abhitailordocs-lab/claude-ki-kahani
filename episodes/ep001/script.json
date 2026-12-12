@@ -46,7 +46,8 @@
               "word": "assignment",
               "icon": "NotebookPen"
             }
-          ]
+          ],
+          "voice": "दादी, phone 2% पे है और कल assignment submit करना है। बस, Claude से लिखवा लेता हूँ।"
         },
         {
           "speaker": "dadi",
@@ -57,7 +58,8 @@
               "word": "kahani",
               "icon": "BookOpen"
             }
-          ]
+          ],
+          "voice": "हम्म। जिस Claude से रोज़ काम करवाता है... उसकी कहानी पता है?"
         },
         {
           "speaker": "bunty",
@@ -68,14 +70,16 @@
               "word": "app",
               "icon": "Smartphone"
             }
-          ]
+          ],
+          "voice": "दादी, वो एक app है। App की क्या कहानी?"
         },
         {
           "speaker": "dadi",
           "emotion": "dramatic",
           "text": "Toh sun... Ek samay ki baat hai.",
           "pop": [],
-          "pause_before": 0.5
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
         }
       ]
     },
@@ -102,13 +106,15 @@
               "word": "claude",
               "icon": "Baby"
             }
-          ]
+          ],
+          "voice": "2022 की गर्मियाँ थीं। America में एक छोटी सी company ने एक बच्चा बनाया। नाम रखा Claude. बच्चा तैयार था... बात करना सीख चुका था।"
         },
         {
           "speaker": "bunty",
           "emotion": "curious",
           "text": "Toh duniya ko dikhaya?",
-          "pop": []
+          "pop": [],
+          "voice": "तो दुनिया को दिखाया?"
         },
         {
           "speaker": "dadi",
@@ -119,7 +125,8 @@
               "word": "chhupa",
               "icon": "EyeOff"
             }
-          ]
+          ],
+          "voice": "नहीं। छुपा के रखा।"
         },
         {
           "speaker": "bunty",
@@ -130,7 +137,8 @@
               "word": "nazar",
               "icon": "Eye"
             }
-          ]
+          ],
+          "voice": "क्यों? नज़र लग जाती?"
         },
         {
           "speaker": "dadi",
@@ -141,13 +149,15 @@
               "word": "race",
               "icon": "Flag"
             }
-          ]
+          ],
+          "voice": "उससे भी बड़ी चीज़ का डर था। उन्हें लगता था कि अगर उन्होंने पहले दिखाया, तो बाकी सब भी अपने बच्चे जल्दी जल्दी बाज़ार में उतारेंगे। एक race शुरू हो जाएगी, और safety का ध्यान कोई नहीं रखेगा।"
         },
         {
           "speaker": "bunty",
           "emotion": "suspicious",
           "text": "Dadi... yeh aap bana rahi ho na?",
-          "pop": []
+          "pop": [],
+          "voice": "दादी... ये आप बना रही हो ना?"
         },
         {
           "speaker": "dadi",
@@ -158,19 +168,22 @@
               "word": "podcast",
               "icon": "Mic"
             }
-          ]
+          ],
+          "voice": "बिल्कुल नहीं। ये बात company के CEO, Dario Amodei, ने खुद 2026 में एक Indian podcast पे बताई। Nikhil Kamath के podcast पे।"
         },
         {
           "speaker": "bunty",
           "emotion": "excited",
           "text": "Arre! Matlab Indian podcast pe international raaz khula?",
-          "pop": []
+          "pop": [],
+          "voice": "अरे! मतलब Indian podcast पे international राज़ खुला?"
         },
         {
           "speaker": "dadi",
           "emotion": "smug",
           "text": "Haan. Ghar ki baat, ghar ke podcast pe.",
-          "pop": []
+          "pop": [],
+          "voice": "हाँ। घर की बात, घर के podcast पे।"
         }
       ]
     },
@@ -202,13 +215,15 @@
               "word": "safe",
               "icon": "ShieldCheck"
             }
-          ]
+          ],
+          "voice": "इस बच्चे के माँ-बाप पहले एक दूसरी company में काम करते थे, OpenAI में। वहाँ के कुछ लोग मानते थे कि AI जितना ताकतवर बनेगा, उतना ही ज़रूरी है उसको safe बनाना।"
         },
         {
           "speaker": "bunty",
           "emotion": "joking",
           "text": "Matlab helmet pehen ke bike chalao. Samajh gaya.",
-          "pop": []
+          "pop": [],
+          "voice": "मतलब helmet पहन के bike चलाओ। समझ गया।"
         },
         {
           "speaker": "dadi",
@@ -219,13 +234,15 @@
               "word": "anthropic",
               "icon": "Sprout"
             }
-          ]
+          ],
+          "voice": "तो 2021 में सात लोग अलग हो गए और अपनी company बनाई। Anthropic. उनमें दो भाई-बहन भी थे, Dario और Daniela Amodei."
         },
         {
           "speaker": "bunty",
           "emotion": "shocked",
           "text": "Bhai-behen ne milke company banayi? Hum dono toh remote ke liye ladte hain.",
-          "pop": []
+          "pop": [],
+          "voice": "भाई-बहन ने मिलके company बनाई? हम दोनों तो remote के लिए लड़ते हैं।"
         },
         {
           "speaker": "dadi",
@@ -236,13 +253,15 @@
               "word": "tv",
               "icon": "Tv"
             }
-          ]
+          ],
+          "voice": "इसीलिए तुम TV देखते हो, और वो AI बनाते हैं।"
         },
         {
           "speaker": "dadaji",
           "emotion": "sleepy",
           "text": "Remote... mere paas hai.",
-          "pop": []
+          "pop": [],
+          "voice": "Remote... मेरे पास है।"
         }
       ]
     },
@@ -266,13 +285,15 @@
               "word": "chatgpt",
               "icon": "MessageSquare"
             }
-          ]
+          ],
+          "voice": "फिर November 2022 में, एक दूसरी company ने अपना chatbot दुनिया के सामने रख दिया। ChatGPT. और जिस race का डर था,"
         },
         {
           "speaker": "bunty",
           "emotion": "serious",
           "text": "woh shuru ho gayi.",
-          "pop": []
+          "pop": [],
+          "voice": "वो शुरू हो गई।"
         },
         {
           "speaker": "dadi",
@@ -283,13 +304,15 @@
               "word": "claude",
               "icon": "PartyPopper"
             }
-          ]
+          ],
+          "voice": "हाँ। तो March 2023 में हमारा Claude भी दुनिया के सामने आया। देर से आया, पर एक ख़ास चीज़ के साथ।"
         },
         {
           "speaker": "bunty",
           "emotion": "curious",
           "text": "Kaunsi khaas cheez?",
-          "pop": []
+          "pop": [],
+          "voice": "कौनसी ख़ास चीज़?"
         },
         {
           "speaker": "dadi",
@@ -300,7 +323,8 @@
               "word": "samvidhan",
               "icon": "ScrollText"
             }
-          ]
+          ],
+          "voice": "उसको एक लिखे हुए संविधान से सिखाया गया था। कुछ उसूल। मदद करो, सच बोलो, नुकसान मत करो। कैसे? वो Episode 21 में।"
         }
       ]
     },
@@ -332,13 +356,15 @@
               "word": "opus",
               "icon": "Piano"
             }
-          ]
+          ],
+          "voice": "2024 में Claude के तीन भाई आए। Haiku, Sonnet और Opus."
         },
         {
           "speaker": "bunty",
           "emotion": "confused",
           "text": "Kavita ke naam pe AI?",
-          "pop": []
+          "pop": [],
+          "voice": "कविता के नाम पे AI?"
         },
         {
           "speaker": "dadi",
@@ -349,7 +375,8 @@
               "word": "kettle",
               "icon": "Coffee"
             }
-          ]
+          ],
+          "voice": "हाँ। समझ ले चाय जैसा... Haiku cutting, Sonnet regular, Opus पूरी kettle."
         },
         {
           "speaker": "dadi",
@@ -364,7 +391,8 @@
               "word": "agent",
               "icon": "Bot"
             }
-          ]
+          ],
+          "voice": "फिर Claude ने code लिखना सीखा, और programmers का favourite बन गया। फिर खुद से काम करना सीखा, एक agent की तरह।"
         },
         {
           "speaker": "dadi",
@@ -375,13 +403,15 @@
               "word": "bengaluru",
               "icon": "MapPin"
             }
-          ]
+          ],
+          "voice": "और February 2026 में, वो Bengaluru आया। Tokyo के बाद Asia में Anthropic का दूसरा office. क्योंकि Claude use करने में India दुनिया में दूसरे number पर था।"
         },
         {
           "speaker": "bunty",
           "emotion": "laughing",
           "text": "Matlab Claude bhi ab Silk Board signal pe phansta hai.",
-          "pop": []
+          "pop": [],
+          "voice": "मतलब Claude भी अब Silk Board signal पे फँसता है।"
         },
         {
           "speaker": "dadi",
@@ -393,7 +423,8 @@
               "icon": "Lock"
             }
           ],
-          "pause_before": 0.7
+          "pause_before": 0.7,
+          "voice": "April 2026 में उन्होंने एक ऐसा model बनाया जो इतना ताकतवर था कि उसको public को दिया ही नहीं गया। सिर्फ़ चुनी हुई companies को, software की सुरक्षा के लिए।"
         },
         {
           "speaker": "dadi",
@@ -408,19 +439,22 @@
               "word": "ipo",
               "icon": "Landmark"
             }
-          ]
+          ],
+          "voice": "और November 2026 में, Anthropic share बाज़ार में उतरी। 83 dollar का एक share. इतिहास का सबसे बड़ा IPO."
         },
         {
           "speaker": "bunty",
           "emotion": "shocked",
           "text": "Jo bachcha chhupa ke rakha gaya tha,",
-          "pop": []
+          "pop": [],
+          "voice": "जो बच्चा छुपा के रखा गया था,"
         },
         {
           "speaker": "dadi",
           "emotion": "warm",
           "text": "aaj duniya ki sabse badi kahaniyon mein se ek hai.",
-          "pop": []
+          "pop": [],
+          "voice": "आज दुनिया की सबसे बड़ी कहानियों में से एक है।"
         }
       ]
     },
@@ -444,13 +478,15 @@
               "word": "claude",
               "icon": "BadgeQuestionMark"
             }
-          ]
+          ],
+          "voice": "अब एक सवाल। इस बच्चे का नाम Claude ही क्यों रखा?"
         },
         {
           "speaker": "bunty",
           "emotion": "joking",
           "text": "Kyunki French naam cool lagte hain?",
-          "pop": []
+          "pop": [],
+          "voice": "क्योंकि French नाम cool लगते हैं?"
         },
         {
           "speaker": "dadi",
@@ -461,7 +497,8 @@
               "word": "scientist",
               "icon": "FlaskConical"
             }
-          ]
+          ],
+          "voice": "कहा जाता है कि नाम एक महान scientist के नाम पर रखा गया। कौन था वो? Comment में लिखो। जवाब Episode 2 में।"
         }
       ]
     },
@@ -480,7 +517,8 @@
           "speaker": "bunty",
           "emotion": "eager",
           "text": "Dadi, kal agla chapter?",
-          "pop": []
+          "pop": [],
+          "voice": "दादी, कल अगला chapter?"
         },
         {
           "speaker": "dadi",
@@ -491,7 +529,8 @@
               "word": "100",
               "icon": "Moon"
             }
-          ]
+          ],
+          "voice": "कल से शुरू करेंगे। बिल्कुल शुरुआत से। 100 रातें, 100 कहानियाँ।"
         },
         {
           "speaker": "bunty",
@@ -502,7 +541,8 @@
               "word": "light",
               "icon": "Lightbulb"
             }
-          ]
+          ],
+          "voice": "Light आ गई! अब assignment Claude से।"
         },
         {
           "speaker": "dadi",
@@ -514,7 +554,8 @@
               "icon": "Brain"
             }
           ],
-          "pause_before": 0.6
+          "pause_before": 0.6,
+          "voice": "पहले अपने दिमाग से लिख। Claude को भी तैयार होने में सालों लगे थे।"
         }
       ]
     }

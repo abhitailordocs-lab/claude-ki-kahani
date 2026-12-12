@@ -44,6 +44,17 @@ Target 900 to 1,100 spoken words in total.
   - `"pause_before": 0.5` to 1.0 on a line only for a big reveal or a punchline that needs a beat.
   - Everything else flows on its own: quick replies are snappy, dramatic lines get a longer silence after them.
 
+## Pronunciation and pace
+
+- Give every line a `voice` version: the same words, word for word (same number of words), with Hindi
+  words written in Hindi script (Devanagari) and English words left in English. The voice reads this;
+  captions show `text`. Example: text "Toh sun... Ek samay ki baat hai." → voice "तो सुन... एक समय की बात है।"
+- Keep numbers as digits in both. The pipeline speaks years the Hinglish way ("twenty twenty-six"),
+  money and percentages in English ("eighty-three dollar"), and everyday counts in Hindi ("sau raatein").
+- Dadi speaks a little faster than a slow storyteller (her speed is set in config.yaml); keep her lines short
+  and lively rather than long and solemn. Save the slow, dramatic delivery for one or two big moments.
+- New names or brand words the voices may get wrong go in `pronunciation.yaml`.
+
 ## Facts (non-negotiable)
 
 - Use only facts from the research pack. Every date, number and name must be in it.

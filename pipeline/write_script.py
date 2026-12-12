@@ -40,6 +40,7 @@ Return ONLY a JSON object in a ```json block with this shape:
       "music": "auto|tanpura|flashback|montage|tension|quiz|none (auto picks from setting and era)",
       "lines": [{{"speaker": "dadi|bunty|dadaji", "emotion": "one emotion from the style guide's Delivery list",
                  "text": "spoken Hinglish line, pop words in CAPS",
+                 "voice": "the same words word for word, Hindi words in Devanagari, English words in English",
                  "pause_before": "(optional, 0.5 to 1.0 seconds, only for a big reveal or punchline)",
                  "pop": [{{"word": "the CAPS word in lowercase", "icon": "an icon name from the list"}}]}}]
     }}
