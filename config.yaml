@@ -28,11 +28,14 @@ voices:
   provider: "elevenlabs"
   model_id: "eleven_multilingual_v2"
   output_format: "mp3_44100_128"
-  # Paste the ElevenLabs voice IDs you pick for each character.
+  # ElevenLabs voice library picks (swap any ID to change a voice):
+  #   dadi   = "Dulari Didi - Gentle Old Aunty Character"   (backup: ZthnDvLLxYzM9qeFVSJe "Kahani G - Motherly Calm")
+  #   bunty  = "Shubham Aware - Confident Hinglish Voice"   (backup: YF0CvjsauRzUFoAlUH8w "Reyaansh - Joyful")
+  #   dadaji = "Danish Khan - Expressive Old Voice"         (backup: PboFIQ6kckfADmG3UQYF "Sanjay - Mature Hindi Storyteller")
   cast:
-    dadi:   { voice_id: "", stability: 0.55, similarity_boost: 0.8, style: 0.35 }
-    bunty:  { voice_id: "", stability: 0.40, similarity_boost: 0.8, style: 0.55 }
-    dadaji: { voice_id: "", stability: 0.60, similarity_boost: 0.8, style: 0.30 }
+    dadi:   { voice_id: "wSMP2ehaozb5I36yi8vg", stability: 0.55, similarity_boost: 0.8, style: 0.35 }
+    bunty:  { voice_id: "983MWEFpvTx7pRXpZTVF", stability: 0.40, similarity_boost: 0.8, style: 0.55 }
+    dadaji: { voice_id: "xZp4zaaBzoWhWxxrcAij", stability: 0.60, similarity_boost: 0.8, style: 0.30 }
   gap_between_lines: 0.35    # seconds of silence between two lines
   gap_between_scenes: 0.9    # seconds of silence between scenes
 
