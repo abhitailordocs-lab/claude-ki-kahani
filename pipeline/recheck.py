@@ -51,11 +51,16 @@ def run(ep: int) -> dict:
                cfg["claude"]["research_model"],
                web_search={"type": cfg["claude"]["web_search_tool"], "name": "web_search",
                            "max_uses": cfg["claude"]["max_searches"]})
-    result = extract_json(text)
-    result["checked_on"] = today_ist().isoformat()
+    return save(ep, extract_json(text))
+
+
+def save(ep: int, result: dict) -> dict:
+    """Store a re-check result (from the API or from a scheduled Claude session) and its readable page."""
+    result.setdefault("checked_on", today_ist().isoformat())
+    result.setdefault("issues", [])
     write_json(ep_dir(ep) / "recheck.json", result)
     (ep_dir(ep) / "recheck.md").write_text(to_markdown(ep, result), encoding="utf-8")
-    set_status(ep, rechecked=result["checked_on"], recheck_issues=len(result.get("issues", [])))
+    set_status(ep, rechecked=result["checked_on"], recheck_issues=len(result["issues"]))
     return result
 
 

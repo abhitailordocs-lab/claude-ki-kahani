@@ -1,0 +1,51 @@
+# When the morning run pushes a draft/epN branch, open the review pull request and tell your phone.
+name: Open review pull request
+
+on:
+  push:
+    branches: ["draft/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+env:
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+jobs:
+  pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Open or update the pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BR="${GITHUB_REF_NAME}"
+          EP=$(echo "$BR" | grep -oE '[0-9]+$')
+          DIR=$(printf "episodes/ep%03d" "$EP")
+          TITLE="Episode $EP script: $(python -c "import json;print(json.load(open('$DIR/script.json'))['title'])")"
+          python -m pipeline.run review "$EP" > /dev/null
+          gh label create script-review --color 0e8a16 --force >/dev/null 2>&1 || true
+          URL=$(gh pr list --head "$BR" --json url -q '.[0].url')
+          if [ -z "$URL" ]; then
+            URL=$(gh pr create --base main --head "$BR" --title "$TITLE" --body-file "$DIR/review.md" --label script-review)
+          else
+            gh pr edit "$URL" --body-file "$DIR/review.md"
+          fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "title=$TITLE" >> "$GITHUB_OUTPUT"
+      - name: Tell your phone
+        run: |
+          python -m pipeline.run notify "${{ steps.pr.outputs.title }} is ready for review. Merge to approve. ${{ steps.pr.outputs.url }}"
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python -m pipeline.run notify --urgent "Opening the review pull request failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

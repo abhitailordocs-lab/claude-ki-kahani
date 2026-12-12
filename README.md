@@ -7,7 +7,7 @@ This project makes those episodes almost entirely on its own.
 
 | When | What runs | Who |
 | --- | --- | --- |
-| 06:00 IST | Claude researches the next episode on the web (dated facts with sources) and drafts the script in Dadi's style | automatic |
+| 05:31 IST | A scheduled Claude task (on your Claude plan, no API credits) researches the next episode on the web and drafts the script in Dadi's style; see `tasks/morning_run.md` | automatic |
 | 06:15 IST | A **pull request** appears on GitHub with the readable script, facts to double-check, new names to listen for, and sources. Your phone gets a message with the link | automatic |
 | 06:15 IST | Approved episodes airing in the next 2 days get their facts re-checked on the web. If anything changed, a GitHub issue opens and your phone gets an urgent alert | automatic |
 | Your time, ~20 min | Read it on your phone. Fix a joke or a fact in `script.json` if needed. **Merge** = approved | **you** |
@@ -36,8 +36,9 @@ tests/                 offline tests (no keys needed)
 
 1. **GitHub:** create a private repository and push this folder to it. In the repository go to
    Settings → Actions → General and tick **Allow GitHub Actions to create and approve pull requests**.
-2. **Claude API key:** create one at console.anthropic.com. Add it as the secret `ANTHROPIC_API_KEY`
-   (Settings → Secrets and variables → Actions).
+2. **Claude:** nothing to set up. Drafting and fact-checking run as a scheduled Claude task on your Claude plan.
+   (Optional: to use the Claude API instead, add `ANTHROPIC_API_KEY` and re-enable the schedule in
+   `.github/workflows/daily-draft.yml`.)
 3. **ElevenLabs:** add your API key as `ELEVENLABS_API_KEY`. In the ElevenLabs Voice Library, pick (or design)
    three Indian voices: an older woman for Dadi, a young man for Bunty, an older man for Dadaji. Paste their
    voice IDs into `config.yaml` under `voices.cast`.

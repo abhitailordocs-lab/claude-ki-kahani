@@ -1,11 +1,12 @@
-# Every morning at 06:00 India time:
-#  1. research and draft the next episode, then open a pull request for you to review (merge = approve)
-#  2. re-check the facts of approved episodes airing in the next 2 days; open an issue and alert you if anything changed
-name: Daily draft and fact check
+# OPTIONAL path that uses the Claude API (needs the ANTHROPIC_API_KEY secret and API credits).
+# By default the daily drafting and fact-checking run as a scheduled Claude task instead
+# (see tasks/morning_run.md), so this workflow only runs when you start it by hand.
+# To switch back to the API: add the secret and restore the schedule below.
+#   schedule:
+#     - cron: "30 0 * * *"   # 00:30 UTC = 06:00 IST
+name: Draft and fact check with the Claude API (manual)
 
 on:
-  schedule:
-    - cron: "30 0 * * *"   # 00:30 UTC = 06:00 IST
   workflow_dispatch:
     inputs:
       episode:

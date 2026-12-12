@@ -1,0 +1,41 @@
+# When re-check results land on main, open an issue for any episode with fact problems and alert your phone.
+name: Fact alert
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/recheck.json"]
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Open issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create fact-alert --color d73a4a --force >/dev/null 2>&1 || true
+          for F in $(git diff --name-only HEAD~1 HEAD | grep -E 'episodes/ep[0-9]{3}/recheck.json'); do
+            N=$(python -c "import json;print(len(json.load(open('$F')).get('issues',[])))")
+            EP=$(echo "$F" | grep -oE 'ep[0-9]{3}' | grep -oE '[0-9]+' | sed 's/^0*//')
+            if [ "$N" -gt 0 ]; then
+              gh issue create --title "Fact alert: Episode $EP" --body-file "$(dirname $F)/recheck.md" --label fact-alert
+              python -m pipeline.run notify --urgent "Episode $EP has $N fact issue(s) before it airs. Fix the script from the GitHub issue."
+            fi
+          done

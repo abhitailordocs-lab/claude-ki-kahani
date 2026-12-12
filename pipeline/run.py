@@ -23,12 +23,25 @@ from .common import ep_dir, load_config, load_roadmap, publish_datetime, read_js
 from .schema import validate
 
 
+def drafted_branches() -> set[int]:
+    """Episodes that already have a draft/epN branch on GitHub (waiting for review)."""
+    import re
+    import subprocess
+    try:
+        out = subprocess.run(["git", "ls-remote", "--heads", "origin", "draft/*"],
+                             capture_output=True, text=True, timeout=60).stdout
+    except Exception:
+        return set()
+    return {int(m) for m in re.findall(r"refs/heads/draft/ep0*(\d+)", out)}
+
+
 def next_episode() -> int | None:
     cfg = load_config()
     window = cfg["schedule"]["draft_window_days"]
+    waiting = drafted_branches()
     for row in load_roadmap():
         ep = row["ep"]
-        if (ep_dir(ep) / "script.json").exists():
+        if (ep_dir(ep) / "script.json").exists() or ep in waiting:
             continue
         if publish_datetime(ep, cfg).date() - today_ist() <= dt.timedelta(days=window):
             return ep
@@ -53,6 +66,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("report")
     sub.add_parser("recheck").add_argument("ep", type=int)
     sub.add_parser("recheck-due")
+    sub.add_parser("due-for-recheck")
+    sub.add_parser("recheck-save").add_argument("ep", type=int)
     n = sub.add_parser("notify")
     n.add_argument("message")
     n.add_argument("--urgent", action="store_true")
@@ -96,6 +111,13 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "recheck":
         res = recheck.run(a.ep)
         print((ep_dir(a.ep) / "recheck.md").read_text(encoding="utf-8"))
+        return 0
+    if a.cmd == "due-for-recheck":
+        print(json.dumps(recheck.due()))
+        return 0
+    if a.cmd == "recheck-save":
+        res = recheck.save(a.ep, read_json(ep_dir(a.ep) / "recheck.json"))
+        print(f"Episode {a.ep}: {len(res.get('issues', []))} issue(s)")
         return 0
     if a.cmd == "recheck-due":
         flagged = []
