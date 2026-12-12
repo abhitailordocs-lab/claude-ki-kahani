@@ -1,0 +1,102 @@
+# Runs when an approved script lands on main (you merged its pull request):
+# voices -> video -> Shorts -> thumbnail -> scheduled upload to YouTube.
+name: Produce episode
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/script.json"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode number to produce"
+        required: true
+      upload:
+        description: "Upload to YouTube"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+env:
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+concurrency:
+  group: produce
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core
+      - run: pip install -r requirements.txt
+      - run: npm ci && npx remotion browser ensure
+        working-directory: video
+
+      - name: Which episodes were approved
+        id: eps
+        run: |
+          if [ -n "${{ github.event.inputs.episode }}" ]; then
+            EPS="${{ github.event.inputs.episode }}"
+          else
+            EPS=$(git diff --name-only HEAD~1 HEAD | grep -oE 'episodes/ep[0-9]{3}/script.json' | grep -oE '[0-9]{3}' | sed 's/^0*//' | sort -n | tr '\n' ' ')
+          fi
+          echo "list=$EPS" >> "$GITHUB_OUTPUT"
+          echo "Episodes: $EPS"
+
+      - name: Voices, video, Shorts, thumbnail, upload
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          for EP in ${{ steps.eps.outputs.list }}; do
+            if [ "${{ github.event.inputs.upload }}" = "false" ]; then
+              python -m pipeline.run produce "$EP" --no-upload
+              python -m pipeline.run notify "Episode $EP is rendered (not uploaded). Download it from the run's artifacts."
+            else
+              python -m pipeline.run produce "$EP"
+              python -m pipeline.run notify "Episode $EP is uploaded and scheduled. Watch it once in YouTube Studio: https://studio.youtube.com"
+            fi
+          done
+
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python -m pipeline.run notify --urgent "Producing episode(s) ${{ steps.eps.outputs.list }} failed. Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Keep the finished files for 30 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: episodes-${{ github.run_id }}
+          path: |
+            episodes/*/build/*.mp4
+            episodes/*/build/*.png
+            episodes/*/build/*.srt
+            episodes/*/build/timeline.json
+          retention-days: 30
+
+      - name: Save status
+        if: always()
+        run: |
+          git config user.name "kahani-bot"
+          git config user.email "kahani-bot@users.noreply.github.com"
+          git add episodes/*/status.json || true
+          git commit -m "Episode status update [skip ci]" || echo "nothing to save"
+          git push || true

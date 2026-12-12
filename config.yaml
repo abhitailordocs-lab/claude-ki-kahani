@@ -1,0 +1,44 @@
+# Claude Ki Kahani: pipeline settings.
+# Secrets never go in this file. They come from environment variables
+# (or GitHub Actions secrets): ANTHROPIC_API_KEY, ELEVENLABS_API_KEY,
+# YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+
+channel:
+  name: "Claude Ki Kahani"
+  disclaimer: "Unofficial, educational fan series. Not affiliated with Anthropic, OpenAI or Google."
+  playlist_id: ""            # fill in after you create the playlist on YouTube
+  default_language: "hi"
+  category_id: "27"          # YouTube category 27 = Education
+  tags: ["Claude", "Anthropic", "AI", "Hindi", "Hinglish", "AI history", "Claude Ki Kahani"]
+
+schedule:
+  start_date: "2027-01-01"   # Episode 1 goes live on this date
+  publish_time_ist: "19:00"  # every episode goes live at this time, India time
+  draft_window_days: 10      # the daily job drafts the next missing episode once it is due within this many days
+  recheck_days_before: 2     # re-check an approved script's facts this many days before it airs
+
+claude:
+  research_model: "claude-opus-5-5"
+  script_model: "claude-opus-5-5"
+  report_model: "claude-sonnet-5-5"
+  web_search_tool: "web_search_20250305"
+  max_searches: 12
+
+voices:
+  provider: "elevenlabs"
+  model_id: "eleven_multilingual_v2"
+  output_format: "mp3_44100_128"
+  # Paste the ElevenLabs voice IDs you pick for each character.
+  cast:
+    dadi:   { voice_id: "", stability: 0.55, similarity_boost: 0.8, style: 0.35 }
+    bunty:  { voice_id: "", stability: 0.40, similarity_boost: 0.8, style: 0.55 }
+    dadaji: { voice_id: "", stability: 0.60, similarity_boost: 0.8, style: 0.30 }
+  gap_between_lines: 0.35    # seconds of silence between two lines
+  gap_between_scenes: 0.9    # seconds of silence between scenes
+
+video:
+  fps: 30
+  width: 1920
+  height: 1080
+  shorts_per_episode: 2
+  music: true               # music beds and sound effects under the voices

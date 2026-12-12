@@ -1,0 +1,119 @@
+# Every morning at 06:00 India time:
+#  1. research and draft the next episode, then open a pull request for you to review (merge = approve)
+#  2. re-check the facts of approved episodes airing in the next 2 days; open an issue and alert you if anything changed
+name: Daily draft and fact check
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 00:30 UTC = 06:00 IST
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Draft this episode number (leave empty for the next one due)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+env:
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Pick the episode
+        id: pick
+        run: |
+          EP="${{ github.event.inputs.episode }}"
+          if [ -z "$EP" ]; then EP=$(python -m pipeline.run next); fi
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"
+          if [ -z "$EP" ]; then echo "Nothing is due for drafting today."; fi
+
+      - name: Research and write the script
+        if: steps.pick.outputs.ep != ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m pipeline.run draft ${{ steps.pick.outputs.ep }}
+
+      - name: Name the pull request
+        if: steps.pick.outputs.ep != ''
+        id: names
+        run: |
+          EP=${{ steps.pick.outputs.ep }}
+          P=$(printf "episodes/ep%03d" "$EP")
+          echo "dir=$P" >> "$GITHUB_OUTPUT"
+          echo "title=Episode $EP script: $(python -c "import json;print(json.load(open('$P/script.json'))['title'])")" >> "$GITHUB_OUTPUT"
+
+      - name: Open the review pull request
+        if: steps.pick.outputs.ep != ''
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: draft/ep${{ steps.pick.outputs.ep }}
+          title: ${{ steps.names.outputs.title }}
+          body-path: ${{ steps.names.outputs.dir }}/review.md
+          commit-message: "Draft ${{ steps.names.outputs.title }}"
+          add-paths: ${{ steps.names.outputs.dir }}/*
+          labels: script-review
+
+      - name: Tell your phone
+        if: steps.pick.outputs.ep != ''
+        run: |
+          python -m pipeline.run notify "${{ steps.names.outputs.title }} is ready for review. Merge to approve. ${{ steps.pr.outputs.pull-request-url }}"
+
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python -m pipeline.run notify --urgent "Daily draft failed. Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+  fact-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Re-check episodes airing soon
+        id: check
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: echo "flagged=$(python -m pipeline.run recheck-due | tail -1)" >> "$GITHUB_OUTPUT"
+
+      - name: Open an issue for each flagged episode
+        if: steps.check.outputs.flagged != '[]'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for EP in $(echo '${{ steps.check.outputs.flagged }}' | tr -d '[],'); do
+            F=$(printf "episodes/ep%03d/recheck.md" "$EP")
+            gh label create fact-alert --color d73a4a --force >/dev/null 2>&1 || true
+            gh issue create --title "Fact alert: Episode $EP" --body-file "$F" --label fact-alert
+          done
+
+      - name: Save the re-check results
+        run: |
+          git config user.name "kahani-bot"
+          git config user.email "kahani-bot@users.noreply.github.com"
+          git add episodes/*/recheck.* episodes/*/status.json || true
+          git commit -m "Fact re-check results [skip ci]" || echo "nothing new"
+          git push || true
+
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python -m pipeline.run notify --urgent "Fact re-check failed. Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

@@ -1,0 +1,520 @@
+{
+  "episode": 1,
+  "title": "Woh bachcha jise chhupa ke rakha",
+  "youtube_title": "Claude ko 2022 mein chhupa ke kyun rakha gaya? | Claude Ki Kahani Ep 1",
+  "description_hook": "Dadi ki kahani: 2022 mein Claude taiyaar tha, phir bhi duniya se chhupa ke rakha gaya. Kyun? Aur woh chhupa hua bachcha aaj itihaas ke sabse bade IPO tak kaise pahuncha? 100 raatein, 100 sachchi kahaniyan.",
+  "sources": [
+    {
+      "title": "Dario Amodei on Nikhil Kamath's WTF podcast (TechNewsday report, Feb 2026)",
+      "url": "https://technewsday.com/amodei-says-anthropic-had-claude-before-chatgpt/"
+    },
+    {
+      "title": "Anthropic opens Bengaluru office (Anthropic, Feb 2026)",
+      "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india"
+    },
+    {
+      "title": "Expanding our global operations to India (Anthropic, Oct 2025)",
+      "url": "https://www.anthropic.com/news/expanding-global-operations-to-india"
+    },
+    {
+      "title": "Project Glasswing (Anthropic, Apr 2026)",
+      "url": "https://www.anthropic.com/project/glasswing"
+    },
+    {
+      "title": "Anthropic prices initial public offering (Anthropic, Nov 2026)",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "worried",
+          "text": "Dadi, phone 2% pe hai aur kal ASSIGNMENT submit karna hai. Bas Claude se likhwa leta hoon.",
+          "pop": [
+            {
+              "word": "assignment",
+              "icon": "NotebookPen"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Jis Claude se roz kaam karwata hai, uski KAHANI pata hai?",
+          "pop": [
+            {
+              "word": "kahani",
+              "icon": "BookOpen"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Dadi, woh ek APP hai. App ki kya kahani?",
+          "pop": [
+            {
+              "word": "app",
+              "icon": "Smartphone"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun. Ek samay ki baat hai.",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "kahani",
+      "era": "2022",
+      "setting": "lab",
+      "chhotu": "baby",
+      "camera": "push",
+      "title_card": "2022",
+      "name_card": {
+        "text": "Dario Amodei, CEO, Anthropic | Source: WTF podcast, Feb 2026",
+        "line": 6
+      },
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "2022 ki garmiyan thi. America mein ek chhoti si company ne ek bachcha banaya. Naam rakha CLAUDE. Bachcha taiyaar tha, baat karna seekh chuka tha.",
+          "pop": [
+            {
+              "word": "claude",
+              "icon": "Baby"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh duniya ko dikhaya?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Nahi. CHHUPA ke rakha.",
+          "pop": [
+            {
+              "word": "chhupa",
+              "icon": "EyeOff"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Kyun? NAZAR lag jaati?",
+          "pop": [
+            {
+              "word": "nazar",
+              "icon": "Eye"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Usse bhi badi cheez ka darr tha. Unhe lagta tha ki agar unhone pehle dikhaya, toh baaki sab bhi apne bachche jaldi jaldi bazaar mein utaarenge. Ek RACE shuru ho jaayegi, aur safety ka dhyaan koi nahi rakhega.",
+          "pop": [
+            {
+              "word": "race",
+              "icon": "Flag"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "suspicious",
+          "text": "Dadi, yeh aap bana rahi ho na?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Bilkul nahi. Yeh baat company ke CEO, Dario Amodei, ne khud 2026 mein ek Indian PODCAST pe batayi. Nikhil Kamath ke podcast pe.",
+          "pop": [
+            {
+              "word": "podcast",
+              "icon": "Mic"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Arre! Matlab Indian podcast pe international raaz khula?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Haan. Ghar ki baat, ghar ke podcast pe.",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "exit",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2021",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Is bachche ke maa-baap pehle ek doosri company mein kaam karte the, OPENAI mein. Wahan ke kuch log maante the ki AI jitna TAAKATWAR banega, utna hi zaroori hai usko SAFE banana.",
+          "pop": [
+            {
+              "word": "openai",
+              "icon": "Building"
+            },
+            {
+              "word": "taakatwar",
+              "icon": "Zap"
+            },
+            {
+              "word": "safe",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Helmet pehen ke bike chalao. Samajh gaya.",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Toh 2021 mein saat log alag ho gaye aur apni company banayi. ANTHROPIC. Unmein do bhai-behen bhi the, Dario aur Daniela Amodei.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sprout"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Bhai-behen ne milke company banayi? Hum dono toh remote ke liye ladte hain.",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Isiliye tum TV dekhte ho, aur woh AI banate hain.",
+          "pop": [
+            {
+              "word": "tv",
+              "icon": "Tv"
+            }
+          ]
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Remote mere paas hai.",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2023",
+      "setting": "city",
+      "chhotu": "kid",
+      "camera": "push",
+      "title_card": "2022 to 2023",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Phir November 2022 mein, ek doosri company ne apna chatbot duniya ke saamne rakh diya. CHATGPT. Aur jis race ka darr tha,",
+          "pop": [
+            {
+              "word": "chatgpt",
+              "icon": "MessageSquare"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "serious",
+          "text": "woh shuru ho gayi.",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Haan. Toh March 2023 mein humara Claude bhi duniya ke saamne aaya. Der se aaya, par ek khaas cheez ke saath.",
+          "pop": [
+            {
+              "word": "claude",
+              "icon": "PartyPopper"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kaunsi khaas cheez?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Usko ek likhe hue SAMVIDHAN se sikhaaya gaya tha. Kuch usool. Madad karo, sach bolo, nuksaan mat karo. Kaise? Woh Episode 21 mein.",
+          "pop": [
+            {
+              "word": "samvidhan",
+              "icon": "ScrollText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2026",
+      "setting": "montage",
+      "chhotu": "adult",
+      "camera": "push",
+      "title_card": "2024 to 2026",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "2024 mein Claude ke teen bhai aaye. HAIKU, SONNET aur OPUS.",
+          "pop": [
+            {
+              "word": "haiku",
+              "icon": "Feather"
+            },
+            {
+              "word": "sonnet",
+              "icon": "BookOpen"
+            },
+            {
+              "word": "opus",
+              "icon": "Piano"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Kavita ke naam pe AI?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Haan. Samajh le chai jaisa. Haiku cutting, Sonnet regular, Opus poori KETTLE.",
+          "pop": [
+            {
+              "word": "kettle",
+              "icon": "Coffee"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Phir Claude ne CODE likhna seekha, aur programmers ka favourite ban gaya. Phir khud se kaam karna seekha, ek AGENT ki tarah.",
+          "pop": [
+            {
+              "word": "code",
+              "icon": "Code"
+            },
+            {
+              "word": "agent",
+              "icon": "Bot"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Aur February 2026 mein, woh BENGALURU aaya. Tokyo ke baad Asia mein Anthropic ka doosra office. Kyunki Claude use karne mein India duniya mein doosre number par tha.",
+          "pop": [
+            {
+              "word": "bengaluru",
+              "icon": "MapPin"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Matlab Claude bhi ab Silk Board signal pe phansta hai.",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "April 2026 mein unhone ek aisa model banaya jo itna taakatwar tha ki usko PUBLIC ko diya hi nahi gaya. Sirf chuni hui companies ko, software ki suraksha ke liye.",
+          "pop": [
+            {
+              "word": "public",
+              "icon": "Lock"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Aur November 2026 mein, Anthropic SHARE BAZAAR mein utri. 83 dollar ka ek share. Itihaas ka sabse bada IPO.",
+          "pop": [
+            {
+              "word": "share",
+              "icon": "TrendingUp"
+            },
+            {
+              "word": "ipo",
+              "icon": "Landmark"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Jo bachcha chhupa ke rakha gaya tha,",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "aaj duniya ki sabse badi kahaniyon mein se ek hai.",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab ek sawaal. Is bachche ka naam CLAUDE hi kyun rakha?",
+          "pop": [
+            {
+              "word": "claude",
+              "icon": "BadgeQuestionMark"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Kyunki French naam cool lagte hain?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Kaha jaata hai ki naam ek mahaan SCIENTIST ke naam par rakha gaya. Kaun tha woh? Comment mein likho. Jawab Episode 2 mein.",
+          "pop": [
+            {
+              "word": "scientist",
+              "icon": "FlaskConical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Dadi, kal agla chapter?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Kal se shuru karenge. Bilkul shuruaat se. 100 raatein, 100 kahaniyan.",
+          "pop": [
+            {
+              "word": "100",
+              "icon": "Moon"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Light aa gayi! Ab assignment Claude se.",
+          "pop": [
+            {
+              "word": "light",
+              "icon": "Lightbulb"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Pehle apne DIMAAG se likh. Claude ko bhi taiyaar hone mein saalon lage the.",
+          "pop": [
+            {
+              "word": "dimaag",
+              "icon": "Brain"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumbnail_text": "CHHUPA KE RAKHA?"
+}

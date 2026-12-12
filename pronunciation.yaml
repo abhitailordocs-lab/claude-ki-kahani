@@ -1,0 +1,35 @@
+# How the voices should say tricky words. Left: the word as written in scripts and captions.
+# Right: a spelling the voice engine says correctly. Keep the right side ONE word (use hyphens, no spaces),
+# so captions still line up word by word. Add a line whenever a voice gets a word wrong.
+aliases:
+  Claude: Klawd
+  Claude's: Klawd's
+  Anthropic: An-thro-pik
+  Amodei: Aa-mo-day
+  Daniela: Da-nyela
+  Dario: Daa-rio
+  OpenAI: Open-AI
+  ChatGPT: Chat-G-P-T
+  GPT-3: G-P-T-three
+  Haiku: Hai-ku
+  Opus: Oh-pus
+  Mythos: Mith-os
+  Glasswing: Glass-wing
+  Nasdaq: Naz-dak
+  IPO: I-P-O
+  MCP: M-C-P
+  CEO: C-E-O
+  Kamath: Kaa-math
+  Shannon: Shan-non
+  Kaplan: Kap-lan
+  Bengaluru: Benga-loo-ru
+  Tokyo: Toh-kyo
+
+# Capitalised words that need no alias (so the review page does not flag them).
+known:
+  [Dadi, Dadaji, Bunty, Chhotu, America, India, Indian, Asia, February, March, April, May, June, July,
+   November, December, January, August, September, October, Episode, Comment, Silk, Board, French, AI, TV,
+   Haan, Nahi, Arre, Kal, Toh, Matlab, Bilkul, Phir, Aur, Ab, Pehle, Light, Usse, Ghar, Kyun, Kaunsi,
+   Kaise, Kyunki, Samajh, Helmet, Bhai-behen, Isiliye, Jis, Jo, Kaha, Is, Yeh, Woh, Sirf, Tech, Podcast,
+   Sonnet, Share, Bazaar, Remote, Nikhil, Agent, Code, Safe, Public, App, Assignment, Kahani, Samvidhan,
+   Kettle, Race, Nazar, Chhupa, Taakatwar, Scientist, Dimaag]

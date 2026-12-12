@@ -1,0 +1,40 @@
+export type Word = {text: string; start: number; end: number};
+export type Pop = {word: string; icon: string; start: number};
+export type Speaker = 'dadi' | 'bunty' | 'dadaji';
+export type Line = {
+  scene: number;
+  index: number;
+  speaker: Speaker;
+  emotion: string;
+  text: string;
+  start: number;
+  end: number;
+  words: Word[];
+  pop: Pop[];
+};
+export type Scene = {
+  id: string;
+  segment: string;
+  era: string;
+  setting: string;
+  chhotu: 'none' | 'baby' | 'kid' | 'teen' | 'adult';
+  camera: 'push' | 'pan' | 'static';
+  title_card: string;
+  name_card: null | {text: string; start: number; end: number};
+  short: boolean;
+  start: number;
+  end: number;
+};
+export type Timeline = {
+  episode: number;
+  title: string;
+  thumbnail_text: string;
+  fps: number;
+  duration: number;
+  audio: string;
+  mock?: boolean;
+  scenes: Scene[];
+  lines: Line[];
+};
+export type EpisodeProps = {timeline: Timeline};
+export type ShortProps = {timeline: Timeline; from: number; to: number};

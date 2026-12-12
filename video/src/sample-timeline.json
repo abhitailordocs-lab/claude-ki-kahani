@@ -1,0 +1,3560 @@
+{
+  "episode": 1,
+  "title": "Woh bachcha jise chhupa ke rakha",
+  "thumbnail_text": "CHHUPA KE RAKHA?",
+  "fps": 30,
+  "duration": 284.697,
+  "audio": "ep001/episode.mp3",
+  "mock": true,
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "start": 0.0,
+      "end": 21.744
+    },
+    {
+      "id": "s2",
+      "segment": "kahani",
+      "era": "2022",
+      "setting": "lab",
+      "chhotu": "baby",
+      "camera": "push",
+      "title_card": "2022",
+      "name_card": {
+        "text": "Dario Amodei, CEO, Anthropic | Source: WTF podcast, Feb 2026",
+        "start": 63.373,
+        "end": 76.61
+      },
+      "short": true,
+      "start": 21.744,
+      "end": 83.593
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "exit",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2021",
+      "name_card": null,
+      "short": false,
+      "start": 83.593,
+      "end": 128.587
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2023",
+      "setting": "city",
+      "chhotu": "kid",
+      "camera": "push",
+      "title_card": "2022 to 2023",
+      "name_card": null,
+      "short": false,
+      "start": 128.587,
+      "end": 165.212
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2026",
+      "setting": "montage",
+      "chhotu": "adult",
+      "camera": "push",
+      "title_card": "2024 to 2026",
+      "name_card": null,
+      "short": true,
+      "start": 165.212,
+      "end": 243.241
+    },
+    {
+      "id": "s6",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "start": 243.241,
+      "end": 263.518
+    },
+    {
+      "id": "s7",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "start": 263.518,
+      "end": 284.697
+    }
+  ],
+  "lines": [
+    {
+      "scene": 0,
+      "index": 0,
+      "speaker": "bunty",
+      "emotion": "worried",
+      "text": "Dadi, phone 2% pe hai aur kal Assignment submit karna hai. Bas Claude se likhwa leta hoon.",
+      "start": 0.6,
+      "end": 8.384,
+      "words": [
+        {
+          "text": "Dadi,",
+          "start": 0.75,
+          "end": 1.13
+        },
+        {
+          "text": "phone",
+          "start": 1.18,
+          "end": 1.625
+        },
+        {
+          "text": "2%",
+          "start": 1.675,
+          "end": 1.86
+        },
+        {
+          "text": "pe",
+          "start": 1.91,
+          "end": 2.16
+        },
+        {
+          "text": "hai",
+          "start": 2.21,
+          "end": 2.525
+        },
+        {
+          "text": "aur",
+          "start": 2.575,
+          "end": 2.89
+        },
+        {
+          "text": "kal",
+          "start": 2.94,
+          "end": 3.255
+        },
+        {
+          "text": "Assignment",
+          "start": 3.305,
+          "end": 4.075
+        },
+        {
+          "text": "submit",
+          "start": 4.125,
+          "end": 4.635
+        },
+        {
+          "text": "karna",
+          "start": 4.685,
+          "end": 5.13
+        },
+        {
+          "text": "hai.",
+          "start": 5.18,
+          "end": 5.495
+        },
+        {
+          "text": "Bas",
+          "start": 5.545,
+          "end": 5.86
+        },
+        {
+          "text": "Claude",
+          "start": 5.91,
+          "end": 6.42
+        },
+        {
+          "text": "se",
+          "start": 6.47,
+          "end": 6.72
+        },
+        {
+          "text": "likhwa",
+          "start": 6.77,
+          "end": 7.28
+        },
+        {
+          "text": "leta",
+          "start": 7.33,
+          "end": 7.71
+        },
+        {
+          "text": "hoon.",
+          "start": 7.76,
+          "end": 8.14
+        }
+      ],
+      "pop": [
+        {
+          "word": "assignment",
+          "icon": "NotebookPen",
+          "start": 3.305
+        }
+      ]
+    },
+    {
+      "scene": 0,
+      "index": 1,
+      "speaker": "dadi",
+      "emotion": "calm",
+      "text": "Jis Claude se roz kaam karwata hai, uski Kahani pata hai?",
+      "start": 8.734,
+      "end": 13.881,
+      "words": [
+        {
+          "text": "Jis",
+          "start": 8.884,
+          "end": 9.199
+        },
+        {
+          "text": "Claude",
+          "start": 9.249,
+          "end": 9.759
+        },
+        {
+          "text": "se",
+          "start": 9.809,
+          "end": 10.059
+        },
+        {
+          "text": "roz",
+          "start": 10.109,
+          "end": 10.424
+        },
+        {
+          "text": "kaam",
+          "start": 10.474,
+          "end": 10.854
+        },
+        {
+          "text": "karwata",
+          "start": 10.904,
+          "end": 11.479
+        },
+        {
+          "text": "hai,",
+          "start": 11.529,
+          "end": 11.844
+        },
+        {
+          "text": "uski",
+          "start": 11.894,
+          "end": 12.274
+        },
+        {
+          "text": "Kahani",
+          "start": 12.324,
+          "end": 12.834
+        },
+        {
+          "text": "pata",
+          "start": 12.884,
+          "end": 13.264
+        },
+        {
+          "text": "hai?",
+          "start": 13.314,
+          "end": 13.629
+        }
+      ],
+      "pop": [
+        {
+          "word": "kahani",
+          "icon": "BookOpen",
+          "start": 12.324
+        }
+      ]
+    },
+    {
+      "scene": 0,
+      "index": 2,
+      "speaker": "bunty",
+      "emotion": "confused",
+      "text": "Dadi, woh ek APP hai. App ki kya kahani?",
+      "start": 14.231,
+      "end": 17.992,
+      "words": [
+        {
+          "text": "Dadi,",
+          "start": 14.381,
+          "end": 14.761
+        },
+        {
+          "text": "woh",
+          "start": 14.811,
+          "end": 15.126
+        },
+        {
+          "text": "ek",
+          "start": 15.176,
+          "end": 15.426
+        },
+        {
+          "text": "APP",
+          "start": 15.476,
+          "end": 15.791
+        },
+        {
+          "text": "hai.",
+          "start": 15.841,
+          "end": 16.156
+        },
+        {
+          "text": "App",
+          "start": 16.206,
+          "end": 16.521
+        },
+        {
+          "text": "ki",
+          "start": 16.571,
+          "end": 16.821
+        },
+        {
+          "text": "kya",
+          "start": 16.871,
+          "end": 17.186
+        },
+        {
+          "text": "kahani?",
+          "start": 17.236,
+          "end": 17.746
+        }
+      ],
+      "pop": [
+        {
+          "word": "app",
+          "icon": "Smartphone",
+          "start": 15.476
+        }
+      ]
+    },
+    {
+      "scene": 0,
+      "index": 3,
+      "speaker": "dadi",
+      "emotion": "dramatic",
+      "text": "Toh sun. Ek samay ki baat hai.",
+      "start": 18.342,
+      "end": 21.294,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 18.492,
+          "end": 18.807
+        },
+        {
+          "text": "sun.",
+          "start": 18.857,
+          "end": 19.172
+        },
+        {
+          "text": "Ek",
+          "start": 19.222,
+          "end": 19.472
+        },
+        {
+          "text": "samay",
+          "start": 19.522,
+          "end": 19.967
+        },
+        {
+          "text": "ki",
+          "start": 20.017,
+          "end": 20.267
+        },
+        {
+          "text": "baat",
+          "start": 20.317,
+          "end": 20.697
+        },
+        {
+          "text": "hai.",
+          "start": 20.747,
+          "end": 21.062
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 1,
+      "index": 0,
+      "speaker": "dadi",
+      "emotion": "dramatic",
+      "text": "2022 ki garmiyan thi. America mein ek chhoti si company ne ek bachcha banaya. Naam rakha Claude. Bachcha taiyaar tha, baat karna seekh chuka tha.",
+      "start": 22.194,
+      "end": 34.315,
+      "words": [
+        {
+          "text": "2022",
+          "start": 22.344,
+          "end": 22.724
+        },
+        {
+          "text": "ki",
+          "start": 22.774,
+          "end": 23.024
+        },
+        {
+          "text": "garmiyan",
+          "start": 23.074,
+          "end": 23.714
+        },
+        {
+          "text": "thi.",
+          "start": 23.764,
+          "end": 24.079
+        },
+        {
+          "text": "America",
+          "start": 24.129,
+          "end": 24.704
+        },
+        {
+          "text": "mein",
+          "start": 24.754,
+          "end": 25.134
+        },
+        {
+          "text": "ek",
+          "start": 25.184,
+          "end": 25.434
+        },
+        {
+          "text": "chhoti",
+          "start": 25.484,
+          "end": 25.994
+        },
+        {
+          "text": "si",
+          "start": 26.044,
+          "end": 26.294
+        },
+        {
+          "text": "company",
+          "start": 26.344,
+          "end": 26.919
+        },
+        {
+          "text": "ne",
+          "start": 26.969,
+          "end": 27.219
+        },
+        {
+          "text": "ek",
+          "start": 27.269,
+          "end": 27.519
+        },
+        {
+          "text": "bachcha",
+          "start": 27.569,
+          "end": 28.144
+        },
+        {
+          "text": "banaya.",
+          "start": 28.194,
+          "end": 28.704
+        },
+        {
+          "text": "Naam",
+          "start": 28.754,
+          "end": 29.134
+        },
+        {
+          "text": "rakha",
+          "start": 29.184,
+          "end": 29.629
+        },
+        {
+          "text": "Claude.",
+          "start": 29.679,
+          "end": 30.189
+        },
+        {
+          "text": "Bachcha",
+          "start": 30.239,
+          "end": 30.814
+        },
+        {
+          "text": "taiyaar",
+          "start": 30.864,
+          "end": 31.439
+        },
+        {
+          "text": "tha,",
+          "start": 31.489,
+          "end": 31.804
+        },
+        {
+          "text": "baat",
+          "start": 31.854,
+          "end": 32.234
+        },
+        {
+          "text": "karna",
+          "start": 32.284,
+          "end": 32.729
+        },
+        {
+          "text": "seekh",
+          "start": 32.779,
+          "end": 33.224
+        },
+        {
+          "text": "chuka",
+          "start": 33.274,
+          "end": 33.719
+        },
+        {
+          "text": "tha.",
+          "start": 33.769,
+          "end": 34.084
+        }
+      ],
+      "pop": [
+        {
+          "word": "claude",
+          "icon": "Baby",
+          "start": 29.679
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "index": 1,
+      "speaker": "bunty",
+      "emotion": "curious",
+      "text": "Toh duniya ko dikhaya?",
+      "start": 34.665,
+      "end": 36.859,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 34.815,
+          "end": 35.13
+        },
+        {
+          "text": "duniya",
+          "start": 35.18,
+          "end": 35.69
+        },
+        {
+          "text": "ko",
+          "start": 35.74,
+          "end": 35.99
+        },
+        {
+          "text": "dikhaya?",
+          "start": 36.04,
+          "end": 36.615
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 1,
+      "index": 2,
+      "speaker": "dadi",
+      "emotion": "serious",
+      "text": "Nahi. Chhupa ke rakha.",
+      "start": 37.209,
+      "end": 39.325,
+      "words": [
+        {
+          "text": "Nahi.",
+          "start": 37.359,
+          "end": 37.739
+        },
+        {
+          "text": "Chhupa",
+          "start": 37.789,
+          "end": 38.299
+        },
+        {
+          "text": "ke",
+          "start": 38.349,
+          "end": 38.599
+        },
+        {
+          "text": "rakha.",
+          "start": 38.649,
+          "end": 39.094
+        }
+      ],
+      "pop": [
+        {
+          "word": "chhupa",
+          "icon": "EyeOff",
+          "start": 37.789
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "index": 3,
+      "speaker": "bunty",
+      "emotion": "joking",
+      "text": "Kyun? Nazar lag jaati?",
+      "start": 39.675,
+      "end": 41.791,
+      "words": [
+        {
+          "text": "Kyun?",
+          "start": 39.825,
+          "end": 40.205
+        },
+        {
+          "text": "Nazar",
+          "start": 40.255,
+          "end": 40.7
+        },
+        {
+          "text": "lag",
+          "start": 40.75,
+          "end": 41.065
+        },
+        {
+          "text": "jaati?",
+          "start": 41.115,
+          "end": 41.56
+        }
+      ],
+      "pop": [
+        {
+          "word": "nazar",
+          "icon": "Eye",
+          "start": 40.255
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "index": 4,
+      "speaker": "dadi",
+      "emotion": "serious",
+      "text": "Usse bhi badi cheez ka darr tha. Unhe lagta tha ki agar unhone pehle dikhaya, toh baaki sab bhi apne bachche jaldi jaldi bazaar mein utaarenge. Ek Race shuru ho jaayegi, aur safety ka dhyaan koi nahi rakhega.",
+      "start": 42.141,
+      "end": 59.721,
+      "words": [
+        {
+          "text": "Usse",
+          "start": 42.291,
+          "end": 42.671
+        },
+        {
+          "text": "bhi",
+          "start": 42.721,
+          "end": 43.036
+        },
+        {
+          "text": "badi",
+          "start": 43.086,
+          "end": 43.466
+        },
+        {
+          "text": "cheez",
+          "start": 43.516,
+          "end": 43.961
+        },
+        {
+          "text": "ka",
+          "start": 44.011,
+          "end": 44.261
+        },
+        {
+          "text": "darr",
+          "start": 44.311,
+          "end": 44.691
+        },
+        {
+          "text": "tha.",
+          "start": 44.741,
+          "end": 45.056
+        },
+        {
+          "text": "Unhe",
+          "start": 45.106,
+          "end": 45.486
+        },
+        {
+          "text": "lagta",
+          "start": 45.536,
+          "end": 45.981
+        },
+        {
+          "text": "tha",
+          "start": 46.031,
+          "end": 46.346
+        },
+        {
+          "text": "ki",
+          "start": 46.396,
+          "end": 46.646
+        },
+        {
+          "text": "agar",
+          "start": 46.696,
+          "end": 47.076
+        },
+        {
+          "text": "unhone",
+          "start": 47.126,
+          "end": 47.636
+        },
+        {
+          "text": "pehle",
+          "start": 47.686,
+          "end": 48.131
+        },
+        {
+          "text": "dikhaya,",
+          "start": 48.181,
+          "end": 48.756
+        },
+        {
+          "text": "toh",
+          "start": 48.806,
+          "end": 49.121
+        },
+        {
+          "text": "baaki",
+          "start": 49.171,
+          "end": 49.616
+        },
+        {
+          "text": "sab",
+          "start": 49.666,
+          "end": 49.981
+        },
+        {
+          "text": "bhi",
+          "start": 50.031,
+          "end": 50.346
+        },
+        {
+          "text": "apne",
+          "start": 50.396,
+          "end": 50.776
+        },
+        {
+          "text": "bachche",
+          "start": 50.826,
+          "end": 51.401
+        },
+        {
+          "text": "jaldi",
+          "start": 51.451,
+          "end": 51.896
+        },
+        {
+          "text": "jaldi",
+          "start": 51.946,
+          "end": 52.391
+        },
+        {
+          "text": "bazaar",
+          "start": 52.441,
+          "end": 52.951
+        },
+        {
+          "text": "mein",
+          "start": 53.001,
+          "end": 53.381
+        },
+        {
+          "text": "utaarenge.",
+          "start": 53.431,
+          "end": 54.136
+        },
+        {
+          "text": "Ek",
+          "start": 54.186,
+          "end": 54.436
+        },
+        {
+          "text": "Race",
+          "start": 54.486,
+          "end": 54.866
+        },
+        {
+          "text": "shuru",
+          "start": 54.916,
+          "end": 55.361
+        },
+        {
+          "text": "ho",
+          "start": 55.411,
+          "end": 55.661
+        },
+        {
+          "text": "jaayegi,",
+          "start": 55.711,
+          "end": 56.286
+        },
+        {
+          "text": "aur",
+          "start": 56.336,
+          "end": 56.651
+        },
+        {
+          "text": "safety",
+          "start": 56.701,
+          "end": 57.211
+        },
+        {
+          "text": "ka",
+          "start": 57.261,
+          "end": 57.511
+        },
+        {
+          "text": "dhyaan",
+          "start": 57.561,
+          "end": 58.071
+        },
+        {
+          "text": "koi",
+          "start": 58.121,
+          "end": 58.436
+        },
+        {
+          "text": "nahi",
+          "start": 58.486,
+          "end": 58.866
+        },
+        {
+          "text": "rakhega.",
+          "start": 58.916,
+          "end": 59.491
+        }
+      ],
+      "pop": [
+        {
+          "word": "race",
+          "icon": "Flag",
+          "start": 54.486
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "index": 5,
+      "speaker": "bunty",
+      "emotion": "suspicious",
+      "text": "Dadi, yeh aap bana rahi ho na?",
+      "start": 60.071,
+      "end": 63.023,
+      "words": [
+        {
+          "text": "Dadi,",
+          "start": 60.221,
+          "end": 60.601
+        },
+        {
+          "text": "yeh",
+          "start": 60.651,
+          "end": 60.966
+        },
+        {
+          "text": "aap",
+          "start": 61.016,
+          "end": 61.331
+        },
+        {
+          "text": "bana",
+          "start": 61.381,
+          "end": 61.761
+        },
+        {
+          "text": "rahi",
+          "start": 61.811,
+          "end": 62.191
+        },
+        {
+          "text": "ho",
+          "start": 62.241,
+          "end": 62.491
+        },
+        {
+          "text": "na?",
+          "start": 62.541,
+          "end": 62.791
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 1,
+      "index": 6,
+      "speaker": "dadi",
+      "emotion": "proud",
+      "text": "Bilkul nahi. Yeh baat company ke CEO, Dario Amodei, ne khud 2026 mein ek Indian Podcast pe batayi. Nikhil Kamath ke podcast pe.",
+      "start": 63.373,
+      "end": 74.11,
+      "words": [
+        {
+          "text": "Bilkul",
+          "start": 63.523,
+          "end": 64.033
+        },
+        {
+          "text": "nahi.",
+          "start": 64.083,
+          "end": 64.463
+        },
+        {
+          "text": "Yeh",
+          "start": 64.513,
+          "end": 64.828
+        },
+        {
+          "text": "baat",
+          "start": 64.878,
+          "end": 65.258
+        },
+        {
+          "text": "company",
+          "start": 65.308,
+          "end": 65.883
+        },
+        {
+          "text": "ke",
+          "start": 65.933,
+          "end": 66.183
+        },
+        {
+          "text": "CEO,",
+          "start": 66.233,
+          "end": 66.548
+        },
+        {
+          "text": "Dario",
+          "start": 66.598,
+          "end": 67.043
+        },
+        {
+          "text": "Amodei,",
+          "start": 67.093,
+          "end": 67.603
+        },
+        {
+          "text": "ne",
+          "start": 67.653,
+          "end": 67.903
+        },
+        {
+          "text": "khud",
+          "start": 67.953,
+          "end": 68.333
+        },
+        {
+          "text": "2026",
+          "start": 68.383,
+          "end": 68.763
+        },
+        {
+          "text": "mein",
+          "start": 68.813,
+          "end": 69.193
+        },
+        {
+          "text": "ek",
+          "start": 69.243,
+          "end": 69.493
+        },
+        {
+          "text": "Indian",
+          "start": 69.543,
+          "end": 70.053
+        },
+        {
+          "text": "Podcast",
+          "start": 70.103,
+          "end": 70.678
+        },
+        {
+          "text": "pe",
+          "start": 70.728,
+          "end": 70.978
+        },
+        {
+          "text": "batayi.",
+          "start": 71.028,
+          "end": 71.538
+        },
+        {
+          "text": "Nikhil",
+          "start": 71.588,
+          "end": 72.098
+        },
+        {
+          "text": "Kamath",
+          "start": 72.148,
+          "end": 72.658
+        },
+        {
+          "text": "ke",
+          "start": 72.708,
+          "end": 72.958
+        },
+        {
+          "text": "podcast",
+          "start": 73.008,
+          "end": 73.583
+        },
+        {
+          "text": "pe.",
+          "start": 73.633,
+          "end": 73.883
+        }
+      ],
+      "pop": [
+        {
+          "word": "podcast",
+          "icon": "Mic",
+          "start": 70.103
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "index": 7,
+      "speaker": "bunty",
+      "emotion": "excited",
+      "text": "Arre! Matlab Indian podcast pe international raaz khula?",
+      "start": 74.46,
+      "end": 79.214,
+      "words": [
+        {
+          "text": "Arre!",
+          "start": 74.61,
+          "end": 74.99
+        },
+        {
+          "text": "Matlab",
+          "start": 75.04,
+          "end": 75.55
+        },
+        {
+          "text": "Indian",
+          "start": 75.6,
+          "end": 76.11
+        },
+        {
+          "text": "podcast",
+          "start": 76.16,
+          "end": 76.735
+        },
+        {
+          "text": "pe",
+          "start": 76.785,
+          "end": 77.035
+        },
+        {
+          "text": "international",
+          "start": 77.085,
+          "end": 78.05
+        },
+        {
+          "text": "raaz",
+          "start": 78.1,
+          "end": 78.48
+        },
+        {
+          "text": "khula?",
+          "start": 78.53,
+          "end": 78.975
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 1,
+      "index": 8,
+      "speaker": "dadi",
+      "emotion": "smug",
+      "text": "Haan. Ghar ki baat, ghar ke podcast pe.",
+      "start": 79.564,
+      "end": 83.143,
+      "words": [
+        {
+          "text": "Haan.",
+          "start": 79.714,
+          "end": 80.094
+        },
+        {
+          "text": "Ghar",
+          "start": 80.144,
+          "end": 80.524
+        },
+        {
+          "text": "ki",
+          "start": 80.574,
+          "end": 80.824
+        },
+        {
+          "text": "baat,",
+          "start": 80.874,
+          "end": 81.254
+        },
+        {
+          "text": "ghar",
+          "start": 81.304,
+          "end": 81.684
+        },
+        {
+          "text": "ke",
+          "start": 81.734,
+          "end": 81.984
+        },
+        {
+          "text": "podcast",
+          "start": 82.034,
+          "end": 82.609
+        },
+        {
+          "text": "pe.",
+          "start": 82.659,
+          "end": 82.909
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 2,
+      "index": 0,
+      "speaker": "dadi",
+      "emotion": "calm",
+      "text": "Is bachche ke maa-baap pehle ek doosri company mein kaam karte the, Openai mein. Wahan ke kuch log maante the ki AI jitna Taakatwar banega, utna hi zaroori hai usko Safe banana.",
+      "start": 84.043,
+      "end": 98.985,
+      "words": [
+        {
+          "text": "Is",
+          "start": 84.193,
+          "end": 84.443
+        },
+        {
+          "text": "bachche",
+          "start": 84.493,
+          "end": 85.068
+        },
+        {
+          "text": "ke",
+          "start": 85.118,
+          "end": 85.368
+        },
+        {
+          "text": "maa-baap",
+          "start": 85.418,
+          "end": 85.993
+        },
+        {
+          "text": "pehle",
+          "start": 86.043,
+          "end": 86.488
+        },
+        {
+          "text": "ek",
+          "start": 86.538,
+          "end": 86.788
+        },
+        {
+          "text": "doosri",
+          "start": 86.838,
+          "end": 87.348
+        },
+        {
+          "text": "company",
+          "start": 87.398,
+          "end": 87.973
+        },
+        {
+          "text": "mein",
+          "start": 88.023,
+          "end": 88.403
+        },
+        {
+          "text": "kaam",
+          "start": 88.453,
+          "end": 88.833
+        },
+        {
+          "text": "karte",
+          "start": 88.883,
+          "end": 89.328
+        },
+        {
+          "text": "the,",
+          "start": 89.378,
+          "end": 89.693
+        },
+        {
+          "text": "Openai",
+          "start": 89.743,
+          "end": 90.253
+        },
+        {
+          "text": "mein.",
+          "start": 90.303,
+          "end": 90.683
+        },
+        {
+          "text": "Wahan",
+          "start": 90.733,
+          "end": 91.178
+        },
+        {
+          "text": "ke",
+          "start": 91.228,
+          "end": 91.478
+        },
+        {
+          "text": "kuch",
+          "start": 91.528,
+          "end": 91.908
+        },
+        {
+          "text": "log",
+          "start": 91.958,
+          "end": 92.273
+        },
+        {
+          "text": "maante",
+          "start": 92.323,
+          "end": 92.833
+        },
+        {
+          "text": "the",
+          "start": 92.883,
+          "end": 93.198
+        },
+        {
+          "text": "ki",
+          "start": 93.248,
+          "end": 93.498
+        },
+        {
+          "text": "AI",
+          "start": 93.548,
+          "end": 93.798
+        },
+        {
+          "text": "jitna",
+          "start": 93.848,
+          "end": 94.293
+        },
+        {
+          "text": "Taakatwar",
+          "start": 94.343,
+          "end": 95.048
+        },
+        {
+          "text": "banega,",
+          "start": 95.098,
+          "end": 95.608
+        },
+        {
+          "text": "utna",
+          "start": 95.658,
+          "end": 96.038
+        },
+        {
+          "text": "hi",
+          "start": 96.088,
+          "end": 96.338
+        },
+        {
+          "text": "zaroori",
+          "start": 96.388,
+          "end": 96.963
+        },
+        {
+          "text": "hai",
+          "start": 97.013,
+          "end": 97.328
+        },
+        {
+          "text": "usko",
+          "start": 97.378,
+          "end": 97.758
+        },
+        {
+          "text": "Safe",
+          "start": 97.808,
+          "end": 98.188
+        },
+        {
+          "text": "banana.",
+          "start": 98.238,
+          "end": 98.748
+        }
+      ],
+      "pop": [
+        {
+          "word": "openai",
+          "icon": "Building",
+          "start": 89.743
+        },
+        {
+          "word": "taakatwar",
+          "icon": "Zap",
+          "start": 94.343
+        },
+        {
+          "word": "safe",
+          "icon": "ShieldCheck",
+          "start": 97.808
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "index": 1,
+      "speaker": "bunty",
+      "emotion": "joking",
+      "text": "Helmet pehen ke bike chalao. Samajh gaya.",
+      "start": 99.335,
+      "end": 103.018,
+      "words": [
+        {
+          "text": "Helmet",
+          "start": 99.485,
+          "end": 99.995
+        },
+        {
+          "text": "pehen",
+          "start": 100.045,
+          "end": 100.49
+        },
+        {
+          "text": "ke",
+          "start": 100.54,
+          "end": 100.79
+        },
+        {
+          "text": "bike",
+          "start": 100.84,
+          "end": 101.22
+        },
+        {
+          "text": "chalao.",
+          "start": 101.27,
+          "end": 101.78
+        },
+        {
+          "text": "Samajh",
+          "start": 101.83,
+          "end": 102.34
+        },
+        {
+          "text": "gaya.",
+          "start": 102.39,
+          "end": 102.77
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 2,
+      "index": 2,
+      "speaker": "dadi",
+      "emotion": "calm",
+      "text": "Toh 2021 mein saat log alag ho gaye aur apni company banayi. Anthropic. Unmein do bhai-behen bhi the, Dario aur Daniela Amodei.",
+      "start": 103.368,
+      "end": 114.0,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 103.518,
+          "end": 103.833
+        },
+        {
+          "text": "2021",
+          "start": 103.883,
+          "end": 104.263
+        },
+        {
+          "text": "mein",
+          "start": 104.313,
+          "end": 104.693
+        },
+        {
+          "text": "saat",
+          "start": 104.743,
+          "end": 105.123
+        },
+        {
+          "text": "log",
+          "start": 105.173,
+          "end": 105.488
+        },
+        {
+          "text": "alag",
+          "start": 105.538,
+          "end": 105.918
+        },
+        {
+          "text": "ho",
+          "start": 105.968,
+          "end": 106.218
+        },
+        {
+          "text": "gaye",
+          "start": 106.268,
+          "end": 106.648
+        },
+        {
+          "text": "aur",
+          "start": 106.698,
+          "end": 107.013
+        },
+        {
+          "text": "apni",
+          "start": 107.063,
+          "end": 107.443
+        },
+        {
+          "text": "company",
+          "start": 107.493,
+          "end": 108.068
+        },
+        {
+          "text": "banayi.",
+          "start": 108.118,
+          "end": 108.628
+        },
+        {
+          "text": "Anthropic.",
+          "start": 108.678,
+          "end": 109.383
+        },
+        {
+          "text": "Unmein",
+          "start": 109.433,
+          "end": 109.943
+        },
+        {
+          "text": "do",
+          "start": 109.993,
+          "end": 110.243
+        },
+        {
+          "text": "bhai-behen",
+          "start": 110.293,
+          "end": 110.998
+        },
+        {
+          "text": "bhi",
+          "start": 111.048,
+          "end": 111.363
+        },
+        {
+          "text": "the,",
+          "start": 111.413,
+          "end": 111.728
+        },
+        {
+          "text": "Dario",
+          "start": 111.778,
+          "end": 112.223
+        },
+        {
+          "text": "aur",
+          "start": 112.273,
+          "end": 112.588
+        },
+        {
+          "text": "Daniela",
+          "start": 112.638,
+          "end": 113.213
+        },
+        {
+          "text": "Amodei.",
+          "start": 113.263,
+          "end": 113.773
+        }
+      ],
+      "pop": [
+        {
+          "word": "anthropic",
+          "icon": "Sprout",
+          "start": 108.678
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "index": 3,
+      "speaker": "bunty",
+      "emotion": "shocked",
+      "text": "Bhai-behen ne milke company banayi? Hum dono toh remote ke liye ladte hain.",
+      "start": 114.35,
+      "end": 120.802,
+      "words": [
+        {
+          "text": "Bhai-behen",
+          "start": 114.5,
+          "end": 115.205
+        },
+        {
+          "text": "ne",
+          "start": 115.255,
+          "end": 115.505
+        },
+        {
+          "text": "milke",
+          "start": 115.555,
+          "end": 116.0
+        },
+        {
+          "text": "company",
+          "start": 116.05,
+          "end": 116.625
+        },
+        {
+          "text": "banayi?",
+          "start": 116.675,
+          "end": 117.185
+        },
+        {
+          "text": "Hum",
+          "start": 117.235,
+          "end": 117.55
+        },
+        {
+          "text": "dono",
+          "start": 117.6,
+          "end": 117.98
+        },
+        {
+          "text": "toh",
+          "start": 118.03,
+          "end": 118.345
+        },
+        {
+          "text": "remote",
+          "start": 118.395,
+          "end": 118.905
+        },
+        {
+          "text": "ke",
+          "start": 118.955,
+          "end": 119.205
+        },
+        {
+          "text": "liye",
+          "start": 119.255,
+          "end": 119.635
+        },
+        {
+          "text": "ladte",
+          "start": 119.685,
+          "end": 120.13
+        },
+        {
+          "text": "hain.",
+          "start": 120.18,
+          "end": 120.56
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 2,
+      "index": 4,
+      "speaker": "dadi",
+      "emotion": "smug",
+      "text": "Isiliye tum TV dekhte ho, aur woh AI banate hain.",
+      "start": 121.152,
+      "end": 125.671,
+      "words": [
+        {
+          "text": "Isiliye",
+          "start": 121.302,
+          "end": 121.877
+        },
+        {
+          "text": "tum",
+          "start": 121.927,
+          "end": 122.242
+        },
+        {
+          "text": "TV",
+          "start": 122.292,
+          "end": 122.542
+        },
+        {
+          "text": "dekhte",
+          "start": 122.592,
+          "end": 123.102
+        },
+        {
+          "text": "ho,",
+          "start": 123.152,
+          "end": 123.402
+        },
+        {
+          "text": "aur",
+          "start": 123.452,
+          "end": 123.767
+        },
+        {
+          "text": "woh",
+          "start": 123.817,
+          "end": 124.132
+        },
+        {
+          "text": "AI",
+          "start": 124.182,
+          "end": 124.432
+        },
+        {
+          "text": "banate",
+          "start": 124.482,
+          "end": 124.992
+        },
+        {
+          "text": "hain.",
+          "start": 125.042,
+          "end": 125.422
+        }
+      ],
+      "pop": [
+        {
+          "word": "tv",
+          "icon": "Tv",
+          "start": 122.292
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "index": 5,
+      "speaker": "dadaji",
+      "emotion": "sleepy",
+      "text": "Remote mere paas hai.",
+      "start": 126.021,
+      "end": 128.137,
+      "words": [
+        {
+          "text": "Remote",
+          "start": 126.171,
+          "end": 126.681
+        },
+        {
+          "text": "mere",
+          "start": 126.731,
+          "end": 127.111
+        },
+        {
+          "text": "paas",
+          "start": 127.161,
+          "end": 127.541
+        },
+        {
+          "text": "hai.",
+          "start": 127.591,
+          "end": 127.906
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 3,
+      "index": 0,
+      "speaker": "dadi",
+      "emotion": "dramatic",
+      "text": "Phir November 2022 mein, ek doosri company ne apna chatbot duniya ke saamne rakh diya. Chatgpt. Aur jis race ka darr tha,",
+      "start": 129.037,
+      "end": 139.356,
+      "words": [
+        {
+          "text": "Phir",
+          "start": 129.187,
+          "end": 129.567
+        },
+        {
+          "text": "November",
+          "start": 129.617,
+          "end": 130.257
+        },
+        {
+          "text": "2022",
+          "start": 130.307,
+          "end": 130.687
+        },
+        {
+          "text": "mein,",
+          "start": 130.737,
+          "end": 131.117
+        },
+        {
+          "text": "ek",
+          "start": 131.167,
+          "end": 131.417
+        },
+        {
+          "text": "doosri",
+          "start": 131.467,
+          "end": 131.977
+        },
+        {
+          "text": "company",
+          "start": 132.027,
+          "end": 132.602
+        },
+        {
+          "text": "ne",
+          "start": 132.652,
+          "end": 132.902
+        },
+        {
+          "text": "apna",
+          "start": 132.952,
+          "end": 133.332
+        },
+        {
+          "text": "chatbot",
+          "start": 133.382,
+          "end": 133.957
+        },
+        {
+          "text": "duniya",
+          "start": 134.007,
+          "end": 134.517
+        },
+        {
+          "text": "ke",
+          "start": 134.567,
+          "end": 134.817
+        },
+        {
+          "text": "saamne",
+          "start": 134.867,
+          "end": 135.377
+        },
+        {
+          "text": "rakh",
+          "start": 135.427,
+          "end": 135.807
+        },
+        {
+          "text": "diya.",
+          "start": 135.857,
+          "end": 136.237
+        },
+        {
+          "text": "Chatgpt.",
+          "start": 136.287,
+          "end": 136.862
+        },
+        {
+          "text": "Aur",
+          "start": 136.912,
+          "end": 137.227
+        },
+        {
+          "text": "jis",
+          "start": 137.277,
+          "end": 137.592
+        },
+        {
+          "text": "race",
+          "start": 137.642,
+          "end": 138.022
+        },
+        {
+          "text": "ka",
+          "start": 138.072,
+          "end": 138.322
+        },
+        {
+          "text": "darr",
+          "start": 138.372,
+          "end": 138.752
+        },
+        {
+          "text": "tha,",
+          "start": 138.802,
+          "end": 139.117
+        }
+      ],
+      "pop": [
+        {
+          "word": "chatgpt",
+          "icon": "MessageSquare",
+          "start": 136.287
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "index": 1,
+      "speaker": "bunty",
+      "emotion": "serious",
+      "text": "woh shuru ho gayi.",
+      "start": 139.706,
+      "end": 141.639,
+      "words": [
+        {
+          "text": "woh",
+          "start": 139.856,
+          "end": 140.171
+        },
+        {
+          "text": "shuru",
+          "start": 140.221,
+          "end": 140.666
+        },
+        {
+          "text": "ho",
+          "start": 140.716,
+          "end": 140.966
+        },
+        {
+          "text": "gayi.",
+          "start": 141.016,
+          "end": 141.396
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 3,
+      "index": 2,
+      "speaker": "dadi",
+      "emotion": "warm",
+      "text": "Haan. Toh March 2023 mein humara Claude bhi duniya ke saamne aaya. Der se aaya, par ek khaas cheez ke saath.",
+      "start": 141.989,
+      "end": 151.367,
+      "words": [
+        {
+          "text": "Haan.",
+          "start": 142.139,
+          "end": 142.519
+        },
+        {
+          "text": "Toh",
+          "start": 142.569,
+          "end": 142.884
+        },
+        {
+          "text": "March",
+          "start": 142.934,
+          "end": 143.379
+        },
+        {
+          "text": "2023",
+          "start": 143.429,
+          "end": 143.809
+        },
+        {
+          "text": "mein",
+          "start": 143.859,
+          "end": 144.239
+        },
+        {
+          "text": "humara",
+          "start": 144.289,
+          "end": 144.799
+        },
+        {
+          "text": "Claude",
+          "start": 144.849,
+          "end": 145.359
+        },
+        {
+          "text": "bhi",
+          "start": 145.409,
+          "end": 145.724
+        },
+        {
+          "text": "duniya",
+          "start": 145.774,
+          "end": 146.284
+        },
+        {
+          "text": "ke",
+          "start": 146.334,
+          "end": 146.584
+        },
+        {
+          "text": "saamne",
+          "start": 146.634,
+          "end": 147.144
+        },
+        {
+          "text": "aaya.",
+          "start": 147.194,
+          "end": 147.574
+        },
+        {
+          "text": "Der",
+          "start": 147.624,
+          "end": 147.939
+        },
+        {
+          "text": "se",
+          "start": 147.989,
+          "end": 148.239
+        },
+        {
+          "text": "aaya,",
+          "start": 148.289,
+          "end": 148.669
+        },
+        {
+          "text": "par",
+          "start": 148.719,
+          "end": 149.034
+        },
+        {
+          "text": "ek",
+          "start": 149.084,
+          "end": 149.334
+        },
+        {
+          "text": "khaas",
+          "start": 149.384,
+          "end": 149.829
+        },
+        {
+          "text": "cheez",
+          "start": 149.879,
+          "end": 150.324
+        },
+        {
+          "text": "ke",
+          "start": 150.374,
+          "end": 150.624
+        },
+        {
+          "text": "saath.",
+          "start": 150.674,
+          "end": 151.119
+        }
+      ],
+      "pop": [
+        {
+          "word": "claude",
+          "icon": "PartyPopper",
+          "start": 144.849
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "index": 3,
+      "speaker": "bunty",
+      "emotion": "curious",
+      "text": "Kaunsi khaas cheez?",
+      "start": 151.717,
+      "end": 153.597,
+      "words": [
+        {
+          "text": "Kaunsi",
+          "start": 151.867,
+          "end": 152.377
+        },
+        {
+          "text": "khaas",
+          "start": 152.427,
+          "end": 152.872
+        },
+        {
+          "text": "cheez?",
+          "start": 152.922,
+          "end": 153.367
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 3,
+      "index": 4,
+      "speaker": "dadi",
+      "emotion": "warm",
+      "text": "Usko ek likhe hue Samvidhan se sikhaaya gaya tha. Kuch usool. Madad karo, sach bolo, nuksaan mat karo. Kaise? Woh Episode 21 mein.",
+      "start": 153.947,
+      "end": 164.762,
+      "words": [
+        {
+          "text": "Usko",
+          "start": 154.097,
+          "end": 154.477
+        },
+        {
+          "text": "ek",
+          "start": 154.527,
+          "end": 154.777
+        },
+        {
+          "text": "likhe",
+          "start": 154.827,
+          "end": 155.272
+        },
+        {
+          "text": "hue",
+          "start": 155.322,
+          "end": 155.637
+        },
+        {
+          "text": "Samvidhan",
+          "start": 155.687,
+          "end": 156.392
+        },
+        {
+          "text": "se",
+          "start": 156.442,
+          "end": 156.692
+        },
+        {
+          "text": "sikhaaya",
+          "start": 156.742,
+          "end": 157.382
+        },
+        {
+          "text": "gaya",
+          "start": 157.432,
+          "end": 157.812
+        },
+        {
+          "text": "tha.",
+          "start": 157.862,
+          "end": 158.177
+        },
+        {
+          "text": "Kuch",
+          "start": 158.227,
+          "end": 158.607
+        },
+        {
+          "text": "usool.",
+          "start": 158.657,
+          "end": 159.102
+        },
+        {
+          "text": "Madad",
+          "start": 159.152,
+          "end": 159.597
+        },
+        {
+          "text": "karo,",
+          "start": 159.647,
+          "end": 160.027
+        },
+        {
+          "text": "sach",
+          "start": 160.077,
+          "end": 160.457
+        },
+        {
+          "text": "bolo,",
+          "start": 160.507,
+          "end": 160.887
+        },
+        {
+          "text": "nuksaan",
+          "start": 160.937,
+          "end": 161.512
+        },
+        {
+          "text": "mat",
+          "start": 161.562,
+          "end": 161.877
+        },
+        {
+          "text": "karo.",
+          "start": 161.927,
+          "end": 162.307
+        },
+        {
+          "text": "Kaise?",
+          "start": 162.357,
+          "end": 162.802
+        },
+        {
+          "text": "Woh",
+          "start": 162.852,
+          "end": 163.167
+        },
+        {
+          "text": "Episode",
+          "start": 163.217,
+          "end": 163.792
+        },
+        {
+          "text": "21",
+          "start": 163.842,
+          "end": 164.092
+        },
+        {
+          "text": "mein.",
+          "start": 164.142,
+          "end": 164.522
+        }
+      ],
+      "pop": [
+        {
+          "word": "samvidhan",
+          "icon": "ScrollText",
+          "start": 155.687
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 0,
+      "speaker": "dadi",
+      "emotion": "proud",
+      "text": "2024 mein Claude ke teen bhai aaye. Haiku, Sonnet aur Opus.",
+      "start": 165.662,
+      "end": 170.86,
+      "words": [
+        {
+          "text": "2024",
+          "start": 165.812,
+          "end": 166.192
+        },
+        {
+          "text": "mein",
+          "start": 166.242,
+          "end": 166.622
+        },
+        {
+          "text": "Claude",
+          "start": 166.672,
+          "end": 167.182
+        },
+        {
+          "text": "ke",
+          "start": 167.232,
+          "end": 167.482
+        },
+        {
+          "text": "teen",
+          "start": 167.532,
+          "end": 167.912
+        },
+        {
+          "text": "bhai",
+          "start": 167.962,
+          "end": 168.342
+        },
+        {
+          "text": "aaye.",
+          "start": 168.392,
+          "end": 168.772
+        },
+        {
+          "text": "Haiku,",
+          "start": 168.822,
+          "end": 169.267
+        },
+        {
+          "text": "Sonnet",
+          "start": 169.317,
+          "end": 169.827
+        },
+        {
+          "text": "aur",
+          "start": 169.877,
+          "end": 170.192
+        },
+        {
+          "text": "Opus.",
+          "start": 170.242,
+          "end": 170.622
+        }
+      ],
+      "pop": [
+        {
+          "word": "haiku",
+          "icon": "Feather",
+          "start": 168.822
+        },
+        {
+          "word": "sonnet",
+          "icon": "BookOpen",
+          "start": 169.317
+        },
+        {
+          "word": "opus",
+          "icon": "Piano",
+          "start": 170.242
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 1,
+      "speaker": "bunty",
+      "emotion": "confused",
+      "text": "Kavita ke naam pe AI?",
+      "start": 171.21,
+      "end": 173.431,
+      "words": [
+        {
+          "text": "Kavita",
+          "start": 171.36,
+          "end": 171.87
+        },
+        {
+          "text": "ke",
+          "start": 171.92,
+          "end": 172.17
+        },
+        {
+          "text": "naam",
+          "start": 172.22,
+          "end": 172.6
+        },
+        {
+          "text": "pe",
+          "start": 172.65,
+          "end": 172.9
+        },
+        {
+          "text": "AI?",
+          "start": 172.95,
+          "end": 173.2
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 4,
+      "index": 2,
+      "speaker": "dadi",
+      "emotion": "smug",
+      "text": "Haan. Samajh le chai jaisa. Haiku cutting, Sonnet regular, Opus poori Kettle.",
+      "start": 173.781,
+      "end": 180.129,
+      "words": [
+        {
+          "text": "Haan.",
+          "start": 173.931,
+          "end": 174.311
+        },
+        {
+          "text": "Samajh",
+          "start": 174.361,
+          "end": 174.871
+        },
+        {
+          "text": "le",
+          "start": 174.921,
+          "end": 175.171
+        },
+        {
+          "text": "chai",
+          "start": 175.221,
+          "end": 175.601
+        },
+        {
+          "text": "jaisa.",
+          "start": 175.651,
+          "end": 176.096
+        },
+        {
+          "text": "Haiku",
+          "start": 176.146,
+          "end": 176.591
+        },
+        {
+          "text": "cutting,",
+          "start": 176.641,
+          "end": 177.216
+        },
+        {
+          "text": "Sonnet",
+          "start": 177.266,
+          "end": 177.776
+        },
+        {
+          "text": "regular,",
+          "start": 177.826,
+          "end": 178.401
+        },
+        {
+          "text": "Opus",
+          "start": 178.451,
+          "end": 178.831
+        },
+        {
+          "text": "poori",
+          "start": 178.881,
+          "end": 179.326
+        },
+        {
+          "text": "Kettle.",
+          "start": 179.376,
+          "end": 179.886
+        }
+      ],
+      "pop": [
+        {
+          "word": "kettle",
+          "icon": "Coffee",
+          "start": 179.376
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 3,
+      "speaker": "dadi",
+      "emotion": "proud",
+      "text": "Phir Claude ne Code likhna seekha, aur programmers ka favourite ban gaya. Phir khud se kaam karna seekha, ek Agent ki tarah.",
+      "start": 180.479,
+      "end": 190.98,
+      "words": [
+        {
+          "text": "Phir",
+          "start": 180.629,
+          "end": 181.009
+        },
+        {
+          "text": "Claude",
+          "start": 181.059,
+          "end": 181.569
+        },
+        {
+          "text": "ne",
+          "start": 181.619,
+          "end": 181.869
+        },
+        {
+          "text": "Code",
+          "start": 181.919,
+          "end": 182.299
+        },
+        {
+          "text": "likhna",
+          "start": 182.349,
+          "end": 182.859
+        },
+        {
+          "text": "seekha,",
+          "start": 182.909,
+          "end": 183.419
+        },
+        {
+          "text": "aur",
+          "start": 183.469,
+          "end": 183.784
+        },
+        {
+          "text": "programmers",
+          "start": 183.834,
+          "end": 184.669
+        },
+        {
+          "text": "ka",
+          "start": 184.719,
+          "end": 184.969
+        },
+        {
+          "text": "favourite",
+          "start": 185.019,
+          "end": 185.724
+        },
+        {
+          "text": "ban",
+          "start": 185.774,
+          "end": 186.089
+        },
+        {
+          "text": "gaya.",
+          "start": 186.139,
+          "end": 186.519
+        },
+        {
+          "text": "Phir",
+          "start": 186.569,
+          "end": 186.949
+        },
+        {
+          "text": "khud",
+          "start": 186.999,
+          "end": 187.379
+        },
+        {
+          "text": "se",
+          "start": 187.429,
+          "end": 187.679
+        },
+        {
+          "text": "kaam",
+          "start": 187.729,
+          "end": 188.109
+        },
+        {
+          "text": "karna",
+          "start": 188.159,
+          "end": 188.604
+        },
+        {
+          "text": "seekha,",
+          "start": 188.654,
+          "end": 189.164
+        },
+        {
+          "text": "ek",
+          "start": 189.214,
+          "end": 189.464
+        },
+        {
+          "text": "Agent",
+          "start": 189.514,
+          "end": 189.959
+        },
+        {
+          "text": "ki",
+          "start": 190.009,
+          "end": 190.259
+        },
+        {
+          "text": "tarah.",
+          "start": 190.309,
+          "end": 190.754
+        }
+      ],
+      "pop": [
+        {
+          "word": "code",
+          "icon": "Code",
+          "start": 181.919
+        },
+        {
+          "word": "agent",
+          "icon": "Bot",
+          "start": 189.514
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 4,
+      "speaker": "dadi",
+      "emotion": "warm",
+      "text": "Aur February 2026 mein, woh Bengaluru aaya. Tokyo ke baad Asia mein Anthropic ka doosra office. Kyunki Claude use karne mein India duniya mein doosre number par tha.",
+      "start": 191.33,
+      "end": 205.149,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 191.48,
+          "end": 191.795
+        },
+        {
+          "text": "February",
+          "start": 191.845,
+          "end": 192.485
+        },
+        {
+          "text": "2026",
+          "start": 192.535,
+          "end": 192.915
+        },
+        {
+          "text": "mein,",
+          "start": 192.965,
+          "end": 193.345
+        },
+        {
+          "text": "woh",
+          "start": 193.395,
+          "end": 193.71
+        },
+        {
+          "text": "Bengaluru",
+          "start": 193.76,
+          "end": 194.465
+        },
+        {
+          "text": "aaya.",
+          "start": 194.515,
+          "end": 194.895
+        },
+        {
+          "text": "Tokyo",
+          "start": 194.945,
+          "end": 195.39
+        },
+        {
+          "text": "ke",
+          "start": 195.44,
+          "end": 195.69
+        },
+        {
+          "text": "baad",
+          "start": 195.74,
+          "end": 196.12
+        },
+        {
+          "text": "Asia",
+          "start": 196.17,
+          "end": 196.55
+        },
+        {
+          "text": "mein",
+          "start": 196.6,
+          "end": 196.98
+        },
+        {
+          "text": "Anthropic",
+          "start": 197.03,
+          "end": 197.735
+        },
+        {
+          "text": "ka",
+          "start": 197.785,
+          "end": 198.035
+        },
+        {
+          "text": "doosra",
+          "start": 198.085,
+          "end": 198.595
+        },
+        {
+          "text": "office.",
+          "start": 198.645,
+          "end": 199.155
+        },
+        {
+          "text": "Kyunki",
+          "start": 199.205,
+          "end": 199.715
+        },
+        {
+          "text": "Claude",
+          "start": 199.765,
+          "end": 200.275
+        },
+        {
+          "text": "use",
+          "start": 200.325,
+          "end": 200.64
+        },
+        {
+          "text": "karne",
+          "start": 200.69,
+          "end": 201.135
+        },
+        {
+          "text": "mein",
+          "start": 201.185,
+          "end": 201.565
+        },
+        {
+          "text": "India",
+          "start": 201.615,
+          "end": 202.06
+        },
+        {
+          "text": "duniya",
+          "start": 202.11,
+          "end": 202.62
+        },
+        {
+          "text": "mein",
+          "start": 202.67,
+          "end": 203.05
+        },
+        {
+          "text": "doosre",
+          "start": 203.1,
+          "end": 203.61
+        },
+        {
+          "text": "number",
+          "start": 203.66,
+          "end": 204.17
+        },
+        {
+          "text": "par",
+          "start": 204.22,
+          "end": 204.535
+        },
+        {
+          "text": "tha.",
+          "start": 204.585,
+          "end": 204.9
+        }
+      ],
+      "pop": [
+        {
+          "word": "bengaluru",
+          "icon": "MapPin",
+          "start": 193.76
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 5,
+      "speaker": "bunty",
+      "emotion": "joking",
+      "text": "Matlab Claude bhi ab Silk Board signal pe phansta hai.",
+      "start": 205.499,
+      "end": 210.41,
+      "words": [
+        {
+          "text": "Matlab",
+          "start": 205.649,
+          "end": 206.159
+        },
+        {
+          "text": "Claude",
+          "start": 206.209,
+          "end": 206.719
+        },
+        {
+          "text": "bhi",
+          "start": 206.769,
+          "end": 207.084
+        },
+        {
+          "text": "ab",
+          "start": 207.134,
+          "end": 207.384
+        },
+        {
+          "text": "Silk",
+          "start": 207.434,
+          "end": 207.814
+        },
+        {
+          "text": "Board",
+          "start": 207.864,
+          "end": 208.309
+        },
+        {
+          "text": "signal",
+          "start": 208.359,
+          "end": 208.869
+        },
+        {
+          "text": "pe",
+          "start": 208.919,
+          "end": 209.169
+        },
+        {
+          "text": "phansta",
+          "start": 209.219,
+          "end": 209.794
+        },
+        {
+          "text": "hai.",
+          "start": 209.844,
+          "end": 210.159
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 4,
+      "index": 6,
+      "speaker": "dadi",
+      "emotion": "serious",
+      "text": "April 2026 mein unhone ek aisa model banaya jo itna taakatwar tha ki usko Public ko diya hi nahi gaya. Sirf chuni hui companies ko, software ki suraksha ke liye.",
+      "start": 210.76,
+      "end": 224.578,
+      "words": [
+        {
+          "text": "April",
+          "start": 210.91,
+          "end": 211.355
+        },
+        {
+          "text": "2026",
+          "start": 211.405,
+          "end": 211.785
+        },
+        {
+          "text": "mein",
+          "start": 211.835,
+          "end": 212.215
+        },
+        {
+          "text": "unhone",
+          "start": 212.265,
+          "end": 212.775
+        },
+        {
+          "text": "ek",
+          "start": 212.825,
+          "end": 213.075
+        },
+        {
+          "text": "aisa",
+          "start": 213.125,
+          "end": 213.505
+        },
+        {
+          "text": "model",
+          "start": 213.555,
+          "end": 214.0
+        },
+        {
+          "text": "banaya",
+          "start": 214.05,
+          "end": 214.56
+        },
+        {
+          "text": "jo",
+          "start": 214.61,
+          "end": 214.86
+        },
+        {
+          "text": "itna",
+          "start": 214.91,
+          "end": 215.29
+        },
+        {
+          "text": "taakatwar",
+          "start": 215.34,
+          "end": 216.045
+        },
+        {
+          "text": "tha",
+          "start": 216.095,
+          "end": 216.41
+        },
+        {
+          "text": "ki",
+          "start": 216.46,
+          "end": 216.71
+        },
+        {
+          "text": "usko",
+          "start": 216.76,
+          "end": 217.14
+        },
+        {
+          "text": "Public",
+          "start": 217.19,
+          "end": 217.7
+        },
+        {
+          "text": "ko",
+          "start": 217.75,
+          "end": 218.0
+        },
+        {
+          "text": "diya",
+          "start": 218.05,
+          "end": 218.43
+        },
+        {
+          "text": "hi",
+          "start": 218.48,
+          "end": 218.73
+        },
+        {
+          "text": "nahi",
+          "start": 218.78,
+          "end": 219.16
+        },
+        {
+          "text": "gaya.",
+          "start": 219.21,
+          "end": 219.59
+        },
+        {
+          "text": "Sirf",
+          "start": 219.64,
+          "end": 220.02
+        },
+        {
+          "text": "chuni",
+          "start": 220.07,
+          "end": 220.515
+        },
+        {
+          "text": "hui",
+          "start": 220.565,
+          "end": 220.88
+        },
+        {
+          "text": "companies",
+          "start": 220.93,
+          "end": 221.635
+        },
+        {
+          "text": "ko,",
+          "start": 221.685,
+          "end": 221.935
+        },
+        {
+          "text": "software",
+          "start": 221.985,
+          "end": 222.625
+        },
+        {
+          "text": "ki",
+          "start": 222.675,
+          "end": 222.925
+        },
+        {
+          "text": "suraksha",
+          "start": 222.975,
+          "end": 223.615
+        },
+        {
+          "text": "ke",
+          "start": 223.665,
+          "end": 223.915
+        },
+        {
+          "text": "liye.",
+          "start": 223.965,
+          "end": 224.345
+        }
+      ],
+      "pop": [
+        {
+          "word": "public",
+          "icon": "Lock",
+          "start": 217.19
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 7,
+      "speaker": "dadi",
+      "emotion": "dramatic",
+      "text": "Aur November 2026 mein, Anthropic Share Bazaar mein utri. 83 dollar ka ek share. Itihaas ka sabse bada IPO.",
+      "start": 224.928,
+      "end": 234.019,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 225.078,
+          "end": 225.393
+        },
+        {
+          "text": "November",
+          "start": 225.443,
+          "end": 226.083
+        },
+        {
+          "text": "2026",
+          "start": 226.133,
+          "end": 226.513
+        },
+        {
+          "text": "mein,",
+          "start": 226.563,
+          "end": 226.943
+        },
+        {
+          "text": "Anthropic",
+          "start": 226.993,
+          "end": 227.698
+        },
+        {
+          "text": "Share",
+          "start": 227.748,
+          "end": 228.193
+        },
+        {
+          "text": "Bazaar",
+          "start": 228.243,
+          "end": 228.753
+        },
+        {
+          "text": "mein",
+          "start": 228.803,
+          "end": 229.183
+        },
+        {
+          "text": "utri.",
+          "start": 229.233,
+          "end": 229.613
+        },
+        {
+          "text": "83",
+          "start": 229.663,
+          "end": 229.913
+        },
+        {
+          "text": "dollar",
+          "start": 229.963,
+          "end": 230.473
+        },
+        {
+          "text": "ka",
+          "start": 230.523,
+          "end": 230.773
+        },
+        {
+          "text": "ek",
+          "start": 230.823,
+          "end": 231.073
+        },
+        {
+          "text": "share.",
+          "start": 231.123,
+          "end": 231.568
+        },
+        {
+          "text": "Itihaas",
+          "start": 231.618,
+          "end": 232.193
+        },
+        {
+          "text": "ka",
+          "start": 232.243,
+          "end": 232.493
+        },
+        {
+          "text": "sabse",
+          "start": 232.543,
+          "end": 232.988
+        },
+        {
+          "text": "bada",
+          "start": 233.038,
+          "end": 233.418
+        },
+        {
+          "text": "IPO.",
+          "start": 233.468,
+          "end": 233.783
+        }
+      ],
+      "pop": [
+        {
+          "word": "share",
+          "icon": "TrendingUp",
+          "start": 227.748
+        },
+        {
+          "word": "ipo",
+          "icon": "Landmark",
+          "start": 233.468
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "index": 8,
+      "speaker": "bunty",
+      "emotion": "shocked",
+      "text": "Jo bachcha chhupa ke rakha gaya tha,",
+      "start": 234.369,
+      "end": 237.791,
+      "words": [
+        {
+          "text": "Jo",
+          "start": 234.519,
+          "end": 234.769
+        },
+        {
+          "text": "bachcha",
+          "start": 234.819,
+          "end": 235.394
+        },
+        {
+          "text": "chhupa",
+          "start": 235.444,
+          "end": 235.954
+        },
+        {
+          "text": "ke",
+          "start": 236.004,
+          "end": 236.254
+        },
+        {
+          "text": "rakha",
+          "start": 236.304,
+          "end": 236.749
+        },
+        {
+          "text": "gaya",
+          "start": 236.799,
+          "end": 237.179
+        },
+        {
+          "text": "tha,",
+          "start": 237.229,
+          "end": 237.544
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 4,
+      "index": 9,
+      "speaker": "dadi",
+      "emotion": "warm",
+      "text": "aaj duniya ki sabse badi kahaniyon mein se ek hai.",
+      "start": 238.141,
+      "end": 242.791,
+      "words": [
+        {
+          "text": "aaj",
+          "start": 238.291,
+          "end": 238.606
+        },
+        {
+          "text": "duniya",
+          "start": 238.656,
+          "end": 239.166
+        },
+        {
+          "text": "ki",
+          "start": 239.216,
+          "end": 239.466
+        },
+        {
+          "text": "sabse",
+          "start": 239.516,
+          "end": 239.961
+        },
+        {
+          "text": "badi",
+          "start": 240.011,
+          "end": 240.391
+        },
+        {
+          "text": "kahaniyon",
+          "start": 240.441,
+          "end": 241.146
+        },
+        {
+          "text": "mein",
+          "start": 241.196,
+          "end": 241.576
+        },
+        {
+          "text": "se",
+          "start": 241.626,
+          "end": 241.876
+        },
+        {
+          "text": "ek",
+          "start": 241.926,
+          "end": 242.176
+        },
+        {
+          "text": "hai.",
+          "start": 242.226,
+          "end": 242.541
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 5,
+      "index": 0,
+      "speaker": "dadi",
+      "emotion": "playful",
+      "text": "Ab ek sawaal. Is bachche ka naam Claude hi kyun rakha?",
+      "start": 243.691,
+      "end": 248.628,
+      "words": [
+        {
+          "text": "Ab",
+          "start": 243.841,
+          "end": 244.091
+        },
+        {
+          "text": "ek",
+          "start": 244.141,
+          "end": 244.391
+        },
+        {
+          "text": "sawaal.",
+          "start": 244.441,
+          "end": 244.951
+        },
+        {
+          "text": "Is",
+          "start": 245.001,
+          "end": 245.251
+        },
+        {
+          "text": "bachche",
+          "start": 245.301,
+          "end": 245.876
+        },
+        {
+          "text": "ka",
+          "start": 245.926,
+          "end": 246.176
+        },
+        {
+          "text": "naam",
+          "start": 246.226,
+          "end": 246.606
+        },
+        {
+          "text": "Claude",
+          "start": 246.656,
+          "end": 247.166
+        },
+        {
+          "text": "hi",
+          "start": 247.216,
+          "end": 247.466
+        },
+        {
+          "text": "kyun",
+          "start": 247.516,
+          "end": 247.896
+        },
+        {
+          "text": "rakha?",
+          "start": 247.946,
+          "end": 248.391
+        }
+      ],
+      "pop": [
+        {
+          "word": "claude",
+          "icon": "BadgeQuestionMark",
+          "start": 246.656
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "index": 1,
+      "speaker": "bunty",
+      "emotion": "joking",
+      "text": "Kyunki French naam cool lagte hain?",
+      "start": 248.978,
+      "end": 252.217,
+      "words": [
+        {
+          "text": "Kyunki",
+          "start": 249.128,
+          "end": 249.638
+        },
+        {
+          "text": "French",
+          "start": 249.688,
+          "end": 250.198
+        },
+        {
+          "text": "naam",
+          "start": 250.248,
+          "end": 250.628
+        },
+        {
+          "text": "cool",
+          "start": 250.678,
+          "end": 251.058
+        },
+        {
+          "text": "lagte",
+          "start": 251.108,
+          "end": 251.553
+        },
+        {
+          "text": "hain?",
+          "start": 251.603,
+          "end": 251.983
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 5,
+      "index": 2,
+      "speaker": "dadi",
+      "emotion": "playful",
+      "text": "Kaha jaata hai ki naam ek mahaan Scientist ke naam par rakha gaya. Kaun tha woh? Comment mein likho. Jawab Episode 2 mein.",
+      "start": 252.567,
+      "end": 263.068,
+      "words": [
+        {
+          "text": "Kaha",
+          "start": 252.717,
+          "end": 253.097
+        },
+        {
+          "text": "jaata",
+          "start": 253.147,
+          "end": 253.592
+        },
+        {
+          "text": "hai",
+          "start": 253.642,
+          "end": 253.957
+        },
+        {
+          "text": "ki",
+          "start": 254.007,
+          "end": 254.257
+        },
+        {
+          "text": "naam",
+          "start": 254.307,
+          "end": 254.687
+        },
+        {
+          "text": "ek",
+          "start": 254.737,
+          "end": 254.987
+        },
+        {
+          "text": "mahaan",
+          "start": 255.037,
+          "end": 255.547
+        },
+        {
+          "text": "Scientist",
+          "start": 255.597,
+          "end": 256.302
+        },
+        {
+          "text": "ke",
+          "start": 256.352,
+          "end": 256.602
+        },
+        {
+          "text": "naam",
+          "start": 256.652,
+          "end": 257.032
+        },
+        {
+          "text": "par",
+          "start": 257.082,
+          "end": 257.397
+        },
+        {
+          "text": "rakha",
+          "start": 257.447,
+          "end": 257.892
+        },
+        {
+          "text": "gaya.",
+          "start": 257.942,
+          "end": 258.322
+        },
+        {
+          "text": "Kaun",
+          "start": 258.372,
+          "end": 258.752
+        },
+        {
+          "text": "tha",
+          "start": 258.802,
+          "end": 259.117
+        },
+        {
+          "text": "woh?",
+          "start": 259.167,
+          "end": 259.482
+        },
+        {
+          "text": "Comment",
+          "start": 259.532,
+          "end": 260.107
+        },
+        {
+          "text": "mein",
+          "start": 260.157,
+          "end": 260.537
+        },
+        {
+          "text": "likho.",
+          "start": 260.587,
+          "end": 261.032
+        },
+        {
+          "text": "Jawab",
+          "start": 261.082,
+          "end": 261.527
+        },
+        {
+          "text": "Episode",
+          "start": 261.577,
+          "end": 262.152
+        },
+        {
+          "text": "2",
+          "start": 262.202,
+          "end": 262.387
+        },
+        {
+          "text": "mein.",
+          "start": 262.437,
+          "end": 262.817
+        }
+      ],
+      "pop": [
+        {
+          "word": "scientist",
+          "icon": "FlaskConical",
+          "start": 255.597
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "index": 0,
+      "speaker": "bunty",
+      "emotion": "eager",
+      "text": "Dadi, kal agla chapter?",
+      "start": 263.968,
+      "end": 266.163,
+      "words": [
+        {
+          "text": "Dadi,",
+          "start": 264.118,
+          "end": 264.498
+        },
+        {
+          "text": "kal",
+          "start": 264.548,
+          "end": 264.863
+        },
+        {
+          "text": "agla",
+          "start": 264.913,
+          "end": 265.293
+        },
+        {
+          "text": "chapter?",
+          "start": 265.343,
+          "end": 265.918
+        }
+      ],
+      "pop": []
+    },
+    {
+      "scene": 6,
+      "index": 1,
+      "speaker": "dadi",
+      "emotion": "warm",
+      "text": "Kal se shuru karenge. Bilkul shuruaat se. 100 raatein, 100 kahaniyan.",
+      "start": 266.513,
+      "end": 272.286,
+      "words": [
+        {
+          "text": "Kal",
+          "start": 266.663,
+          "end": 266.978
+        },
+        {
+          "text": "se",
+          "start": 267.028,
+          "end": 267.278
+        },
+        {
+          "text": "shuru",
+          "start": 267.328,
+          "end": 267.773
+        },
+        {
+          "text": "karenge.",
+          "start": 267.823,
+          "end": 268.398
+        },
+        {
+          "text": "Bilkul",
+          "start": 268.448,
+          "end": 268.958
+        },
+        {
+          "text": "shuruaat",
+          "start": 269.008,
+          "end": 269.648
+        },
+        {
+          "text": "se.",
+          "start": 269.698,
+          "end": 269.948
+        },
+        {
+          "text": "100",
+          "start": 269.998,
+          "end": 270.313
+        },
+        {
+          "text": "raatein,",
+          "start": 270.363,
+          "end": 270.938
+        },
+        {
+          "text": "100",
+          "start": 270.988,
+          "end": 271.303
+        },
+        {
+          "text": "kahaniyan.",
+          "start": 271.353,
+          "end": 272.058
+        }
+      ],
+      "pop": [
+        {
+          "word": "100",
+          "icon": "Moon",
+          "start": 269.998
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "index": 2,
+      "speaker": "bunty",
+      "emotion": "excited",
+      "text": "Light aa gayi! Ab assignment Claude se.",
+      "start": 272.636,
+      "end": 276.188,
+      "words": [
+        {
+          "text": "Light",
+          "start": 272.786,
+          "end": 273.231
+        },
+        {
+          "text": "aa",
+          "start": 273.281,
+          "end": 273.531
+        },
+        {
+          "text": "gayi!",
+          "start": 273.581,
+          "end": 273.961
+        },
+        {
+          "text": "Ab",
+          "start": 274.011,
+          "end": 274.261
+        },
+        {
+          "text": "assignment",
+          "start": 274.311,
+          "end": 275.081
+        },
+        {
+          "text": "Claude",
+          "start": 275.131,
+          "end": 275.641
+        },
+        {
+          "text": "se.",
+          "start": 275.691,
+          "end": 275.941
+        }
+      ],
+      "pop": [
+        {
+          "word": "light",
+          "icon": "Lightbulb",
+          "start": 272.786
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "index": 3,
+      "speaker": "dadi",
+      "emotion": "stern",
+      "text": "Pehle apne Dimaag se likh. Claude ko bhi taiyaar hone mein saalon lage the.",
+      "start": 276.538,
+      "end": 283.147,
+      "words": [
+        {
+          "text": "Pehle",
+          "start": 276.688,
+          "end": 277.133
+        },
+        {
+          "text": "apne",
+          "start": 277.183,
+          "end": 277.563
+        },
+        {
+          "text": "Dimaag",
+          "start": 277.613,
+          "end": 278.123
+        },
+        {
+          "text": "se",
+          "start": 278.173,
+          "end": 278.423
+        },
+        {
+          "text": "likh.",
+          "start": 278.473,
+          "end": 278.853
+        },
+        {
+          "text": "Claude",
+          "start": 278.903,
+          "end": 279.413
+        },
+        {
+          "text": "ko",
+          "start": 279.463,
+          "end": 279.713
+        },
+        {
+          "text": "bhi",
+          "start": 279.763,
+          "end": 280.078
+        },
+        {
+          "text": "taiyaar",
+          "start": 280.128,
+          "end": 280.703
+        },
+        {
+          "text": "hone",
+          "start": 280.753,
+          "end": 281.133
+        },
+        {
+          "text": "mein",
+          "start": 281.183,
+          "end": 281.563
+        },
+        {
+          "text": "saalon",
+          "start": 281.613,
+          "end": 282.123
+        },
+        {
+          "text": "lage",
+          "start": 282.173,
+          "end": 282.553
+        },
+        {
+          "text": "the.",
+          "start": 282.603,
+          "end": 282.918
+        }
+      ],
+      "pop": [
+        {
+          "word": "dimaag",
+          "icon": "Brain",
+          "start": 277.613
+        }
+      ]
+    }
+  ]
+}
