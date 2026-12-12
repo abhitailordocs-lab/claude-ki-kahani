@@ -1,4 +1,10 @@
 {
-  "stage": "voicing",
-  "updated": "2026-12-13T04:12:21+05:30"
+  "stage": "rendered",
+  "updated": "2026-12-13T04:35:14+05:30",
+  "outputs": {
+    "episode": "episodes/ep001/build/episode.mp4",
+    "thumbnail": "episodes/ep001/build/thumbnail.png",
+    "short1": "episodes/ep001/build/short1.mp4",
+    "short2": "episodes/ep001/build/short2.mp4"
+  }
 }
