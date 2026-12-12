@@ -130,3 +130,34 @@ def test_replace_previous_upload(monkeypatch):
     import pytest
     with pytest.raises(SystemExit):
         upload._replace_previous(FakeYT(), 5, past)
+
+
+# ---------- added: expressive delivery and natural pauses ----------
+
+from pipeline import voices  # noqa: E402
+from pipeline.schema import Line  # noqa: E402
+
+
+def _ln(speaker, text, emotion="neutral", pause=None):
+    return Line(speaker=speaker, text=text, emotion=emotion, pause_before=pause)
+
+
+def test_gaps_follow_the_conversation():
+    cfg = common.load_config()
+    g = voices.gap_before
+    assert g(_ln("dadi", "Aur jis race ka darr tha,"), _ln("bunty", "woh shuru ho gayi."), cfg) == 0.05
+    assert g(_ln("dadi", "Ek samay ki baat hai...", "dramatic"), _ln("bunty", "Phir?"), cfg) == 0.65
+    assert g(_ln("dadi", "Haan."), _ln("bunty", "Kya?!", "shocked"), cfg) == 0.12
+    assert g(_ln("dadi", "Haan."), _ln("dadaji", "Remote mere paas hai.", "sleepy"), cfg) == 0.8
+    assert g(_ln("dadi", "Haan."), _ln("bunty", "Achha.", pause=1.0), cfg) == 1.0
+
+
+def test_v3_request_and_tag_stripping():
+    v = {"stability": 0.5, "similarity_boost": 0.8, "v3_stability": 0.4}
+    body = voices._request("Toh sun.", "eleven_v3", v, "dramatic", "", "")
+    assert body["text"] == "[dramatically] Toh sun." and body["voice_settings"] == {"stability": 0.5}
+    body2 = voices._request("Toh sun.", "eleven_multilingual_v2", v, "dramatic", "", "")
+    assert body2["voice_settings"]["speed"] == 0.92
+    words = [{"text": "[dramatically]", "start": 0, "end": 0.1}, {"text": "Toh", "start": 0.2, "end": 0.4},
+             {"text": "sun.", "start": 0.4, "end": 0.7}]
+    assert [w["text"] for w in voices._strip_tags(words)] == ["Toh", "sun."]

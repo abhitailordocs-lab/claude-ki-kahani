@@ -51,31 +51,120 @@ def _words_from_alignment(al: dict) -> list[dict]:
     return words
 
 
-def _elevenlabs(text: str, speaker: str, cfg: dict, out: Path, prev_text: str, next_text: str) -> list[dict]:
+# How each line's emotion is delivered. v3 reads the [tag] as a performance cue and does not speak it.
+EMOTION_TAGS = {
+    "calm": "[calmly]", "warm": "[warmly]", "dramatic": "[dramatically]", "serious": "[seriously]",
+    "proud": "[proudly]", "smug": "[smugly]", "stern": "[sternly]", "playful": "[playfully]",
+    "joking": "[jokingly]", "excited": "[excited]", "shocked": "[shocked]", "curious": "[curious]",
+    "confused": "[confused]", "worried": "[worried]", "suspicious": "[suspiciously]", "eager": "[eagerly]",
+    "sleepy": "[sleepy]", "sad": "[sadly]", "whisper": "[whispers]", "laughing": "[laughing]",
+    "sighing": "[sighs]", "nervous": "[nervously]", "angry": "[angrily]", "teasing": "[teasingly]",
+}
+# Speaking speed per emotion for models that take a speed setting (not v3, which paces from the tag).
+EMOTION_SPEED = {"dramatic": 0.92, "serious": 0.94, "warm": 0.95, "calm": 0.95, "sad": 0.9, "sleepy": 0.88,
+                 "excited": 1.08, "joking": 1.05, "playful": 1.05, "shocked": 1.06, "eager": 1.06}
+
+
+def _is_v3(model: str) -> bool:
+    return model.startswith("eleven_v3")
+
+
+def _strip_tags(words: list[dict]) -> list[dict]:
+    """Drop [audio tag] tokens from the word list so only spoken words remain."""
+    out, inside = [], False
+    for w in words:
+        t = w["text"]
+        if t.startswith("["):
+            inside = True
+        if not inside:
+            out.append(w)
+        if t.endswith("]") or t.endswith("]:"):
+            inside = False
+    return out
+
+
+def _request(text: str, model: str, v: dict, emotion: str, prev_text: str, next_text: str) -> dict:
+    if _is_v3(model):
+        tag = EMOTION_TAGS.get(emotion.lower(), "")
+        stab = v.get("v3_stability", 0.5)
+        stab = min((0.0, 0.5, 1.0), key=lambda x: abs(x - stab))   # v3 takes Creative / Natural / Robust
+        return {"text": f"{tag} {text}".strip(), "model_id": model, "voice_settings": {"stability": stab}}
+    settings = {"stability": v["stability"], "similarity_boost": v["similarity_boost"],
+                "style": v.get("style", 0), "use_speaker_boost": True,
+                "speed": EMOTION_SPEED.get(emotion.lower(), 1.0)}
+    return {"text": text, "model_id": model, "voice_settings": settings,
+            "previous_text": prev_text or None, "next_text": next_text or None}
+
+
+def _elevenlabs(text: str, speaker: str, emotion: str, cfg: dict, out: Path,
+                prev_text: str, next_text: str) -> list[dict]:
     v = cfg["voices"]["cast"][speaker]
     if not v.get("voice_id"):
         raise SystemExit(f"Set voices.cast.{speaker}.voice_id in config.yaml")
-    body = {
-        "text": text,
-        "model_id": cfg["voices"]["model_id"],
-        "voice_settings": {"stability": v["stability"], "similarity_boost": v["similarity_boost"],
-                           "style": v.get("style", 0), "use_speaker_boost": True},
-        "previous_text": prev_text or None,
-        "next_text": next_text or None,
-    }
     headers = {"xi-api-key": require_env("ELEVENLABS_API_KEY"), "content-type": "application/json"}
     url = EL_API.format(voice=v["voice_id"]) + f"?output_format={cfg['voices']['output_format']}"
-    for attempt in range(4):
-        r = requests.post(url, json=body, headers=headers, timeout=300)
-        if r.status_code == 429 and attempt < 3:
-            time.sleep(15 * (attempt + 1))
-            continue
-        if r.status_code != 200:
-            raise SystemExit(f"ElevenLabs error {r.status_code}: {r.text[:400]}")
-        break
-    data = r.json()
-    out.write_bytes(base64.b64decode(data["audio_base64"]))
-    return _words_from_alignment(data.get("alignment") or data["normalized_alignment"])
+    models = [cfg["voices"]["model_id"]]
+    if cfg["voices"].get("fallback_model_id") and cfg["voices"]["fallback_model_id"] not in models:
+        models.append(cfg["voices"]["fallback_model_id"])
+    last = ""
+    for model in models:
+        body = _request(text, model, v, emotion, prev_text, next_text)
+        for attempt in range(4):
+            r = requests.post(url, json=body, headers=headers, timeout=300)
+            if r.status_code == 429 and attempt < 3:
+                time.sleep(15 * (attempt + 1))
+                continue
+            break
+        if r.status_code == 200:
+            data = r.json()
+            out.write_bytes(base64.b64decode(data["audio_base64"]))
+            words = _words_from_alignment(data.get("alignment") or data["normalized_alignment"])
+            return _strip_tags(words) if _is_v3(model) else words
+        last = f"ElevenLabs error {r.status_code} with {model}: {r.text[:400]}"
+        if r.status_code in (401, 402, 403):   # key, plan or voice problems: another model will not help
+            break
+        print(last, "- trying the fallback model")
+    raise SystemExit(last)
+
+
+def _trim(path: Path, words: list[dict]) -> list[dict]:
+    """Cut the dead air before the first word and after the last one, so pauses come only from the timeline."""
+    if not words:
+        return words
+    head = max(0.0, words[0]["start"] - 0.04)
+    end = words[-1]["end"] + 0.12
+    if head < 0.03 and end >= _duration(path) - 0.05:
+        return words
+    tmp = path.with_suffix(".trim.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ss", f"{head:.3f}", "-to", f"{end:.3f}",
+                    "-c:a", "libmp3lame", "-q:a", "2", str(tmp)], check=True)
+    tmp.replace(path)
+    return [{"text": w["text"], "start": round(w["start"] - head, 3), "end": round(w["end"] - head, 3)} for w in words]
+
+
+def gap_before(prev, cur, cfg: dict) -> float:
+    """Pause before a line, like a real conversation: quick replies, cut-ins, beats before punchlines,
+    and long pauses only after dramatic or trailing lines. A line's own pause_before always wins."""
+    if cur.pause_before is not None:
+        return cur.pause_before
+    base = cfg["voices"].get("gap_between_lines", 0.25)
+    p = prev.text.strip()
+    pe, ce = prev.emotion.lower(), cur.emotion.lower()
+    if p.endswith((",", "-", "\u2014")):          # the next speaker finishes the sentence
+        return 0.05
+    if cur.speaker == "dadaji":                    # comic beat before Dadaji wakes up
+        return 0.8
+    if p.endswith(("...", "\u2026")) or pe in ("dramatic", "serious", "sad"):
+        return 0.65
+    if ce in ("shocked", "excited", "eager"):      # quick reactions
+        return 0.12
+    if prev.speaker == cur.speaker:
+        return 0.3
+    if ce in ("smug", "stern", "teasing") and len(cur.text.split()) <= 12:
+        return 0.45                                # a small beat before a punchline
+    if p.endswith("?"):
+        return 0.28
+    return base
 
 
 def _mock(text: str, out: Path) -> list[dict]:
@@ -101,7 +190,7 @@ def run(ep: int, mock: bool = False) -> dict:
     lines_dir.mkdir(exist_ok=True)
 
     flat = [(si, li, ln) for si, sc in enumerate(script.scenes) for li, ln in enumerate(sc.lines)]
-    gap_line, gap_scene = cfg["voices"]["gap_between_lines"], cfg["voices"]["gap_between_scenes"]
+    gap_scene = cfg["voices"]["gap_between_scenes"]
 
     t = 0.6  # short lead-in before the first line
     tl_lines, tl_scenes, inputs = [], [], []
@@ -109,8 +198,10 @@ def run(ep: int, mock: bool = False) -> dict:
     for k, (si, li, ln) in enumerate(flat):
         if si not in scene_start:
             if k > 0:
-                t += gap_scene - gap_line
+                t += gap_scene
             scene_start[si] = t
+        elif k > 0:
+            t += gap_before(flat[k - 1][2], ln, cfg)
         spoken = tts_text(ln.text)          # what captions show
         voiced = for_voice(spoken)          # what the voice engine reads (pronunciation fixes)
         path = lines_dir / f"{k:03d}_{ln.speaker}.mp3"
@@ -120,7 +211,8 @@ def run(ep: int, mock: bool = False) -> dict:
             def ctx(j: int) -> str:
                 ok = 0 <= j < len(flat) and flat[j][2].speaker == ln.speaker
                 return for_voice(tts_text(flat[j][2].text)) if ok else ""
-            words = _elevenlabs(voiced, ln.speaker, cfg, path, ctx(k - 1), ctx(k + 1))
+            words = _elevenlabs(voiced, ln.speaker, ln.emotion, cfg, path, ctx(k - 1), ctx(k + 1))
+            words = _trim(path, words)
         shown = spoken.split()
         if len(words) == len(shown):        # captions keep the real spelling
             for w, real in zip(words, shown):
@@ -136,8 +228,8 @@ def run(ep: int, mock: bool = False) -> dict:
                          "text": spoken, "start": round(t, 3), "end": round(t + dur, 3),
                          "words": abs_words, "pop": pops})
         inputs.append((path, t))
-        t += dur + gap_line
-    total = round(t + 1.2, 3)
+        t += dur
+    total = round(t + 1.5, 3)
 
     n = len(script.scenes)
     bounds = [0.0] + [round(scene_start[si] - gap_scene / 2, 3) for si in range(1, n)] + [total]

@@ -38,7 +38,9 @@ Return ONLY a JSON object in a ```json block with this shape:
       "name_card": null or {{"text": "Name, role | Source: ...", "line": <index of the line where the card shows>}},
       "short": true or false,
       "music": "auto|tanpura|flashback|montage|tension|quiz|none (auto picks from setting and era)",
-      "lines": [{{"speaker": "dadi|bunty|dadaji", "emotion": "one word", "text": "spoken Hinglish line, pop words in CAPS",
+      "lines": [{{"speaker": "dadi|bunty|dadaji", "emotion": "one emotion from the style guide's Delivery list",
+                 "text": "spoken Hinglish line, pop words in CAPS",
+                 "pause_before": "(optional, 0.5 to 1.0 seconds, only for a big reveal or punchline)",
                  "pop": [{{"word": "the CAPS word in lowercase", "icon": "an icon name from the list"}}]}}]
     }}
   ]

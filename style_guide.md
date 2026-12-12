@@ -30,6 +30,20 @@ Target 900 to 1,100 spoken words in total.
 - Jokes and emotion in Hindi. Short sentences. Spoken, not written.
 - Mark 25 to 40 pop words per episode: the key nouns a viewer should see on screen at the moment they are spoken.
 
+## Delivery: sound like real people talking
+
+- Every line gets an `emotion` that fits that exact sentence. It decides how the line is performed
+  (tone and speed). Use only: calm, warm, dramatic, serious, proud, smug, stern, playful, joking, excited,
+  shocked, curious, confused, worried, suspicious, eager, sleepy, sad, whisper, laughing, sighing, nervous,
+  angry, teasing, neutral. Change it line by line, the way a real conversation moves.
+- Write it the way people speak: short lines, quick replies, natural fillers only where a person would use
+  them ("Hmm.", "Arre!", "Haan toh..."), and interruptions.
+- Pauses only where the moment needs one:
+  - `...` inside a line for a real hesitation or a dramatic beat. At most 6 in an episode.
+  - A line ending with a comma means the next speaker finishes the sentence (a cut-in, almost no gap).
+  - `"pause_before": 0.5` to 1.0 on a line only for a big reveal or a punchline that needs a beat.
+  - Everything else flows on its own: quick replies are snappy, dramatic lines get a longer silence after them.
+
 ## Facts (non-negotiable)
 
 - Use only facts from the research pack. Every date, number and name must be in it.

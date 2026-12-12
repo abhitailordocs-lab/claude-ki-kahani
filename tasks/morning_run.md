@@ -23,6 +23,7 @@ Never add, print or commit any API key. Never push to `main` except the re-check
    10 to 20 facts. "confirmed" only when a primary source or two independent reliable outlets say it.
 4. **Write the script** to `episodes/epNNN/script.json`, same format as Episode 1, following `style_guide.md`:
    900 to 1,100 spoken words, Hinglish, Dadi tells the story, Bunty interrupts, Dadaji one punchline,
+   each line's `emotion` from the Delivery list in the style guide and pauses only where needed,
    pop words in CAPS with an icon each (pick icon names from `ICON_SHORTLIST` in `pipeline/schema.py`),
    exactly 2 scenes with `"short": true`, real people only on name cards and never with invented dialogue,
    every source listed. Use only facts from your research file.

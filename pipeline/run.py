@@ -102,6 +102,11 @@ def main(argv: list[str] | None = None) -> int:
         set_status(a.ep, stage="rendered",
                    outputs={k: str(__import__('pathlib').Path(v).relative_to(ROOT)) for k, v in outs.items()})
         if not a.no_upload:
+            import os
+            if not os.environ.get("YT_REFRESH_TOKEN"):
+                print("YouTube is not connected yet (no YT_REFRESH_TOKEN secret), so the upload was skipped. "
+                      "The finished files are in the run's artifacts.")
+                return 0
             res = upload.run(a.ep)
             print(res)
         return 0

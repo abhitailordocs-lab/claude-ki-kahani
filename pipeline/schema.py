@@ -35,11 +35,17 @@ class Pop(BaseModel):
     icon: str
 
 
+EMOTIONS = ("calm", "warm", "dramatic", "serious", "proud", "smug", "stern", "playful", "joking", "excited",
+            "shocked", "curious", "confused", "worried", "suspicious", "eager", "sleepy", "sad", "whisper",
+            "laughing", "sighing", "nervous", "angry", "teasing", "neutral")
+
+
 class Line(BaseModel):
     speaker: Speaker
     emotion: str = "neutral"
     text: str = Field(min_length=1)
     pop: list[Pop] = []
+    pause_before: Optional[float] = Field(default=None, ge=0, le=3)  # seconds; leave out for automatic
 
 
 class NameCard(BaseModel):
@@ -120,6 +126,8 @@ def validate(data: dict) -> tuple[Script | None, list[str]]:
             problems.append(f"scene {s.id}: name_card.line is out of range")
         for i, ln in enumerate(s.lines):
             words += len(ln.text.split())
+            if ln.emotion.lower() not in EMOTIONS:
+                problems.append(f"scene {s.id} line {i}: emotion '{ln.emotion}' is not one of {', '.join(EMOTIONS)}")
             tokens = {_norm(w) for w in ln.text.split()}
             for p in ln.pop:
                 if not any(t.startswith(_norm(p.word)) for t in tokens if t):

@@ -40,7 +40,7 @@
         {
           "speaker": "bunty",
           "emotion": "worried",
-          "text": "Dadi, phone 2% pe hai aur kal ASSIGNMENT submit karna hai. Bas Claude se likhwa leta hoon.",
+          "text": "Dadi, phone 2% pe hai aur kal ASSIGNMENT submit karna hai. Bas, Claude se likhwa leta hoon.",
           "pop": [
             {
               "word": "assignment",
@@ -50,8 +50,8 @@
         },
         {
           "speaker": "dadi",
-          "emotion": "calm",
-          "text": "Jis Claude se roz kaam karwata hai, uski KAHANI pata hai?",
+          "emotion": "teasing",
+          "text": "Hmm. Jis Claude se roz kaam karwata hai... uski KAHANI pata hai?",
           "pop": [
             {
               "word": "kahani",
@@ -73,8 +73,9 @@
         {
           "speaker": "dadi",
           "emotion": "dramatic",
-          "text": "Toh sun. Ek samay ki baat hai.",
-          "pop": []
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5
         }
       ]
     },
@@ -94,8 +95,8 @@
       "lines": [
         {
           "speaker": "dadi",
-          "emotion": "dramatic",
-          "text": "2022 ki garmiyan thi. America mein ek chhoti si company ne ek bachcha banaya. Naam rakha CLAUDE. Bachcha taiyaar tha, baat karna seekh chuka tha.",
+          "emotion": "warm",
+          "text": "2022 ki garmiyan thi. America mein ek chhoti si company ne ek bachcha banaya. Naam rakha CLAUDE. Bachcha taiyaar tha... baat karna seekh chuka tha.",
           "pop": [
             {
               "word": "claude",
@@ -111,7 +112,7 @@
         },
         {
           "speaker": "dadi",
-          "emotion": "serious",
+          "emotion": "whisper",
           "text": "Nahi. CHHUPA ke rakha.",
           "pop": [
             {
@@ -145,7 +146,7 @@
         {
           "speaker": "bunty",
           "emotion": "suspicious",
-          "text": "Dadi, yeh aap bana rahi ho na?",
+          "text": "Dadi... yeh aap bana rahi ho na?",
           "pop": []
         },
         {
@@ -206,12 +207,12 @@
         {
           "speaker": "bunty",
           "emotion": "joking",
-          "text": "Helmet pehen ke bike chalao. Samajh gaya.",
+          "text": "Matlab helmet pehen ke bike chalao. Samajh gaya.",
           "pop": []
         },
         {
           "speaker": "dadi",
-          "emotion": "calm",
+          "emotion": "warm",
           "text": "Toh 2021 mein saat log alag ho gaye aur apni company banayi. ANTHROPIC. Unmein do bhai-behen bhi the, Dario aur Daniela Amodei.",
           "pop": [
             {
@@ -240,7 +241,7 @@
         {
           "speaker": "dadaji",
           "emotion": "sleepy",
-          "text": "Remote mere paas hai.",
+          "text": "Remote... mere paas hai.",
           "pop": []
         }
       ]
@@ -341,8 +342,8 @@
         },
         {
           "speaker": "dadi",
-          "emotion": "smug",
-          "text": "Haan. Samajh le chai jaisa. Haiku cutting, Sonnet regular, Opus poori KETTLE.",
+          "emotion": "playful",
+          "text": "Haan. Samajh le chai jaisa... Haiku cutting, Sonnet regular, Opus poori KETTLE.",
           "pop": [
             {
               "word": "kettle",
@@ -378,7 +379,7 @@
         },
         {
           "speaker": "bunty",
-          "emotion": "joking",
+          "emotion": "laughing",
           "text": "Matlab Claude bhi ab Silk Board signal pe phansta hai.",
           "pop": []
         },
@@ -391,7 +392,8 @@
               "word": "public",
               "icon": "Lock"
             }
-          ]
+          ],
+          "pause_before": 0.7
         },
         {
           "speaker": "dadi",
@@ -452,7 +454,7 @@
         },
         {
           "speaker": "dadi",
-          "emotion": "playful",
+          "emotion": "teasing",
           "text": "Kaha jaata hai ki naam ek mahaan SCIENTIST ke naam par rakha gaya. Kaun tha woh? Comment mein likho. Jawab Episode 2 mein.",
           "pop": [
             {
@@ -511,7 +513,8 @@
               "word": "dimaag",
               "icon": "Brain"
             }
-          ]
+          ],
+          "pause_before": 0.6
         }
       ]
     }
