@@ -14,7 +14,7 @@ channel:
 schedule:
   start_date: "2027-01-01"   # Episode 1 goes live on this date
   publish_time_ist: "19:00"  # every episode goes live at this time, India time
-  draft_window_days: 10      # the daily job drafts the next missing episode once it is due within this many days
+  draft_window_days: 18      # the morning run drafts the next missing episode once it is due within this many days
   recheck_days_before: 2     # re-check an approved script's facts this many days before it airs
 
 claude:
