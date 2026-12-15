@@ -1,0 +1,944 @@
+{
+  "episode": 2,
+  "title": "Naam ka Raaz",
+  "youtube_title": "Claude ka naam kahan se aaya? Claude Shannon ki kahani | Claude Ki Kahani Ep 2",
+  "description_hook": "Dadi ki kahani: 1948 mein ek aadmi ne duniya ko sikhaya ki har message 0 aur 1 mein bheja ja sakta hai. Unicycle chalane wala, juggling karne wala genius, Claude Shannon. Aur reports kehti hain, Claude ka naam unhi pe hai.",
+  "sources": [
+    {
+      "title": "Claude Shannon: Tinkerer, Prankster, and Father of Information Theory (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/tech-history/cyberspace/claude-shannon-tinkerer-prankster-and-father-of-information-theory"
+    },
+    {
+      "title": "Claude Shannon: Reluctant Father of the Digital Age (MIT Technology Review, 2001)",
+      "url": "https://www.technologyreview.com/2001/07/01/235669/claude-shannon-reluctant-father-of-the-digital-age/"
+    },
+    {
+      "title": "Profile of Claude Shannon, Inventor of Information Theory (Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/cross-check/profile-of-claude-shannon-inventor-of-information-theory/"
+    },
+    {
+      "title": "A Mathematical Theory of Communication (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English (Shannon, Bell System Technical Journal, Jan 1951)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf"
+    },
+    {
+      "title": "Large language models and the entropy of English (arXiv, Dec 2025)",
+      "url": "https://arxiv.org/html/2512.24969v1"
+    },
+    {
+      "title": "Ever tried Claude.AI? Meet the Michigander who inspired its name (Michigan Public, Jul 2026)",
+      "url": "https://www.michiganpublic.org/section/stateside/2026-07-27/ever-tried-claude-ai-meet-the-michigander-who-inspired-its-name"
+    },
+    {
+      "title": "Engineering the Foundation of AI (Michigan Alum, 2026)",
+      "url": "https://alumni.umich.edu/michigan-alum/engineering-the-foundation-of-ai/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "worried",
+          "text": "Dadi, network phir gaya. Message bheja, ek hi TICK aaya.",
+          "pop": [
+            {
+              "word": "tick",
+              "icon": "Check"
+            }
+          ],
+          "voice": "दादी, network फिर गया। Message भेजा, एक ही tick आया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Message jaata kaise hai, pata bhi hai?",
+          "pop": [],
+          "voice": "Message जाता कैसे है, पता भी है?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Haan. Hawa mein udke.",
+          "pop": [],
+          "voice": "हाँ। हवा में उड़के।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Usi hawa ka hisaab ek aadmi ne lagaya tha. Aur kal ka sawaal yaad hai? Claude ka NAAM kahan se aaya?",
+          "pop": [
+            {
+              "word": "naam",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "उसी हवा का हिसाब एक आदमी ने लगाया था। और कल का सवाल याद है? Claude का नाम कहाँ से आया?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, Claude 2022 mein taiyaar tha, par race ke darr se CHHUPA ke rakha gaya.",
+          "pop": [
+            {
+              "word": "chhupa",
+              "icon": "EyeOff"
+            }
+          ],
+          "voice": "कल दादी ने बताया, Claude 2022 में तैयार था, पर race के डर से छुपा के रखा गया।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "1948",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "1916 to 1937",
+      "name_card": {
+        "text": "Claude Shannon (1916-2001), father of information theory | Source: IEEE Spectrum",
+        "line": 0
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "1916 mein America ke MICHIGAN mein ek bachcha paida hua. Naam tha Claude. Claude SHANNON.",
+          "pop": [
+            {
+              "word": "michigan",
+              "icon": "MapPin"
+            },
+            {
+              "word": "shannon",
+              "icon": "Lightbulb"
+            }
+          ],
+          "voice": "1916 में America के Michigan में एक बच्चा पैदा हुआ। नाम था Claude. Claude Shannon."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Ek minute. Claude ek insaan tha?",
+          "pop": [],
+          "voice": "एक minute. Claude एक इंसान था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Pehle insaan tha. Machine baad mein aayi.",
+          "pop": [],
+          "voice": "पहले इंसान था। Machine बाद में आई।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Kaha jaata hai, Gaylord ke school se 1932 mein pass hua. Aur us school ki PRINCIPAL thi uski apni maa.",
+          "pop": [
+            {
+              "word": "principal",
+              "icon": "School"
+            }
+          ],
+          "voice": "कहा जाता है, Gaylord के school से 1932 में pass हुआ। और उस school की principal थी उसकी अपनी माँ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Bechara. Ghar pe bhi HOMEWORK, school mein bhi.",
+          "pop": [
+            {
+              "word": "homework",
+              "icon": "NotebookPen"
+            }
+          ],
+          "voice": "बेचारा। घर पे भी homework, school में भी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Phir 1936 mein University of Michigan se DEGREE li, maths aur engineering dono mein.",
+          "pop": [
+            {
+              "word": "degree",
+              "icon": "GraduationCap"
+            }
+          ],
+          "voice": "फिर 1936 में University of Michigan से degree ली, maths और engineering दोनों में।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Double degree? Yeh toh asli Sharma ji ka beta nikla.",
+          "pop": [],
+          "voice": "Double degree? ये तो असली शर्मा जी का बेटा निकला।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Phir MIT gaya. Wahan usne dekha ki bijli ke SWITCH sirf do baat jaante hain. On ya off. Haan ya na.",
+          "pop": [
+            {
+              "word": "switch",
+              "icon": "Plug"
+            }
+          ],
+          "voice": "फिर MIT गया। वहाँ उसने देखा कि बिजली के switch सिर्फ़ दो बात जानते हैं। On या off. हाँ या ना।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Aur usne George Boole ka purana LOGIC un switches pe laga diya. 1937 mein. Ek master's thesis mein.",
+          "pop": [
+            {
+              "word": "logic",
+              "icon": "Brain"
+            }
+          ],
+          "voice": "और उसने George Boole का पुराना logic उन switches पे लगा दिया। 1937 में। एक master's thesis में।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Switch mein logic? Kaise?",
+          "pop": [],
+          "voice": "Switch में logic? कैसे?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Do switch ek line mein lagao. Bulb tabhi jalega jab dono on. Yeh hai AND.",
+          "pop": [
+            {
+              "word": "and",
+              "icon": "Lightbulb"
+            }
+          ],
+          "voice": "दो switch एक line में लगाओ। Bulb तभी जलेगा जब दोनों on. ये है AND."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Agal-bagal lagao, koi bhi ek on, bulb jal gaya. Yeh hai OR.",
+          "pop": [],
+          "voice": "अगल-बगल लगाओ, कोई भी एक on, bulb जल गया। ये है OR."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab har computer ke andar jo zero-one chalta hai,",
+          "pop": [],
+          "voice": "मतलब हर computer के अंदर जो zero-one चलता है,"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "uski neev yahin padi. Log ise sadi ki sabse important THESIS kehte hain.",
+          "pop": [
+            {
+              "word": "thesis",
+              "icon": "ScrollText"
+            }
+          ],
+          "voice": "उसकी नींव यहीं पड़ी। लोग इसे सदी की सबसे important thesis कहते हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Shannon ne khud kaha, \"It just happened that no one else was familiar with both those fields at the same time.\"",
+          "pop": [],
+          "voice": "Shannon ने ख़ुद कहा, \"It just happened that no one else was familiar with both those fields at the same time.\""
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "smug",
+          "text": "Matlab maths aur engineering, dono padhne ka fayda.",
+          "pop": [],
+          "voice": "मतलब maths और engineering, दोनों पढ़ने का फ़ायदा।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "1948",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "1948",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Phir aaya 1948. Shannon tab BELL Labs mein tha, phone company AT&T ki research lab.",
+          "pop": [
+            {
+              "word": "bell",
+              "icon": "Bell"
+            }
+          ],
+          "voice": "फिर आया 1948. Shannon तब Bell Labs में था, phone company AT&T की research lab."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Aur usne ek PAPER likha. A Mathematical Theory of Communication.",
+          "pop": [
+            {
+              "word": "paper",
+              "icon": "FileText"
+            }
+          ],
+          "voice": "और उसने एक paper लिखा। A Mathematical Theory of Communication."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sleepy",
+          "text": "Naam sunke hi neend aa gayi.",
+          "pop": [],
+          "voice": "नाम सुनके ही नींद आ गई।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Neend udaane wala paper hai. Isne dikhaya ki koi bhi MESSAGE, 0 aur 1 ki bhasha mein bheja ja sakta hai.",
+          "pop": [
+            {
+              "word": "message",
+              "icon": "Mail"
+            }
+          ],
+          "voice": "नींद उड़ाने वाला paper है। इसने दिखाया कि कोई भी message, 0 और 1 की भाषा में भेजा जा सकता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur is 0 ya 1 ka naam pada, BIT. Yeh shabd print mein pehli baar chhapa.",
+          "pop": [
+            {
+              "word": "bit",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "और इस 0 या 1 का नाम पड़ा, bit. ये शब्द print में पहली बार छपा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Wahi bit? Jo Mbps mein hota hai? Jo mera data pack khaata hai?",
+          "pop": [],
+          "voice": "वही bit? जो Mbps में होता है? जो मेरा data pack खाता है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "laughing",
+          "text": "Wahi. Tera data pack bhi Shannon ki den hai.",
+          "pop": [],
+          "voice": "वही। तेरा data pack भी Shannon की देन है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Samajh. Main 1 se 8 ke beech ek NUMBER soch rahi hoon. Sirf haan-na wale sawaal pooch.",
+          "pop": [
+            {
+              "word": "number",
+              "icon": "Calculator"
+            }
+          ],
+          "voice": "समझ। मैं 1 से 8 के बीच एक number सोच रही हूँ। सिर्फ़ हाँ-ना वाले सवाल पूछ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "4 se bada hai?",
+          "pop": [],
+          "voice": "4 से बड़ा है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "neutral",
+          "text": "Na.",
+          "pop": [],
+          "voice": "ना।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "2 se bada?",
+          "pop": [],
+          "voice": "2 से बड़ा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "neutral",
+          "text": "Haan.",
+          "pop": [],
+          "voice": "हाँ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Toh 3 hai?",
+          "pop": [],
+          "voice": "तो 3 है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Haan! Teen sawaal, teen jawab. Yahi hai 3 bit ki information.",
+          "pop": [],
+          "voice": "हाँ! तीन सवाल, तीन जवाब। यही है 3 bit की information."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Usne yeh bhi nikaala ki har CHANNEL ki ek limit hoti hai. Usse zyada tez message bhejoge, toh galti aayegi hi.",
+          "pop": [
+            {
+              "word": "channel",
+              "icon": "Wifi"
+            }
+          ],
+          "voice": "उसने ये भी निकाला कि हर channel की एक limit होती है। उससे ज़्यादा तेज़ message भेजोगे, तो ग़लती आएगी ही।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Jaise Silk Board pe. Kitni bhi gaadiyan bhejo, speed fixed.",
+          "pop": [],
+          "voice": "जैसे Silk Board पे। कितनी भी गाड़ियाँ भेजो, speed fixed."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Bilkul. Is limit ko aaj bhi Shannon LIMIT kehte hain. Aur log usko kehte hain, INFORMATION theory ka baap.",
+          "pop": [
+            {
+              "word": "limit",
+              "icon": "Gauge"
+            },
+            {
+              "word": "information",
+              "icon": "Radio"
+            }
+          ],
+          "voice": "बिल्कुल। इस limit को आज भी Shannon limit कहते हैं। और लोग उसको कहते हैं, information theory का बाप।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "1948",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "1950",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Itna bada scientist. Bahut serious aadmi hoga.",
+          "pop": [],
+          "voice": "इतना बड़ा scientist. बहुत serious आदमी होगा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "laughing",
+          "text": "Serious? Woh Bell Labs ke corridor mein UNICYCLE chalata tha. Aur saath mein JUGGLING karta tha.",
+          "pop": [
+            {
+              "word": "unicycle",
+              "icon": "Activity"
+            },
+            {
+              "word": "juggling",
+              "icon": "Sparkles"
+            }
+          ],
+          "voice": "Serious? वो Bell Labs के corridor में unicycle चलाता था। और साथ में juggling करता था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Ek saath dono?",
+          "pop": [],
+          "voice": "एक साथ दोनों?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Haan. Aur 1950 mein usne ek mechanical CHOOHA banaya, Theseus. Jo khud bhool-bhulaiya ka raasta dhoondh leta tha.",
+          "pop": [
+            {
+              "word": "chooha",
+              "icon": "Bot"
+            }
+          ],
+          "voice": "हाँ। और 1950 में उसने एक mechanical चूहा बनाया, Theseus. जो ख़ुद भूल-भुलैया का रास्ता ढूँढ लेता था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Matlab 1950 mein hi robot bana diya?",
+          "pop": [],
+          "voice": "मतलब 1950 में ही robot बना दिया?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Robot jaisa hi. Uska dimaag maze ke neeche chhupe CIRCUITS the, aur ek magnet use kheenchta tha.",
+          "pop": [
+            {
+              "word": "circuits",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "Robot जैसा ही। उसका दिमाग़ maze के नीचे छुपे circuits थे, और एक magnet उसे खींचता था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "teasing",
+          "text": "Matlab asli dimaag parde ke peeche. Jaise humare ghar mein Dadi.",
+          "pop": [],
+          "voice": "मतलब असली दिमाग़ पर्दे के पीछे। जैसे हमारे घर में दादी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aur usi saal ek article likha, computer CHESS kaise khel sakta hai.",
+          "pop": [
+            {
+              "word": "chess",
+              "icon": "Crown"
+            }
+          ],
+          "voice": "और उसी साल एक article लिखा, computer chess कैसे खेल सकता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Kaha jaata hai, usne ek DABBA banaya. Switch on karo, toh andar se ek haath nikalta, switch off karta, aur wapas chala jaata.",
+          "pop": [
+            {
+              "word": "dabba",
+              "icon": "Package"
+            }
+          ],
+          "voice": "कहा जाता है, उसने एक डब्बा बनाया। Switch on करो, तो अंदर से एक हाथ निकलता, switch off करता, और वापस चला जाता।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Yeh toh main hoon. ALARM band, aur wapas so gaya.",
+          "pop": [
+            {
+              "word": "alarm",
+              "icon": "Clock"
+            }
+          ],
+          "voice": "ये तो मैं हूँ। Alarm बंद, और वापस सो गया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Woh khud kehta tha, \"I've spent lots of time on totally useless things.\"",
+          "pop": [],
+          "voice": "वो ख़ुद कहता था, \"I've spent lots of time on totally useless things.\""
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Useless cheezon pe time... yeh toh mera bhi talent hai.",
+          "pop": [],
+          "pause_before": 0.6,
+          "voice": "Useless चीज़ों पे time... ये तो मेरा भी talent है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye.",
+          "pop": [],
+          "voice": "आप सो जाइए।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "1948",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "1951",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Ab asli twist sun. January 1951 ka ek paper. Usmein ek KHEL tha.",
+          "pop": [
+            {
+              "word": "khel",
+              "icon": "Puzzle"
+            }
+          ],
+          "voice": "अब असली twist सुन। January 1951 का एक paper. उसमें एक खेल था।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ek insaan ko kuch text dikhao, aur poocho, agla AKSHAR kya hoga?",
+          "pop": [
+            {
+              "word": "akshar",
+              "icon": "Languages"
+            }
+          ],
+          "voice": "एक इंसान को कुछ text दिखाओ, और पूछो, अगला अक्षर क्या होगा?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Yeh toh phone ka AUTOCOMPLETE hai.",
+          "pop": [
+            {
+              "word": "autocomplete",
+              "icon": "Keyboard"
+            }
+          ],
+          "voice": "ये तो phone का autocomplete है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ek test. Chai mein thodi aur,",
+          "pop": [],
+          "voice": "एक test. चाय में थोड़ी और,"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "CHEENI!",
+          "pop": [
+            {
+              "word": "cheeni",
+              "icon": "Coffee"
+            }
+          ],
+          "voice": "चीनी!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Dekha? Tune agla shabd guess kar liya. Shannon ne yahi naapa, ki English kitni guess ho sakti hai.",
+          "pop": [],
+          "voice": "देखा? तूने अगला शब्द guess कर लिया। Shannon ने यही नापा, कि English कितनी guess हो सकती है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Aur yahi khel... aaj ke AI ka dil hai.",
+          "pop": [],
+          "pause_before": 0.7,
+          "voice": "और यही खेल... आज के AI का दिल है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Claude jaise MODEL ko training mein yahi sikhaaya jaata hai. Pichle shabd dekho, agla TOKEN guess karo.",
+          "pop": [
+            {
+              "word": "model",
+              "icon": "BrainCircuit"
+            },
+            {
+              "word": "token",
+              "icon": "Layers"
+            }
+          ],
+          "voice": "Claude जैसे model को training में यही सिखाया जाता है। पिछले शब्द देखो, अगला token guess करो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Matlab jo game Shannon ne kaagaz pe khela,",
+          "pop": [],
+          "voice": "मतलब जो game Shannon ने काग़ज़ पे खेला,"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "wahi aaj machine khelti hai. Din raat.",
+          "pop": [],
+          "voice": "वही आज machine खेलती है। दिन रात।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "sad",
+          "text": "Shannon 2001 mein chala gaya. Claude ko dekh nahi paaya.",
+          "pop": [],
+          "voice": "Shannon 2001 में चला गया। Claude को देख नहीं पाया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh isiliye naam Claude?",
+          "pop": [],
+          "voice": "तो इसीलिए नाम Claude?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Reports ke hisaab se, haan. New York Times ne likha ki Claude naam Shannon ko ek SALAAM hai.",
+          "pop": [
+            {
+              "word": "salaam",
+              "icon": "Medal"
+            }
+          ],
+          "voice": "Reports के हिसाब से, हाँ। New York Times ने लिखा कि Claude नाम Shannon को एक सलाम है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Isliye Dadi poore yakeen se nahi, 'kaha jaata hai' bolti hai.",
+          "pop": [],
+          "voice": "इसलिए दादी पूरे यक़ीन से नहीं, 'कहा जाता है' बोलती है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Dadi ka FACT-CHECK department bhi hai.",
+          "pop": [
+            {
+              "word": "fact-check",
+              "icon": "Search"
+            }
+          ],
+          "voice": "दादी का fact-check department भी है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Haan. Aur usmein sirf ek employee hai. Main.",
+          "pop": [],
+          "voice": "हाँ। और उसमें सिर्फ़ एक employee है। मैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Socho. Jis aadmi ne message ko 0 aur 1 mein todna sikhaya, aaj shayad usi ke naam ka AI tujhse Hinglish mein baat karta hai.",
+          "pop": [],
+          "voice": "सोचो। जिस आदमी ने message को 0 और 1 में तोड़ना सिखाया, आज शायद उसी के नाम का AI तुझसे Hinglish में बात करता है।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. Bit shabd ka idea Shannon ka nahi tha. Bell Labs ke ek SAATHI ne diya tha. Kaun?",
+          "pop": [
+            {
+              "word": "saathi",
+              "icon": "Handshake"
+            }
+          ],
+          "voice": "अब सवाल। Bit शब्द का idea Shannon का नहीं था। Bell Labs के एक साथी ने दिया था। कौन?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Mera guess, unka intern.",
+          "pop": [],
+          "voice": "मेरा guess, उनका intern."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Hint do na, Dadi.",
+          "pop": [],
+          "voice": "Hint दो ना, दादी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Hint: woh bhi Bell Labs mein tha, aur uska pehla naam J se shuru hota hai.",
+          "pop": [],
+          "voice": "Hint: वो भी Bell Labs में था, और उसका पहला नाम J से शुरू होता है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "J se? Jugaad?",
+          "pop": [],
+          "voice": "J से? जुगाड़?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Jugaad nahi, dimaag lagao.",
+          "pop": [],
+          "voice": "जुगाड़ नहीं, दिमाग़ लगाओ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Theek hai, sochta hoon.",
+          "pop": [],
+          "voice": "ठीक है, सोचता हूँ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "MessageSquare"
+            }
+          ],
+          "voice": "Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 1948 mein Claude Shannon ne har message ko BITS mein tod diya, aur reports kehti hain, AI Claude ka naam unhi pe hai.",
+          "pop": [
+            {
+              "word": "bits",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "तो आज की कहानी: 1948 में Claude Shannon ने हर message को bits में तोड़ दिया, और reports कहती हैं, AI Claude का नाम उन्हीं पे है।"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Jawab, John TUKEY. Shannon ke saathi.",
+          "pop": [
+            {
+              "word": "tukey",
+              "icon": "User"
+            }
+          ],
+          "voice": "जवाब, John Tukey. Shannon के साथी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal 2017 mein chalenge. Ek aur PAPER... jisne poori duniya badal di.",
+          "pop": [
+            {
+              "word": "paper",
+              "icon": "Newspaper"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कल 2017 में चलेंगे। एक और paper... जिसने पूरी दुनिया बदल दी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Phir se paper? Dadi, exam ki yaad mat dilao.",
+          "pop": [],
+          "voice": "फिर से paper? दादी, exam की याद मत दिलाओ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Darr mat. Yeh paper padhna nahi, sirf sunna hai. Ab so ja.",
+          "pop": [],
+          "voice": "डर मत। ये paper पढ़ना नहीं, सिर्फ़ सुनना है। अब सो जा।"
+        }
+      ]
+    }
+  ],
+  "thumbnail_text": "NAAM KA RAAZ?"
+}
