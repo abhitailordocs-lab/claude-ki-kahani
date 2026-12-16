@@ -1,0 +1,47 @@
+{
+  "episode": 3,
+  "summary": "In June 2017 eight researchers working at Google posted 'Attention Is All You Need' to arXiv. It proposed the Transformer, a network built only on attention that dropped recurrence (reading one word at a time) and convolutions. It set translation records after 3.5 days of training on eight GPUs, was presented at NIPS 2017 in Long Beach, and became the base of the GPT family (OpenAI, 2018) and of the transformer language models Anthropic's researchers have been reverse-engineering since 2021.",
+  "facts": [
+    {"fact": "The paper 'Attention Is All You Need' was first submitted to arXiv on 12 June 2017.", "date": "2017-06-12", "source_title": "Attention Is All You Need (arXiv 1706.03762)", "source_url": "https://arxiv.org/abs/1706.03762", "confidence": "confirmed"},
+    {"fact": "It has eight authors: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser and Illia Polosukhin.", "date": "2017-06-12", "source_title": "Attention Is All You Need (arXiv 1706.03762)", "source_url": "https://arxiv.org/abs/1706.03762", "confidence": "confirmed"},
+    {"fact": "The paper's footnote says 'Equal contribution. Listing order is random.'", "date": "2017-06-12", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "Authors were at Google Brain and Google Research; Aidan Gomez is listed at the University of Toronto with the note 'Work performed while at Google Brain'.", "date": "2017-06-12", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "Per the paper's contribution note, Jakob Uszkoreit proposed replacing RNNs with self-attention and started the effort to evaluate the idea.", "date": "2017-06-12", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "Ashish Vaswani, with Illia Polosukhin, designed and implemented the first Transformer models.", "date": "2017-06-12", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "Noam Shazeer proposed scaled dot-product attention, multi-head attention and the parameter-free position representation.", "date": "2017-06-12", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "The Transformer is 'based solely on attention mechanisms, dispensing with recurrence and convolutions entirely' (older models read text one step at a time).", "date": "2017-06-12", "source_title": "Attention Is All You Need (arXiv abstract)", "source_url": "https://arxiv.org/abs/1706.03762", "confidence": "confirmed"},
+    {"fact": "It scored 28.4 BLEU on WMT 2014 English-to-German, beating the previous best results, including ensembles, by over 2 BLEU.", "date": "2017-06-12", "source_title": "Attention Is All You Need (arXiv abstract)", "source_url": "https://arxiv.org/abs/1706.03762", "confidence": "confirmed"},
+    {"fact": "On WMT 2014 English-to-French it set a single-model record of 41.8 BLEU after training for 3.5 days on eight GPUs (8 NVIDIA P100s), a small fraction of the cost of the best earlier models.", "date": "2017-06-12", "source_title": "Attention Is All You Need (arXiv abstract and PDF section 5.2)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "The paper was presented at the 31st Conference on Neural Information Processing Systems (NIPS 2017) in Long Beach, California.", "date": "2017-12-01", "source_title": "Attention Is All You Need (PDF, v7)", "source_url": "https://arxiv.org/pdf/1706.03762v7", "confidence": "confirmed"},
+    {"fact": "On 11 June 2018 OpenAI described its approach as 'a combination of two existing ideas: transformers and unsupervised pre-training'; this was the first GPT model.", "date": "2018-06-11", "source_title": "Improving language understanding with unsupervised learning (OpenAI)", "source_url": "https://openai.com/index/language-unsupervised/", "confidence": "confirmed"},
+    {"fact": "GPT stands for generative pre-trained transformer; OpenAI introduced GPT-1 in 2018.", "date": "2018-06-11", "source_title": "Generative pre-trained transformer (Wikipedia)", "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer", "confidence": "confirmed"},
+    {"fact": "On 22 December 2021 Anthropic published 'A Mathematical Framework for Transformer Circuits', taking 'initial, very preliminary steps towards reverse-engineering transformers'.", "date": "2021-12-22", "source_title": "A Mathematical Framework for Transformer Circuits", "source_url": "https://transformer-circuits.pub/2021/framework/", "confidence": "confirmed"},
+    {"fact": "Anthropic says Claude's pretraining teaches language 'through methods like word prediction' on large, diverse data.", "date": "2026-10-02", "source_title": "Anthropic Transparency Hub, Model Report", "source_url": "https://www.anthropic.com/transparency", "confidence": "confirmed"},
+    {"fact": "At NVIDIA GTC on 20 March 2024 Jensen Huang hosted a panel with seven of the paper's eight authors.", "date": "2024-03-20", "source_title": "'You Transformed the World,' NVIDIA CEO Tells Researchers Behind Landmark AI Paper (NVIDIA blog)", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen", "confidence": "confirmed"},
+    {"fact": "NVIDIA wrote in March 2024 that the paper had been cited more than 100,000 times.", "date": "2024-03-21", "source_title": "NVIDIA blog, GTC 2024 transformer panel", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen", "confidence": "reported"},
+    {"fact": "By March 2024 authors had co-founded companies including Character.AI (Shazeer), Cohere (Gomez), Sakana AI (Jones), NEAR Protocol (Polosukhin) and Inceptive (Uszkoreit).", "date": "2024-03-21", "source_title": "NVIDIA blog, GTC 2024 transformer panel", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen", "confidence": "confirmed"},
+    {"fact": "In 2016 the paper 'Concrete Problems in AI Safety' (Amodei and others) was posted to arXiv (next episode's topic).", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (arXiv 1606.06565)", "source_url": "https://arxiv.org/abs/1606.06565v1", "confidence": "single_source"}
+  ],
+  "quotes": [
+    {"speaker": "Paper abstract (Vaswani et al.)", "quote": "based solely on attention mechanisms, dispensing with recurrence and convolutions entirely", "source_url": "https://arxiv.org/abs/1706.03762"},
+    {"speaker": "Jensen Huang", "quote": "Everything that we're enjoying today can be traced back to that moment", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen"},
+    {"speaker": "Noam Shazeer", "quote": "We could have done the industrial revolution on the steam engine, but it would just have been a pain", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen"},
+    {"speaker": "Aidan Gomez", "quote": "I think the world needs something better than the transformer", "source_url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen"},
+    {"speaker": "Paper footnote", "quote": "Equal contribution. Listing order is random.", "source_url": "https://arxiv.org/pdf/1706.03762v7"}
+  ],
+  "explainer": "Before 2017 the best translation models (RNNs) read a sentence one word at a time, each step waiting for the last, so they were slow to train and forgot early words. The Transformer drops that: every word looks at every other word at once ('attention') and decides which ones matter for it, e.g. in 'Bunty ne Dadi ko chai di kyunki woh thaki thi' the word 'woh' attends to 'Dadi'. Multi-head attention means several such looks in parallel, each catching a different relation. Because nothing waits in line, the work runs in parallel on GPUs, which is why it trained in days and could later be scaled up into GPT-style next-word predictors.",
+  "funny_angles": [
+    "RNN reading word by word = government office queue / one-by-one roll call; Transformer = family WhatsApp group where everyone reads everything at once",
+    "Author order is random: Bunty wishes his group project worked like that",
+    "Title sounds like a Bollywood love song; Bunty assumes it is a romance",
+    "Attention: Dadi notices everything in the house at once, Bunty can't pay attention in class",
+    "3.5 days of training vs Bunty's 3.5 days of exam prep"
+  ],
+  "avoid": [
+    "Do not say Anthropic has published that Claude is a transformer; Anthropic has not published Claude's full architecture. Say only that Anthropic's research reverse-engineers transformer language models and that Claude learns through word prediction.",
+    "Do not claim the origin of the title or of the name 'Transformer' (not verified this run).",
+    "Do not state authors' current jobs; only what NVIDIA reported in March 2024.",
+    "Do not give the authors invented dialogue; only quote published words.",
+    "No company logos."
+  ]
+}
