@@ -1,0 +1,881 @@
+{
+  "episode": 3,
+  "title": "Ek Paper ne Duniya Badli",
+  "youtube_title": "GPT ka T kya hai? 2017 ka Transformer paper | Claude Ki Kahani Ep 3",
+  "description_hook": "Dadi ki kahani: 12 June 2017 ko Google ke aath researchers ne ek paper daala, Attention Is All You Need. Line mein ek-ek shabd padhna band, sab ek saath. Isi Transformer se GPT ka T aaya, aur aaj ke AI ki neev padi.",
+  "thumbnail_text": "EK PAPER, POORI DUNIYA",
+  "sources": [
+    {
+      "title": "Attention Is All You Need (Vaswani et al., arXiv 1706.03762)",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "Attention Is All You Need, full paper PDF (v7)",
+      "url": "https://arxiv.org/pdf/1706.03762v7"
+    },
+    {
+      "title": "Improving language understanding with unsupervised learning (OpenAI, June 2018)",
+      "url": "https://openai.com/index/language-unsupervised/"
+    },
+    {
+      "title": "Generative pre-trained transformer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer"
+    },
+    {
+      "title": "A Mathematical Framework for Transformer Circuits (Anthropic, Dec 2021)",
+      "url": "https://transformer-circuits.pub/2021/framework/"
+    },
+    {
+      "title": "Anthropic Transparency Hub, Model Report",
+      "url": "https://www.anthropic.com/transparency"
+    },
+    {
+      "title": "'You Transformed the World,' NVIDIA CEO Tells Researchers Behind Landmark AI Paper (NVIDIA blog, Mar 2024)",
+      "url": "https://blogs.nvidia.com/blog/gtc-2024-transformer-ai-research-panel-jensen"
+    },
+    {
+      "title": "Concrete Problems in AI Safety (arXiv 1606.06565)",
+      "url": "https://arxiv.org/abs/1606.06565v1"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "angry",
+          "text": "Dadi, group PROJECT mein chaar log hain. Kaam main akela kar raha hoon.",
+          "voice": "दादी, group project में चार लोग हैं। काम मैं अकेला कर रहा हूँ।",
+          "pop": [
+            {
+              "word": "project",
+              "icon": "Users"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Aur naam kiska sabse upar jaayega?",
+          "voice": "और नाम किसका सबसे ऊपर जाएगा?",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Jiska surname A se shuru hota hai. Hamesha.",
+          "voice": "जिसका surname A से शुरू होता है। हमेशा।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aaj ek aise PAPER ki kahani, jismein aath log the. Aur naamon ka order, LOTTERY se.",
+          "voice": "आज एक ऐसे paper की कहानी, जिसमें आठ लोग थे। और नामों का order, lottery से।",
+          "pop": [
+            {
+              "word": "paper",
+              "icon": "FileText"
+            },
+            {
+              "word": "lottery",
+              "icon": "Gift"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Lottery se?",
+          "voice": "Lottery से?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "voice": "तो सुन... एक समय की बात है।",
+          "pop": [],
+          "pause_before": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, Claude SHANNON ne 1948 mein har message ko 0 aur 1 mein tod diya, aur agla shabd guess karne ka khel khela.",
+          "voice": "कल दादी ने बताया, Claude Shannon ने 1948 में हर message को 0 और 1 में तोड़ दिया, और अगला शब्द guess करने का खेल खेला।",
+          "pop": [
+            {
+              "word": "shannon",
+              "icon": "Lightbulb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2017",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2017",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "2017. GOOGLE ke research office mein kuch log ek sawaal se pareshaan the. Machine se TRANSLATION kaise karwayein, tez aur sahi?",
+          "voice": "2017. Google के research office में कुछ लोग एक सवाल से परेशान थे। Machine से translation कैसे करवाएँ, तेज़ और सही?",
+          "pop": [
+            {
+              "word": "google",
+              "icon": "Building"
+            },
+            {
+              "word": "translation",
+              "icon": "Languages"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab machine se ek bhasha se doosri bhasha?",
+          "voice": "मतलब machine से एक भाषा से दूसरी भाषा?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Haan. Par us zamaane ke best models ek-ek SHABD karke padhte the. Pehla shabd, phir doosra, phir teesra.",
+          "voice": "था। पर उस ज़माने के best models एक-एक शब्द करके पढ़ते थे। पहला शब्द, फिर दूसरा, फिर तीसरा।",
+          "pop": [
+            {
+              "word": "shabd",
+              "icon": "BookOpen"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Jaise sarkari office ki LINE. Agla tabhi jab pichhla nipte.",
+          "voice": "जैसे सरकारी office की line. अगला तभी जब पिछला निपटे।",
+          "pop": [
+            {
+              "word": "line",
+              "icon": "Hourglass"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Bilkul. Inhe RNN kehte the. Aur line jitni lambi, kaam utna dheema.",
+          "voice": "बिल्कुल। इन्हें RNN कहते थे। और line जितनी लम्बी, काम उतना धीमा।",
+          "pop": [
+            {
+              "word": "rnn",
+              "icon": "Timer"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Jaise ration ki dukaan. Pehle wala hile, tab mera number aaye.",
+          "voice": "जैसे ration की दुकान। पहले वाला हिले, तब मेरा number आए।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Tab Jakob USZKOREIT naam ke researcher ne ek idea rakha. Line hatao. Sirf ATTENTION rakho.",
+          "voice": "तब Jakob Uszkoreit नाम के researcher ने एक idea रखा। Line हटाओ। सिर्फ़ attention रखो।",
+          "pop": [
+            {
+              "word": "uszkoreit",
+              "icon": "User"
+            },
+            {
+              "word": "attention",
+              "icon": "Eye"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Attention? Woh toh teacher class mein maangti hai.",
+          "voice": "Attention? वो तो teacher class में माँगती है।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Aur tu kabhi deta nahi. Isliye yeh kahani dhyaan se sun.",
+          "voice": "और तू कभी देता नहीं। इसलिए ये कहानी ध्यान से सुन।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Ashish VASWANI ne, Illia Polosukhin ke saath, pehle Transformer models banaye. Aur Noam SHAZEER ne multi-head attention ka idea diya.",
+          "voice": "Ashish Vaswani ने, Illia Polosukhin के साथ, पहले Transformer models बनाए। और Noam Shazeer ने multi-head attention का idea दिया।",
+          "pop": [
+            {
+              "word": "vaswani",
+              "icon": "User"
+            },
+            {
+              "word": "shazeer",
+              "icon": "User"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Transformer? Bijli wala? Jo baarish mein phat jaata hai?",
+          "voice": "Transformer? बिजली वाला? जो बारिश में फट जाता है?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Woh nahi. Yeh naya MODEL tha, jo shabdon ko line mein nahi, ek saath dekhta tha.",
+          "voice": "वो नहीं। ये नया model था, जो शब्दों को line में नहीं, एक साथ देखता था।",
+          "pop": [
+            {
+              "word": "model",
+              "icon": "BrainCircuit"
+            }
+          ]
+        }
+      ],
+      "name_card": {
+        "text": "Jakob Uszkoreit, Ashish Vaswani, Noam Shazeer | co-authors, Attention Is All You Need | Source: arXiv",
+        "line": 6
+      }
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2017",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Attention",
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Samajh. Ek line sun. Bunty ne Dadi ko chai di, kyunki woh thaki thi.",
+          "voice": "समझ। एक line सुन। Bunty ने दादी को चाय दी, क्योंकि वो थकी थी।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Ab bata. WOH kaun?",
+          "voice": "अब बता। वो कौन?",
+          "pop": [
+            {
+              "word": "woh",
+              "icon": "BadgeQuestionMark"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Aap! Thaki toh aap thi.",
+          "voice": "आप! थकी तो आप थी।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Tune kaise jaana? Tune poori line ek saath dekhi, aur woh ko seedha Dadi se JODA.",
+          "voice": "तूने कैसे जाना? तूने पूरी line एक साथ देखी, और वो को सीधा दादी से जोड़ा।",
+          "pop": [
+            {
+              "word": "joda",
+              "icon": "Link"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Yahi hai attention. Har shabd, baaki har shabd ko dekhta hai, aur poochta hai, mere liye kaun ZAROORI hai?",
+          "voice": "यही है attention. हर शब्द, बाक़ी हर शब्द को देखता है, और पूछता है, मेरे लिए कौन ज़रूरी है?",
+          "pop": [
+            {
+              "word": "zaroori",
+              "icon": "Target"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur multi-head?",
+          "voice": "और multi-head?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Ek saath kai NAZAR. Ek nazar dekhe kaun kisko de raha hai. Doosri dekhe kab, kyun.",
+          "voice": "एक साथ कई नज़र। एक नज़र देखे कौन किसको दे रहा है। दूसरी देखे कब, क्यों।",
+          "pop": [
+            {
+              "word": "nazar",
+              "icon": "Eye"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Jaise shaadi mein MAUSI. Ek nazar khaane pe, ek dulhe pe, ek mere result pe.",
+          "voice": "जैसे शादी में मौसी। एक नज़र खाने पे, एक दूल्हे पे, एक मेरे result पे।",
+          "pop": [
+            {
+              "word": "mausi",
+              "icon": "Users"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "laughing",
+          "text": "Haan, wahi. Paper ne khud likha, yeh model, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+          "voice": "हाँ, वही। Paper ने ख़ुद लिखा, ये model, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Hindi mein, Dadi.",
+          "voice": "Hindi में, दादी।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Line wala kaam band. Sirf attention.",
+          "voice": "Line वाला काम बंद। सिर्फ़ attention.",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Par ek saath dekhne se fayda kya?",
+          "voice": "पर एक साथ देखने से फ़ायदा क्या?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "excited",
+          "text": "Jab koi line mein nahi khada, toh saara kaam ek saath ho sakta hai. Aur GPU yahi karne mein ustaad hai.",
+          "voice": "जब कोई line में नहीं खड़ा, तो सारा काम एक साथ हो सकता है। और GPU यही करने में उस्ताद है।",
+          "pop": [
+            {
+              "word": "gpu",
+              "icon": "Cpu"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab saare students ek saath exam likh rahe, ek-ek karke nahi?",
+          "voice": "मतलब सारे students एक साथ exam लिख रहे, एक-एक करके नहीं?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Haan. Isliye yeh tez bhi tha, aur sasta bhi.",
+          "voice": "हाँ। इसलिए ये तेज़ भी था, और सस्ता भी।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Noam Shazeer ne 2024 mein kaha, We could have done the industrial revolution on the steam engine, but it would just have been a pain.",
+          "voice": "Noam Shazeer ने 2024 में कहा, We could have done the industrial revolution on the steam engine, but it would just have been a pain.",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Matlab purane model STEAM engine the, aur yeh bijli.",
+          "voice": "मतलब पुराने model steam engine थे, और ये बिजली।",
+          "pop": [
+            {
+              "word": "steam",
+              "icon": "Factory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2017",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "12 June 2017",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "12 June 2017. Paper internet pe aaya. Naam tha, Attention Is All You Need.",
+          "voice": "12 June 2017. Paper internet पे आया। नाम था, Attention Is All You Need.",
+          "pop": [
+            {
+              "word": "june",
+              "icon": "Calendar"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "teasing",
+          "text": "Yeh paper hai ya Bollywood ka GAANA?",
+          "voice": "ये paper है या Bollywood का गाना?",
+          "pop": [
+            {
+              "word": "gaana",
+              "icon": "Radio"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Gaana nahi, record. English se German translation mein 28.4 ka SCORE. Pichhle sabse best se 2 point zyada.",
+          "voice": "गाना नहीं, record. English से German translation में 28.4 का score. पिछले सबसे best से 2 point ज़्यादा।",
+          "pop": [
+            {
+              "word": "score",
+              "icon": "Trophy"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "excited",
+          "text": "Aur English se French mein naya record. Sirf 3.5 din ki TRAINING, aath GPU pe.",
+          "voice": "और English से French में नया record. सिर्फ़ 3.5 दिन की training, आठ GPU पे।",
+          "pop": [
+            {
+              "word": "training",
+              "icon": "Zap"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "3.5 din? Itne mein toh main exam ka syllabus bhi nahi khol paata.",
+          "voice": "3.5 दिन? इतने में तो मैं exam का syllabus भी नहीं खोल पाता।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aur GPU bhi NVIDIA ke P100. Aath ke aath ek hi kaam pe.",
+          "voice": "और GPU भी NVIDIA के P100. आठ के आठ एक ही काम पे।",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Mere laptop mein toh ek bhi dhang ka GPU nahi.",
+          "voice": "मेरे laptop में तो एक भी ढंग का GPU नहीं।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Aur purane best models ka kharcha isse kahin zyada tha.",
+          "voice": "और पुराने best models का खर्चा इससे कहीं ज़्यादा था।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab mazedaar baat. Aath AUTHORS. Aur paper mein likha, sabka yogdaan barabar. Naamon ka order, random.",
+          "voice": "अब मज़ेदार बात। आठ authors. और paper में लिखा, सबका योगदान बराबर। नामों का order, random.",
+          "pop": [
+            {
+              "word": "authors",
+              "icon": "Users"
+            },
+            {
+              "word": "random",
+              "icon": "Puzzle"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Kaash mera group project bhi aisa hota!",
+          "voice": "काश मेरा group project भी ऐसा होता!",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Usi saal yeh paper NIPS 2017 conference mein pesh hua, Long Beach, California mein.",
+          "voice": "उसी साल ये paper NIPS 2017 conference में पेश हुआ, Long Beach, California में।",
+          "pop": [
+            {
+              "word": "nips",
+              "icon": "Mic"
+            }
+          ]
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Attention is all you need... shaadi ke pachaas saal yahi toh maang raha hoon.",
+          "voice": "Attention is all you need... शादी के पचास साल यही तो माँग रहा हूँ।",
+          "pop": [],
+          "pause_before": 0.8
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Wahan aapko poora attention milega.",
+          "voice": "आप सो जाइए। वहाँ आपको पूरा attention मिलेगा।",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "2017",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2017 se aaj tak",
+      "short": true,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Achha Dadi, translation toh theek. Par isse Claude kaise aaya?",
+          "voice": "अच्छा दादी, translation तो ठीक। पर इससे Claude कैसे आया?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Dhyaan se. 2018 mein OPENAI ne ek model banaya. Usne kaha, hum do purane idea jod rahe hain, transformers aur pre-training.",
+          "voice": "ध्यान से। 2018 में OpenAI ने एक model बनाया। उसने कहा, हम दो पुराने idea जोड़ रहे हैं, transformers और pre-training.",
+          "pop": [
+            {
+              "word": "openai",
+              "icon": "Building"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Uska naam pada GPT. Generative Pre-trained TRANSFORMER.",
+          "voice": "उसका नाम पड़ा GPT. Generative Pre-trained Transformer.",
+          "pop": [
+            {
+              "word": "transformer",
+              "icon": "Zap"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "GPT mein jo T hai, woh yahi Transformer hai?",
+          "voice": "GPT में जो T है, वो यही Transformer है?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Wahi. Aur Shannon wala khel yaad hai? Agla shabd guess karo?",
+          "voice": "वही। और Shannon वाला खेल याद है? अगला शब्द guess करो?",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Haan, chai mein thodi aur, cheeni.",
+          "voice": "हाँ, चाय में थोड़ी और, चीनी।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Anthropic bhi kehta hai, Claude ne bhasha seekhi, WORD prediction jaise tareekon se. Shannon ka khel, aur Transformer jaisi machines, ek saath aaye.",
+          "voice": "Anthropic भी कहता है, Claude ने भाषा सीखी, word prediction जैसे तरीक़ों से। Shannon का खेल, और Transformer जैसी machines, एक साथ आए।",
+          "pop": [
+            {
+              "word": "word",
+              "icon": "Keyboard"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "suspicious",
+          "text": "Toh Claude ke andar bhi Transformer hai?",
+          "voice": "तो Claude के अंदर भी Transformer है?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Anthropic ne Claude ka poora NAKSHA public nahi kiya. Par 22 December 2021 ko unki research team ne transformer models ko andar se kholne ka paper chhapa.",
+          "voice": "Anthropic ने Claude का पूरा नक्शा public नहीं किया। पर 22 December 2021 को उनकी research team ने transformer models को अंदर से खोलने का paper छापा।",
+          "pop": [
+            {
+              "word": "naksha",
+              "icon": "Map"
+            },
+            {
+              "word": "research",
+              "icon": "Microscope"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Matlab mechanic ne engine khol ke dekha.",
+          "voice": "मतलब mechanic ने engine खोल के देखा।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur yeh paper itna pada gaya ki NVIDIA ke hisaab se March 2024 tak, 1 LAKH se zyada baar cite hua.",
+          "voice": "और ये paper इतना पढ़ा गया कि NVIDIA के हिसाब से March 2024 तक, 1 लाख से ज़्यादा बार cite हुआ।",
+          "pop": [
+            {
+              "word": "lakh",
+              "icon": "TrendingUp"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Usi mahine Jensen HUANG ne saat authors ko ek stage pe bulaaya, aur kaha, Everything that we're enjoying today can be traced back to that moment.",
+          "voice": "उसी महीने Jensen Huang ने सात authors को एक stage पे बुलाया, और कहा, Everything that we're enjoying today can be traced back to that moment.",
+          "pop": [
+            {
+              "word": "huang",
+              "icon": "Award"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur woh aath log ab?",
+          "voice": "और वो आठ लोग अब?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "2024 tak kai logon ne apni COMPANY khol li. Cohere, Character.AI, Sakana AI.",
+          "voice": "2024 तक कई लोगों ने अपनी company खोल ली। Cohere, Character.AI, Sakana AI.",
+          "pop": [
+            {
+              "word": "company",
+              "icon": "Rocket"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Aur Aidan Gomez ne usi stage pe kaha, I think the world needs something better than the transformer.",
+          "voice": "और Aidan Gomez ने उसी stage पे कहा, I think the world needs something better than the transformer.",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Khud ka banaya, khud hi upgrade maang rahe hain. Asli engineer.",
+          "voice": "ख़ुद का बनाया, ख़ुद ही upgrade माँग रहे हैं। असली engineer.",
+          "pop": []
+        }
+      ],
+      "name_card": {
+        "text": "Jensen Huang, NVIDIA CEO, GTC 2024 panel | Source: NVIDIA blog",
+        "line": 11
+      }
+    },
+    {
+      "id": "s7",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. Transformer paper ka English se French record, kitne din ki training mein bana?",
+          "voice": "अब सवाल। Transformer paper का English से French record, कितने दिन की training में बना?",
+          "pop": []
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Mera guess, ek SAAL. Mere assignment jitna.",
+          "voice": "मेरा guess, एक साल। मेरे assignment जितना।",
+          "pop": [
+            {
+              "word": "saal",
+              "icon": "Calendar"
+            }
+          ]
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Ek baar phir kahani sun le. Jawab usi mein hai.",
+          "voice": "एक बार फिर कहानी सुन ले। जवाब उसी में है।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Comment mein likho. JAWAB episode ke end mein.",
+          "voice": "Comment में लिखो। जवाब episode के end में।",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "MessageSquare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 2017 mein Google ke aath logon ne Transformer banaya, jo saare shabd ek saath dekhta hai. Aur GPT ka T wahi hai.",
+          "voice": "तो आज की कहानी: 2017 में Google के आठ लोगों ने Transformer बनाया, जो सारे शब्द एक साथ देखता है। और GPT का T वही है।",
+          "pop": []
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Jawab, sirf 3.5 DIN. Aath GPU pe.",
+          "voice": "जवाब, सिर्फ़ 3.5 दिन। आठ GPU पे।",
+          "pop": [
+            {
+              "word": "din",
+              "icon": "Clock"
+            }
+          ]
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "voice": "और कल?",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal ek saal peeche, 2016 mein. Ek paper, jo AI ki SAFETY pe tha... aur ek naam, jo is kahani mein baar baar aayega.",
+          "voice": "कल एक साल पीछे, 2016 में। एक paper, जो AI की safety पे था... और एक नाम, जो इस कहानी में बार बार आएगा।",
+          "pop": [
+            {
+              "word": "safety",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "pause_before": 0.6
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Phir se paper? Dadi, mera semester bhi itne paper nahi deta.",
+          "voice": "फिर से paper? दादी, मेरा semester भी इतने paper नहीं देता।",
+          "pop": []
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Chal, ab so ja. Attention kal ke liye bacha ke rakh.",
+          "voice": "चल, अब सो जा। Attention कल के लिए बचा के रख।",
+          "pop": []
+        }
+      ]
+    }
+  ]
+}
