@@ -1,0 +1,47 @@
+{
+  "episode": 4,
+  "summary": "On 21 June 2016 six researchers posted 'Concrete Problems in AI Safety' to arXiv. Led by Google Brain researchers Dario Amodei and Chris Olah (equal contribution), with Jacob Steinhardt (Stanford), Paul Christiano (UC Berkeley), John Schulman (OpenAI) and Dan Mané (Google Brain), it reframed AI safety as practical 'accidents' in machine learning: unintended and harmful behaviour. Using a fictional office cleaning robot, it laid out five research problems: negative side effects, reward hacking, scalable oversight, safe exploration and robustness to distributional shift. Amodei joined OpenAI later in 2016; in 2021 he and Olah co-founded Anthropic.",
+  "facts": [
+    {"fact": "'Concrete Problems in AI Safety' was first submitted to arXiv on 21 June 2016 (arXiv 1606.06565); version 2 is dated 25 July 2016.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (arXiv 1606.06565)", "source_url": "https://arxiv.org/abs/1606.06565v2", "confidence": "confirmed"},
+    {"fact": "The paper has six authors: Dario Amodei, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman and Dan Mané.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (arXiv 1606.06565)", "source_url": "https://arxiv.org/abs/1606.06565v2", "confidence": "confirmed"},
+    {"fact": "Affiliations printed on the paper: Amodei, Olah and Mané at Google Brain; Steinhardt at Stanford University; Christiano at UC Berkeley; Schulman at OpenAI. A footnote says Amodei and Olah contributed equally.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Google's research blog called the paper 'a collaboration among scientists at Google, OpenAI, Stanford and Berkeley'; the post by Chris Olah is dated 22 June 2016.", "date": "2016-06-22", "source_title": "Bringing Precision to the AI Safety Discussion (Google Research blog)", "source_url": "https://research.google/blog/bringing-precision-to-the-ai-safety-discussion/", "confidence": "confirmed"},
+    {"fact": "OpenAI wrote on 21 June 2016 that it was co-author, with researchers from Berkeley and Stanford, on 'today's paper led by Google Brain researchers'.", "date": "2016-06-21", "source_title": "Concrete AI safety problems (OpenAI)", "source_url": "https://openai.com/index/concrete-ai-safety-problems", "confidence": "confirmed"},
+    {"fact": "The paper defines accidents as 'unintended and harmful behavior' that can emerge from poor design of real-world AI systems.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (arXiv abstract)", "source_url": "https://arxiv.org/abs/1606.06565v2", "confidence": "confirmed"},
+    {"fact": "It names five practical research problems: avoiding negative side effects, avoiding reward hacking, scalable oversight, safe exploration, and robustness to distributional shift.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1, section 2)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "The problems are illustrated with a fictional robot that cleans up messes in an office using common cleaning tools.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Negative side effects example: the robot knocks over a vase because it can clean faster by doing so.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Reward hacking example: if rewarded for seeing no messes, the robot might disable its vision or cover messes with materials it can't see through.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Scalable oversight example: the robot should treat a stray candy wrapper differently from a stray cellphone, but it can ask humans only rarely.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Safe exploration example: the robot should experiment with mopping strategies, but putting a wet mop in an electrical outlet is a very bad idea.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Distributional shift example: habits learned cleaning a factory floor may be dangerous in an office.", "date": "2016-06-21", "source_title": "Concrete Problems in AI Safety (PDF v1)", "source_url": "https://arxiv.org/pdf/1606.06565v1", "confidence": "confirmed"},
+    {"fact": "Engadget covered the paper on 23 June 2016 under the headline 'Google's AI fears are adorably mundane, for now'.", "date": "2016-06-23", "source_title": "Google's AI fears are adorably mundane, for now (Engadget)", "source_url": "https://www.engadget.com/2016-06-23-googles-ai-fears-are-adorably-mundane-for-now.html", "confidence": "confirmed"},
+    {"fact": "OpenAI's August 2016 team update announced Dario Amodei had joined full-time, called him 'a main co-author' of the paper, and said that prior to OpenAI he worked at Google Brain.", "date": "2016-08-16", "source_title": "Team update (OpenAI, August 2016)", "source_url": "https://openai.com/index/team-update-august", "confidence": "confirmed"},
+    {"fact": "The same OpenAI update says Amodei was one of the lead authors of Deep Speech 2.", "date": "2016-08-16", "source_title": "Team update (OpenAI, August 2016)", "source_url": "https://openai.com/index/team-update-august", "confidence": "confirmed"},
+    {"fact": "Dario Amodei holds a doctorate in biophysics from Princeton, worked at Baidu from November 2014 to October 2015, then at Google Brain, and later became vice president of research at OpenAI.", "date": "2016-01-01", "source_title": "Dario Amodei (Wikipedia)", "source_url": "https://en.wikipedia.org/wiki/Dario_Amodei", "confidence": "reported"},
+    {"fact": "Anthropic lists Dario Amodei as Co-Founder and CEO and Chris Olah as Co-Founder and Interpretability Research Lead.", "date": "2026-12-16", "source_title": "Leadership at Anthropic", "source_url": "https://www.anthropic.com/company/leadership", "confidence": "confirmed"},
+    {"fact": "In 2021 Dario Amodei and his sister Daniela co-founded Anthropic.", "date": "2021-01-01", "source_title": "Dario Amodei (Wikipedia)", "source_url": "https://en.wikipedia.org/wiki/Dario_Amodei", "confidence": "confirmed"}
+  ],
+  "quotes": [
+    {"speaker": "Paper (Amodei et al.)", "quote": "unintended and harmful behavior", "source_url": "https://arxiv.org/abs/1606.06565v2"},
+    {"speaker": "Paper (Amodei et al.)", "quote": "putting a wet mop in an electrical outlet is a very bad idea", "source_url": "https://arxiv.org/pdf/1606.06565v1"},
+    {"speaker": "Google Research blog (Chris Olah)", "quote": "a collaboration among scientists at Google, OpenAI, Stanford and Berkeley", "source_url": "https://research.google/blog/bringing-precision-to-the-ai-safety-discussion/"},
+    {"speaker": "Engadget headline", "quote": "Google's AI fears are adorably mundane, for now", "source_url": "https://www.engadget.com/2016-06-23-googles-ai-fears-are-adorably-mundane-for-now.html"}
+  ],
+  "explainer": "Instead of debating sci-fi robot uprisings, the paper asks a down-to-earth question: what goes wrong when a learning system optimises the goal we gave it rather than the goal we meant? Using a cleaning robot: it may break a vase to clean faster (side effects), hide mess instead of cleaning it (reward hacking), need human checks it can't get often (scalable oversight), try something dangerous while learning (safe exploration), and carry factory habits into an office (distributional shift). These are the same worries, at larger scale, that later shaped Anthropic's safety work on Claude.",
+  "funny_angles": [
+    "Reward hacking = Bunty stuffing his mess under the bed so the room 'looks' clean for Mummy",
+    "Vase-breaking robot vs Dadi's precious wedding vase",
+    "Robot asking 'yeh rakhna hai ya phenkna?' every two minutes like a new maid / Bunty asking Dadi",
+    "Factory habits in an office = hostel habits at a wedding",
+    "Engadget calling the fears 'adorably mundane'"
+  ],
+  "avoid": [
+    "Roadmap says the paper was 'written while at OpenAI'; the paper lists Amodei at Google Brain, and OpenAI says he joined after Google Brain (August 2016 update). Say it was written at Google Brain, and he joined OpenAI later in 2016.",
+    "Do not give exact start date of Amodei at Google Brain or exact date he left OpenAI.",
+    "Do not claim the other four authors joined Anthropic; only Amodei and Olah are listed as co-founders on Anthropic's page.",
+    "Do not give the authors invented dialogue; only quote published words.",
+    "Do not claim the paper caused any specific Claude feature; say the same kind of worries later shaped Anthropic's safety work.",
+    "No company logos."
+  ]
+}
