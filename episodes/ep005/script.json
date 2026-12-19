@@ -1,0 +1,952 @@
+{
+  "episode": 5,
+  "title": "Bada karo, behtar hoga",
+  "youtube_title": "AI ko bada karo toh behtar? 2020 ke Scaling Laws | Claude Ki Kahani Ep 5",
+  "description_hook": "Dadi ki kahani: 23 January 2020 ko physicist Jared Kaplan ki team ne Scaling Laws for Neural Language Models likha. Model, data aur compute badhao, toh AI naap-tol ke behtar hota hai. Phir 2022 mein Chinchilla ne hisaab sudhaara.",
+  "thumbnail_text": "BADA CUP, BADA DIMAAG?",
+  "sources": [
+    {
+      "title": "Scaling Laws for Neural Language Models (Kaplan et al., arXiv 2001.08361)",
+      "url": "https://arxiv.org/abs/2001.08361v1"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models, PDF",
+      "url": "https://arxiv.org/pdf/2001.08361"
+    },
+    {
+      "title": "Scaling laws for neural language models (OpenAI, January 2020)",
+      "url": "https://openai.com/index/scaling-laws-for-neural-language-models/"
+    },
+    {
+      "title": "Jared Kaplan (Hertz Foundation)",
+      "url": "https://www.hertzfoundation.org/person/jared-kaplan"
+    },
+    {
+      "title": "Jared Kaplan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jared_Kaplan"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners (Brown et al., arXiv 2005.14165)",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models (Hoffmann et al., arXiv 2203.15556)",
+      "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "title": "An empirical analysis of compute-optimal large language model training (DeepMind, April 2022)",
+      "url": "https://deepmind.google/en/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dadi, CHAI wale bhaiya ne naya offer diya. Bada cup, sirf 5 rupaye zyada.",
+          "pop": [
+            {
+              "word": "chai",
+              "icon": "Coffee"
+            }
+          ],
+          "voice": "दादी, chai वाले भैया ने नया offer दिया। बड़ा cup, सिर्फ़ 5 रुपये ज़्यादा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "suspicious",
+          "text": "Aur bada cup matlab behtar chai?",
+          "pop": [],
+          "voice": "और बड़ा cup मतलब बेहतर chai?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "smug",
+          "text": "Obviously, Dadi. Zyada chai, zyada GYAAN.",
+          "pop": [
+            {
+              "word": "gyaan",
+              "icon": "Brain"
+            }
+          ],
+          "voice": "Obviously, दादी। ज़्यादा chai, ज़्यादा ज्ञान।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Hmm. Yahi sawaal 2020 mein bade bade scientists ne AI ke liye poocha tha.",
+          "pop": [],
+          "voice": "हम्म। यही सवाल 2020 में बड़े बड़े scientists ने AI के लिए पूछा था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "AI ko bhi bada cup chahiye?",
+          "pop": [],
+          "voice": "AI को भी बड़ा cup चाहिए?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "AI ko cup nahi, kuch aur chahiye. Aur kitna chahiye, yahi toh asli sawaal tha.",
+          "pop": [],
+          "voice": "AI को cup नहीं, कुछ और चाहिए। और कितना चाहिए, यही तो असली सवाल था।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, 2016 mein ek safai wale ROBOT se AI safety ke 5 asli khatre samjhaaye gaye.",
+          "pop": [
+            {
+              "word": "robot",
+              "icon": "Bot"
+            }
+          ],
+          "voice": "कल दादी ने बताया, 2016 में एक सफ़ाई वाले robot से AI safety के 5 असली ख़तरे समझाए गए।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2020",
+      "name_card": {
+        "text": "Jared Kaplan | lead author, Scaling Laws for Neural Language Models, 2020 | Source: arXiv",
+        "line": 2
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "January 2020. Ek aadmi tha, Jared KAPLAN. Asal mein PHYSICS ke professor.",
+          "pop": [
+            {
+              "word": "kaplan",
+              "icon": "User"
+            },
+            {
+              "word": "physics",
+              "icon": "Atom"
+            }
+          ],
+          "voice": "January 2020. एक आदमी था, Jared Kaplan. असल में physics के professor."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Physics wale AI mein? Dadi, yeh toh branch change ho gaya.",
+          "pop": [],
+          "voice": "Physics वाले AI में? दादी, यह तो branch change हो गया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Stanford se padhai, HARVARD se PhD, phir Johns Hopkins mein padhaate the.",
+          "pop": [
+            {
+              "word": "harvard",
+              "icon": "GraduationCap"
+            }
+          ],
+          "voice": "Stanford से पढ़ाई, Harvard से PhD, फिर Johns Hopkins में पढ़ाते थे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ek foundation ne likha, career ke pehle 15 saal woh theoretical physicist rahe.",
+          "pop": [],
+          "voice": "एक foundation ने लिखा, career के पहले 15 साल वो theoretical physicist रहे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "15 saal! Itne mein toh Sharma ji ka beta 2 startup bech deta.",
+          "pop": [],
+          "voice": "15 साल! इतने में तो Sharma जी का बेटा 2 startup बेच देता।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Reports ke hisaab se, 2019 mein woh OPENAI mein researcher bane.",
+          "pop": [
+            {
+              "word": "openai",
+              "icon": "Building"
+            }
+          ],
+          "voice": "Reports के हिसाब से, 2019 में वो OpenAI में researcher बने।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Aur wahan unhone ek seedha sa sawaal poocha. Model ko BADA karo, toh kitna behtar hoga?",
+          "pop": [
+            {
+              "word": "bada",
+              "icon": "TrendingUp"
+            }
+          ],
+          "voice": "और वहाँ उन्होंने एक सीधा सा सवाल पूछा। Model को बड़ा करो, तो कितना बेहतर होगा?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab andaza? Ya hisaab?",
+          "pop": [],
+          "voice": "मतलब अंदाज़ा? या हिसाब?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Hisaab. Andaze se toh tu exam deta hai.",
+          "pop": [],
+          "voice": "हिसाब। अंदाज़े से तो तू exam देता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "23 January 2020. Paper aaya. Naam, Scaling LAWS for Neural Language Models.",
+          "pop": [
+            {
+              "word": "laws",
+              "icon": "ScrollText"
+            }
+          ],
+          "voice": "23 January 2020. Paper आया। नाम, Scaling laws for Neural Language Models."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kitne log the?",
+          "pop": [],
+          "voice": "कितने लोग थे?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "10 log. Kaplan aur Sam McCANDLISH ne research lead ki. Aur list mein aakhri naam, Dario AMODEI.",
+          "pop": [
+            {
+              "word": "mccandlish",
+              "icon": "Users"
+            },
+            {
+              "word": "amodei",
+              "icon": "User"
+            }
+          ],
+          "voice": "10 लोग। Kaplan और Sam McCandlish ने research lead की। और list में आख़री नाम, Dario Amodei."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Arre, apne safety wale Dario!",
+          "pop": [],
+          "voice": "अरे, अपने safety वाले Dario!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Haan. 2016 mein safety ka paper, 2020 mein scale ka. Dono kahaniyan ek hi ghar mein.",
+          "pop": [],
+          "voice": "हाँ। 2016 में safety का paper, 2020 में scale का। दोनों कहानियाँ एक ही घर में।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Teen cheezein",
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Paper ne teen cheezein naapi. Pehli, model ka size. Matlab kitne PARAMETERS.",
+          "pop": [
+            {
+              "word": "parameters",
+              "icon": "Settings"
+            }
+          ],
+          "voice": "Paper ने तीन चीज़ें नापी। पहली, model का size. मतलब कितने parameters."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Parameters matlab?",
+          "pop": [],
+          "voice": "Parameters मतलब?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Dimaag ke chhote chhote knob. Jitne zyada, utna bada dimaag.",
+          "pop": [],
+          "voice": "दिमाग़ के छोटे छोटे knob. जितने ज़्यादा, उतना बड़ा दिमाग़।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Doosri, DATA. Model ne kitna padha. Teesri, COMPUTE. Kitni computer ki mehnat lagi.",
+          "pop": [
+            {
+              "word": "data",
+              "icon": "Database"
+            },
+            {
+              "word": "compute",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "दूसरी, data. Model ने कितना पढ़ा। तीसरी, compute. कितनी computer की मेहनत लगी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur kitne bade model aazmaaye?",
+          "pop": [],
+          "voice": "और कितने बड़े model आज़माए?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Sabse chhota sirf 768 parameters ka. Sabse bada 1.5 billion. Aur padhne ko diya internet ka text, WEBTEXT2.",
+          "pop": [
+            {
+              "word": "webtext2",
+              "icon": "Globe"
+            }
+          ],
+          "voice": "सबसे छोटा सिर्फ़ 768 parameters का। सबसे बड़ा 1.5 billion. और पढ़ने को दिया internet का text, WebText2."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Chhota wala toh mere calculator jitna bhi nahi!",
+          "pop": [],
+          "voice": "छोटा वाला तो मेरे calculator जितना भी नहीं!"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur result?",
+          "pop": [],
+          "voice": "और result?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Teeno badhao... toh galti ek dum naap-tol ke ghatti hai. Isse kehte POWER law.",
+          "pop": [
+            {
+              "word": "power",
+              "icon": "Zap"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "तीनों बढ़ाओ... तो ग़लती एक दम नाप-तोल के घटती है। इसे कहते power law."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Hindi mein, Dadi.",
+          "pop": [],
+          "voice": "Hindi में, दादी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Jaise tera weight. Har SHAADI ke baad, utna hi badhta hai. Pehle se pata hota hai.",
+          "pop": [
+            {
+              "word": "shaadi",
+              "icon": "Cake"
+            }
+          ],
+          "voice": "जैसे तेरा weight. हर शादी के बाद, उतना ही बढ़ता है। पहले से पता होता है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Dadi, personal attack mat karo.",
+          "pop": [],
+          "voice": "दादी, personal attack मत करो।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur kuch trends 7 se zyada ORDERS of magnitude tak chale. Matlab 1 crore guna se bhi zyada.",
+          "pop": [
+            {
+              "word": "orders",
+              "icon": "Ruler"
+            }
+          ],
+          "voice": "और कुछ trends 7 से ज़्यादा orders of magnitude तक चले। मतलब 1 करोड़ गुना से भी ज़्यादा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "1 crore guna? Itna toh Silk Board ka traffic bhi nahi badhta.",
+          "pop": [],
+          "voice": "1 करोड़ गुना? इतना तो Silk Board का traffic भी नहीं बढ़ता।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Aur ek mazedaar baat. Model lamba ho ya chauda, SHAPE se zyada farak nahi padta. Size se padta hai.",
+          "pop": [
+            {
+              "word": "shape",
+              "icon": "Layers"
+            }
+          ],
+          "voice": "और एक मज़ेदार बात। Model लंबा हो या चौड़ा, shape से ज़्यादा फ़र्क़ नहीं पड़ता। Size से पड़ता है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Bilkul samosa. Tikona ho ya gol, aloo kitna hai, wahi maayne rakhta hai.",
+          "pop": [],
+          "voice": "बिल्कुल समोसा। तिकोना हो या गोल, आलू कितना है, वही मायने रखता है।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "Bada dimaag, kam padhai",
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Ab sabse badi baat. Bada model jaldi SEEKHTA hai.",
+          "pop": [
+            {
+              "word": "seekhta",
+              "icon": "Lightbulb"
+            }
+          ],
+          "voice": "अब सबसे बड़ी बात। बड़ा model जल्दी सीखता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Paper ne likha, larger models are significantly more sample-efficient. Matlab kam padhai mein utna hi gyaan.",
+          "pop": [],
+          "voice": "Paper ने लिखा, larger models are significantly more sample-efficient. मतलब कम पढ़ाई में उतना ही ज्ञान।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "teasing",
+          "text": "Matlab TOPPER. Ek baar padha, yaad ho gaya.",
+          "pop": [
+            {
+              "word": "topper",
+              "icon": "Trophy"
+            }
+          ],
+          "voice": "मतलब topper. एक बार पढ़ा, याद हो गया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sad",
+          "text": "Aur main, 4 baar padh ke bhi back.",
+          "pop": [],
+          "voice": "और मैं, 4 बार पढ़ के भी back."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Isliye paper ne salah di. Compute ka BUDGET badhe, toh uska zyada hissa model ko bada karne mein lagao.",
+          "pop": [
+            {
+              "word": "budget",
+              "icon": "Wallet"
+            }
+          ],
+          "voice": "इसलिए paper ने सलाह दी। Compute का budget बढ़े, तो उसका ज़्यादा हिस्सा model को बड़ा करने में लगाओ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aur ek ulti si baat. Bade model ko poora pakne tak mat padhao. Pehle hi ROK do.",
+          "pop": [
+            {
+              "word": "rok",
+              "icon": "Timer"
+            }
+          ],
+          "voice": "और एक उल्टी सी बात। बड़े model को पूरा पकने तक मत पढ़ाओ। पहले ही रोक दो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Exam se pehle padhai band? Yeh toh mera plan hai!",
+          "pop": [],
+          "voice": "Exam से पहले पढ़ाई बंद? यह तो मेरा plan है!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Tera plan padhai shuru hi na karna hai. Farak hai.",
+          "pop": [],
+          "voice": "तेरा plan पढ़ाई शुरू ही ना करना है। फ़र्क़ है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Sabse kaam ki cheez? Ab bada model banane se pehle hi andaza, woh kitna achha hoga.",
+          "pop": [],
+          "voice": "सबसे काम की चीज़? अब बड़ा model बनाने से पहले ही अंदाज़ा, वो कितना अच्छा होगा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Matlab result aane se pehle hi marks pata? Dadi, yeh toh JADOO hai!",
+          "pop": [
+            {
+              "word": "jadoo",
+              "icon": "Wand"
+            }
+          ],
+          "voice": "मतलब result आने से पहले ही marks पता? दादी, यह तो जादू है!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Jadoo nahi, GRAPH. Physics wale ki aadat.",
+          "pop": [
+            {
+              "word": "graph",
+              "icon": "ChartLine"
+            }
+          ],
+          "voice": "जादू नहीं, graph. Physics वाले की आदत।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "2022",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2022: Ek sudhaar",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh sabne model bade karne shuru kiye?",
+          "pop": [],
+          "voice": "तो सबने model बड़े करने शुरू किए?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Haan. Par 2022 mein Google DEEPMIND ne ek naya paper nikaala. Model ka naam, CHINCHILLA.",
+          "pop": [
+            {
+              "word": "deepmind",
+              "icon": "Microscope"
+            },
+            {
+              "word": "chinchilla",
+              "icon": "Sparkles"
+            }
+          ],
+          "voice": "हाँ। पर 2022 में Google DeepMind ने एक नया paper निकाला। Model का नाम, Chinchilla."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Chinchilla? Woh toh ek chooha jaisa jaanwar hai!",
+          "pop": [],
+          "voice": "Chinchilla? वो तो एक चूहा जैसा जानवर है!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Haan, aur is chhote chuhe ne bade haathi ko hara diya.",
+          "pop": [],
+          "voice": "हाँ, और इस छोटे चूहे ने बड़े हाथी को हरा दिया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Chinchilla 70 billion ka. Purana GOPHER 280 billion ka. Compute barabar. Par Chinchilla ko 4 guna data mila.",
+          "pop": [
+            {
+              "word": "gopher",
+              "icon": "Scale"
+            }
+          ],
+          "voice": "Chinchilla 70 billion का। पुराना Gopher 280 billion का। Compute बराबर। पर Chinchilla को 4 गुना data मिला।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur jeeta kaun?",
+          "pop": [],
+          "voice": "और जीता कौन?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Chinchilla. Lagbhag har test mein.",
+          "pop": [],
+          "voice": "Chinchilla. लगभग हर test में।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "DeepMind ne likha, current large language models are significantly undertrained. Matlab bade toh bana diye, par kam PADHAYE.",
+          "pop": [
+            {
+              "word": "padhaye",
+              "icon": "BookOpen"
+            }
+          ],
+          "voice": "DeepMind ने लिखा, current large language models are significantly undertrained. मतलब बड़े तो बना दिए, पर कम पढ़ाए।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Jaise lamba-chauda bhai, jo ek bhi kitaab nahi padhta.",
+          "pop": [],
+          "voice": "जैसे लंबा-चौड़ा भाई, जो एक भी किताब नहीं पढ़ता।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ek dum. Purane bade models ko sirf zyada parameters mile, zyada padhai nahi.",
+          "pop": [],
+          "voice": "एक दम। पुराने बड़े models को सिर्फ़ ज़्यादा parameters मिले, ज़्यादा पढ़ाई नहीं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Naya niyam? Model double karo, toh data bhi DOUBLE karo.",
+          "pop": [
+            {
+              "word": "double",
+              "icon": "Package"
+            }
+          ],
+          "voice": "नया नियम? Model double करो, तो data भी double करो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh Kaplan wala paper galat tha?",
+          "pop": [],
+          "voice": "तो Kaplan वाला paper ग़लत था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Galat nahi... adhoora. Pehle ne dikhaya ki scale ka HISAAB hota hai. Doosre ne hisaab sudhaara.",
+          "pop": [
+            {
+              "word": "hisaab",
+              "icon": "Calculator"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "ग़लत नहीं... अधूरा। पहले ने दिखाया कि scale का हिसाब होता है। दूसरे ने हिसाब सुधारा।"
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Bada karo, behtar hoga... maine bhi pet bada kiya, sehat behtar nahi hui.",
+          "pop": [],
+          "pause_before": 0.8,
+          "voice": "बड़ा करो, बेहतर होगा... मैंने भी पेट बड़ा किया, सेहत बेहतर नहीं हुई।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Aapka data bhi kam hai, compute bhi.",
+          "pop": [],
+          "voice": "आप सो जाइए। आपका data भी कम है, compute भी।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani",
+      "era": "2024",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "Aage kya hua",
+      "name_card": {
+        "text": "Jared Kaplan | Co-Founder and Chief Science Officer, Anthropic | Source: Hertz Foundation",
+        "line": 2
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur Kaplan ka kya hua?",
+          "pop": [],
+          "voice": "और Kaplan का क्या हुआ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Usi saal, 2020 mein, woh GPT-3 wale paper mein bhi the.",
+          "pop": [],
+          "voice": "उसी साल, 2020 में, वो GPT-3 वाले paper में भी थे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Phir Dario aur saathiyon ke saath ANTHROPIC ke co-founder bane. Aaj wahan chief SCIENCE officer hain.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sprout"
+            },
+            {
+              "word": "science",
+              "icon": "FlaskConical"
+            }
+          ],
+          "voice": "फिर Dario और साथियों के साथ Anthropic के co-founder बने। आज वहाँ chief science officer हैं।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur scale ka hisaab, Claude se kaise juda?",
+          "pop": [],
+          "voice": "और scale का हिसाब, Claude से कैसे जुड़ा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Reports ke hisaab se, October 2024 mein Anthropic ne unhe Responsible Scaling OFFICER bhi banaya. Matlab model bade ho, toh safety ka hisaab bhi saath chale.",
+          "pop": [
+            {
+              "word": "officer",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "Reports के हिसाब से, October 2024 में Anthropic ने उन्हें Responsible Scaling officer भी बनाया। मतलब model बड़े हों, तो safety का हिसाब भी साथ चले।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh bada karo, par sambhaal ke.",
+          "pop": [],
+          "voice": "तो बड़ा करो, पर संभाल के।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Shabaash. Bada dimaag, toh DHYAAN bhi bada.",
+          "pop": [
+            {
+              "word": "dhyaan",
+              "icon": "Eye"
+            }
+          ],
+          "voice": "शाबाश। बड़ा दिमाग़, तो ध्यान भी बड़ा।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. 2020 wale paper ke hisaab se, compute ka zyada hissa kahan lagana chahiye?",
+          "pop": [],
+          "voice": "अब सवाल। 2020 वाले paper के हिसाब से, compute का ज़्यादा हिस्सा कहाँ लगाना चाहिए?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Chai mein? Bada cup?",
+          "pop": [],
+          "voice": "Chai में? बड़ा cup?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Kahani dhyaan se sun. Jawab usi mein hai.",
+          "pop": [],
+          "voice": "कहानी ध्यान से सुन। जवाब उसी में है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "nervous",
+          "text": "Ek hint do na, Dadi.",
+          "pop": [],
+          "voice": "एक hint दो ना, दादी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Hint? Budget wali salah yaad kar.",
+          "pop": [],
+          "voice": "Hint? Budget वाली सलाह याद कर।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "MessageSquare"
+            }
+          ],
+          "voice": "Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 2020 mein Jared Kaplan ki team ne dikhaya ki model, data aur compute badhao, toh AI naap-tol ke behtar hota hai. Yeh hain SCALING laws.",
+          "pop": [
+            {
+              "word": "scaling",
+              "icon": "TrendingUp"
+            }
+          ],
+          "voice": "तो आज की कहानी: 2020 में Jared Kaplan की team ने दिखाया कि model, data और compute बढ़ाओ, तो AI नाप-तोल के बेहतर होता है। यह हैं scaling laws."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Jawab, model ka SIZE badhane mein. Chai ka cup nahi.",
+          "pop": [
+            {
+              "word": "size",
+              "icon": "Ruler"
+            }
+          ],
+          "voice": "जवाब, model का size बढ़ाने में। Chai का cup नहीं।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal 28 May 2020. Ek model aaya, 175 BILLION parameters ka. Aur uske paper ka pehla naam... Tom Brown.",
+          "pop": [
+            {
+              "word": "billion",
+              "icon": "Rocket"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कल 28 May 2020. एक model आया, 175 billion parameters का। और उसके paper का पहला नाम... Tom Brown."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "175 billion? Mera phone toh 2% pe hi hang ho jaata hai.",
+          "pop": [],
+          "voice": "175 billion? मेरा phone तो 2% पे ही hang हो जाता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Chal, ab so ja. Aur kal chai CHHOTE cup mein.",
+          "pop": [
+            {
+              "word": "chhote",
+              "icon": "Coffee"
+            }
+          ],
+          "voice": "चल, अब सो जा। और कल chai छोटे cup में।"
+        }
+      ]
+    }
+  ]
+}
