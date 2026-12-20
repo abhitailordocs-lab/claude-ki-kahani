@@ -1,0 +1,193 @@
+{
+  "episode": 6,
+  "summary": "On 28 May 2020, 31 OpenAI researchers led by Dario Amodei (last author) posted 'Language Models are Few-Shot Learners', introducing GPT-3: 175 billion parameters, 10x any previous non-sparse language model, trained on 300 billion tokens (60% filtered Common Crawl) on Microsoft-provided V100 GPUs. First author Tom Brown, with others, built the large-scale models and training infrastructure. GPT-3 could do new tasks from a few text examples without any fine-tuning (few-shot), and people spotted its news articles only ~52% of the time. The paper itself warned about bias, misuse and energy. OpenAI opened a private-beta API on 11 June 2020 and the paper won a NeurIPS 2020 Best Paper Award. Brown, a self-taught engineer (B-minus in linear algebra, ex-startups including Grouper, early OpenAI employee), pivoted to scaling and in 2021 co-founded Anthropic, where he first built training infrastructure and secured compute.",
+  "facts": [
+    {
+      "fact": "'Language Models are Few-Shot Learners' (the GPT-3 paper) was submitted to arXiv on 28 May 2020; OpenAI's page for it is dated May 28, 2020.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (arXiv 2005.14165)",
+      "source_url": "https://arxiv.org/abs/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The paper has 31 authors. Tom B. Brown is the first author and Dario Amodei the last; Jared Kaplan is fifth (Johns Hopkins University and OpenAI) and Sam McCandlish is 28th.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (arXiv 2005.14165)",
+      "source_url": "https://arxiv.org/abs/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Contributions section: 'Dario Amodei designed and led the research.' Tom Brown, Ben Mann, Prafulla Dhariwal, Dario Amodei, Nick Ryder, Daniel M Ziegler and Jeffrey Wu 'implemented the large-scale models, training infrastructure, and model-parallel strategies.'",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Contributions section: 'Jared Kaplan and Sam McCandlish initially predicted that a giant language model should show continued gains.'",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "GPT-3 is an autoregressive language model with 175 billion parameters, '10x more than any previous non-sparse language model'.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (arXiv 2005.14165)",
+      "source_url": "https://arxiv.org/abs/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "'For all tasks, GPT-3 is applied without any gradient updates or fine-tuning'; tasks and few-shot demonstrations are given purely as text.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (arXiv 2005.14165)",
+      "source_url": "https://arxiv.org/abs/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Few-shot means the model is given a few demonstrations of the task at inference time; one-shot allows only one demonstration; zero-shot allows none, only a natural-language instruction.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The paper illustrates zero-, one- and few-shot prompting with an English-to-French translation example (Figure 2.1), and calls the 175B model's compute 'several thousand petaflop/s-days'.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "All models were trained for a total of 300 billion tokens.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The Common Crawl data was 45TB of compressed plaintext before filtering and 570GB after filtering.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Training mix weights: Common Crawl (filtered) 60%, WebText2 22%, Books1 8%, Books2 8%, Wikipedia 3%.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "All models were trained on V100 GPUs on part of a high-bandwidth cluster provided by Microsoft; GPT-3 175B used several thousand petaflop/s-days of compute in pre-training.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Human evaluators' mean accuracy at spotting ~500-word news articles written by GPT-3 175B was about 52%, barely above chance (88% for a deliberately bad control model).",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The paper warns GPT-3 'retains the biases of the data it has been trained on', discusses misuse, and notes large-scale pre-training is energy-intensive.",
+      "date": "2020-05-28",
+      "source_title": "Language Models are Few-Shot Learners (full text, ar5iv)",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "On 11 June 2020 OpenAI announced its API, launched in a private beta, running models from the GPT-3 family with a general-purpose 'text in, text out' interface; access was by request.",
+      "date": "2020-06-11",
+      "source_title": "OpenAI API (OpenAI, June 2020)",
+      "source_url": "https://openai.com/index/openai-api/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "On 7 December 2020 NeurIPS announced 'Language Models are Few-Shot Learners' as one of three NeurIPS 2020 Best Paper Award winners; Johns Hopkins also reported Kaplan's share in it.",
+      "date": "2020-12-07",
+      "source_title": "Announcing the NeurIPS 2020 award recipients (NeurIPS blog)",
+      "source_url": "https://blog.neurips.cc/2020/12/07/announcing-the-neurips-2020-award-recipients/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Tom Brown got a B-minus in linear algebra in college and later taught himself machine learning, including from the book 'Linear Algebra Done Right'.",
+      "date": "2025-08-20",
+      "source_title": "Anthropic cofounder Tom Brown career advice (Business Insider, Aug 2025); Lightcone podcast transcript",
+      "source_url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Before AI, Tom Brown worked at startups, including the group dating app Grouper.",
+      "date": "2025-08-20",
+      "source_title": "Business Insider, Aug 2025; Lightcone podcast transcript",
+      "source_url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Tom Brown was one of the first 20 employees at OpenAI and did no machine-learning work for about his first nine months; on the Lightcone podcast he says he first helped with a StarCraft environment.",
+      "date": "2025-08-20",
+      "source_title": "Business Insider, Aug 2025; Lightcone podcast transcript",
+      "source_url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8",
+      "confidence": "reported"
+    },
+    {
+      "fact": "Tom Brown says scaling results convinced him to pivot all of his work into scaling.",
+      "date": "2025-08-19",
+      "source_title": "Lightcone podcast (Y Combinator) transcript",
+      "source_url": "https://sozai.app/transcript/anthropic-cofounder-building-claude-code-lessons/index.md",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "In 2021 Tom Brown left OpenAI with Dario Amodei, Daniela Amodei and others to co-found Anthropic; he says there were seven co-founders.",
+      "date": "2021-01-01",
+      "source_title": "Business Insider, Aug 2025; Lightcone podcast transcript",
+      "source_url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Tom Brown says his main job in Anthropic's first year was building the training infrastructure and getting the compute needed; he says Anthropic uses GPUs, TPUs and Trainium.",
+      "date": "2025-08-19",
+      "source_title": "Lightcone podcast (Y Combinator) transcript",
+      "source_url": "https://sozai.app/transcript/anthropic-cofounder-building-claude-code-lessons/index.md",
+      "confidence": "single_source"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "Tom Brown",
+      "quote": "Surround yourself with people you want to be like.",
+      "source_url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8"
+    },
+    {
+      "speaker": "Tom Brown",
+      "quote": "I got a B minus in linear algebra in college.",
+      "source_url": "https://sozai.app/transcript/anthropic-cofounder-building-claude-code-lessons/index.md"
+    },
+    {
+      "speaker": "GPT-3 paper (contributions)",
+      "quote": "Dario Amodei designed and led the research.",
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2005.14165"
+    }
+  ],
+  "explainer": "Few-shot learning: instead of retraining the model for each task, you show it a few worked examples inside the prompt and it continues the pattern. Zero-shot: only an instruction. One-shot: one example. GPT-3 showed this ability grows with scale.",
+  "funny_angles": [
+    "Bunty learns a card game from 3 rounds = few-shot",
+    "B-minus in linear algebra to Best Paper",
+    "Common Crawl filtering as a chai chhanni",
+    "Data mix as a thali",
+    "52% detection = coin toss",
+    "Dadaji sleeps on the newspaper anyway"
+  ],
+  "avoid": [
+    "Do not call the API OpenAI's first commercial product (page does not say so)",
+    "Do not mention Snapchat or MIT for Tom Brown (unverified)",
+    "Do not say Tom Brown alone switched TPUs to GPUs",
+    "Do not invent dialogue for Tom Brown, Dario or Kaplan",
+    "No claim that GPT-3 understands or is conscious"
+  ]
+}
