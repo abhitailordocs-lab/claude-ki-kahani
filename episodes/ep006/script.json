@@ -1,0 +1,956 @@
+{
+  "episode": 6,
+  "title": "GPT-3 ke Peechhe",
+  "youtube_title": "GPT-3 ke peechhe kaun tha? B-minus se Best Paper tak | Claude Ki Kahani Ep 6",
+  "description_hook": "Dadi ki kahani: 28 May 2020 ko GPT-3 aaya, 175 billion parameters ka, jo sirf kuch examples dekh ke naya kaam seekh leta tha. Uske paper ka pehla naam tha Tom Brown, linear algebra mein B-minus wala engineer, jo aage chal ke Anthropic ke co-founder bane.",
+  "thumbnail_text": "175 BILLION KA DIMAAG",
+  "sources": [
+    {
+      "title": "Language Models are Few-Shot Learners (arXiv, May 2020)",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners, full text (ar5iv)",
+      "url": "https://ar5iv.labs.arxiv.org/html/2005.14165"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners (OpenAI, May 2020)",
+      "url": "https://openai.com/index/language-models-are-few-shot-learners"
+    },
+    {
+      "title": "OpenAI API (OpenAI, June 2020)",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Announcing the NeurIPS 2020 award recipients (NeurIPS, Dec 2020)",
+      "url": "https://blog.neurips.cc/2020/12/07/announcing-the-neurips-2020-award-recipients/"
+    },
+    {
+      "title": "Jared Kaplan's research selected for Best Paper Award (Johns Hopkins, Dec 2020)",
+      "url": "https://physics-astronomy.jhu.edu/2020/12/09/jared-kaplans-research-selected-for-best-paper-award-by-neural-information-processing-systems"
+    },
+    {
+      "title": "Anthropic cofounder Tom Brown's career advice (Business Insider, Aug 2025)",
+      "url": "https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8"
+    },
+    {
+      "title": "Anthropic Co-founder: Building Claude Code, Lessons From GPT-3 (Lightcone podcast, Y Combinator, Aug 2025; transcript)",
+      "url": "https://sozai.app/transcript/anthropic-cofounder-building-claude-code-lessons/index.md"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dadi, cousin ne naya CARD game sikhaya. Rules bataye hi nahi, bas 3 round khel ke dikhaye.",
+          "pop": [
+            {
+              "word": "card",
+              "icon": "Puzzle"
+            }
+          ],
+          "voice": "दादी, cousin ने नया card game सिखाया। Rules बताए ही नहीं, बस 3 round खेल के दिखाए।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Aur tu seekh gaya?",
+          "pop": [],
+          "voice": "और तू सीख गया?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Teesre round tak main jeet raha tha.",
+          "pop": [],
+          "voice": "तीसरे round तक मैं जीत रहा था।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Wah. Bina rules padhe, sirf EXAMPLES dekh ke. 2020 mein ek AI ne bhi yahi kiya tha.",
+          "pop": [
+            {
+              "word": "examples",
+              "icon": "Eye"
+            }
+          ],
+          "voice": "वाह। बिना rules पढ़े, सिर्फ़ examples देख के। 2020 में एक AI ने भी यही किया था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "AI ne card khela?",
+          "pop": [],
+          "voice": "AI ने card खेला?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Card nahi. Kuch usse bhi bada. Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "voice": "Card नहीं। कुछ उससे भी बड़ा। तो सुन... एक समय की बात है।",
+          "pause_before": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, Jared Kaplan ne 2020 mein dikhaya ki model BADA karo, toh hisaab se behtar hota hai.",
+          "pop": [
+            {
+              "word": "bada",
+              "icon": "TrendingUp"
+            }
+          ],
+          "voice": "कल दादी ने बताया, Jared Kaplan ने 2020 में दिखाया कि model बड़ा करो, तो हिसाब से बेहतर होता है।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "2020",
+      "name_card": {
+        "text": "Tom Brown | first author, Language Models are Few-Shot Learners, 2020 | Source: arXiv",
+        "line": 0
+      },
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Kal ka naam yaad hai? TOM Brown. Aaj kahani unki.",
+          "pop": [
+            {
+              "word": "tom",
+              "icon": "User"
+            }
+          ],
+          "voice": "कल का नाम याद है? Tom Brown. आज कहानी उनकी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Bade scientist the?",
+          "pop": [],
+          "voice": "बड़े scientist थे?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ulta. College mein LINEAR algebra mein B-minus aaya tha. Unhone khud ek podcast pe bataya.",
+          "pop": [
+            {
+              "word": "linear",
+              "icon": "Calculator"
+            }
+          ],
+          "voice": "उल्टा। College में linear algebra में B-minus आया था। उन्होंने खुद एक podcast पे बताया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "B-minus! Dadi, yeh toh mera level hai.",
+          "pop": [],
+          "voice": "B-minus! दादी, ये तो मेरा level है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Pehle woh STARTUPS mein engineer the. Ek group dating app bhi tha, Grouper.",
+          "pop": [
+            {
+              "word": "startups",
+              "icon": "Rocket"
+            }
+          ],
+          "voice": "पहले वो startups में engineer थे। एक group dating app भी था, Grouper."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Dating app se AI? Matlab rishte jodna chhod ke, shabd jodne lage.",
+          "pop": [],
+          "voice": "Dating app से AI? मतलब रिश्ते जोड़ना छोड़ के, शब्द जोड़ने लगे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Phir khud se PADHAI ki. Online course, kitaabein, aur Linear Algebra Done Right naam ki kitaab.",
+          "pop": [
+            {
+              "word": "padhai",
+              "icon": "BookOpen"
+            }
+          ],
+          "voice": "फिर खुद से पढ़ाई की। Online course, किताबें, और Linear Algebra Done Right नाम की किताब।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Self-study! Bina coaching ke!",
+          "pop": [],
+          "voice": "Self-study! बिना coaching के!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Reports ke hisaab se, OPENAI ke pehle 20 employees mein se ek bane.",
+          "pop": [
+            {
+              "word": "openai",
+              "icon": "Building"
+            }
+          ],
+          "voice": "Reports के हिसाब से, OpenAI के पहले 20 employees में से एक बने।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur aate hi AI banaya?",
+          "pop": [],
+          "voice": "और आते ही AI बनाया?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Nahi. 9 mahine tak koi machine learning nahi. STARCRAFT game ka setup banaate rahe.",
+          "pop": [
+            {
+              "word": "starcraft",
+              "icon": "Swords"
+            }
+          ],
+          "voice": "नहीं। 9 महीने तक कोई machine learning नहीं। StarCraft game का setup बनाते रहे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Internship mein bhi yahi hota hai. Kaam chhodke sab kuch.",
+          "pop": [],
+          "voice": "Internship में भी यही होता है। काम छोड़के सब कुछ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Par jab scale ka hisaab dekha, toh unhone apna saara kaam SCALING pe laga diya.",
+          "pop": [
+            {
+              "word": "scaling",
+              "icon": "Layers"
+            }
+          ],
+          "voice": "पर जब scale का हिसाब देखा, तो उन्होंने अपना सारा काम scaling पे लगा दिया।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "28 May 2020",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "28 May 2020. Paper aaya. Naam, Language Models are FEW-SHOT Learners.",
+          "pop": [
+            {
+              "word": "few-shot",
+              "icon": "Sparkles"
+            }
+          ],
+          "voice": "28 May 2020. Paper आया। नाम, Language Models are few-shot Learners.",
+          "pause_before": 0.6
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kitne log the is baar?",
+          "pop": [],
+          "voice": "कितने लोग थे इस बार?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "31 log. Pehla naam, Tom Brown. Aakhri naam, Dario Amodei. Paper mein likha hai, Dario ne research design aur LEAD ki.",
+          "pop": [
+            {
+              "word": "lead",
+              "icon": "Crown"
+            }
+          ],
+          "voice": "31 लोग। पहला नाम, Tom Brown. आखिरी नाम, Dario Amodei. Paper में लिखा है, Dario ने research design और lead की।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Aur Kaplan?",
+          "pop": [],
+          "voice": "और Kaplan?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Paanchve number pe. Kaplan aur McCandlish ne hi pehle andaza lagaya tha ki bada model aur behtar hoga.",
+          "pop": [],
+          "voice": "पाँचवे number पे। Kaplan और McCandlish ने ही पहले अंदाज़ा लगाया था कि बड़ा model और बेहतर होगा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh model kitna bada tha?",
+          "pop": [],
+          "voice": "तो model कितना बड़ा था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "GPT-3. 175 BILLION parameters. Pichhle kisi bhi aise model se 10 guna bada.",
+          "pop": [
+            {
+              "word": "billion",
+              "icon": "Brain"
+            }
+          ],
+          "voice": "GPT-3. 175 billion parameters. पिछले किसी भी ऐसे model से 10 गुना बड़ा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "10 guna! Mere hostel ka mess bhi itna nahi badha.",
+          "pop": [],
+          "voice": "10 गुना! मेरे hostel का mess भी इतना नहीं बढ़ा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Aur padhne ko diya 300 billion TOKENS. Token matlab shabd ke chhote tukde.",
+          "pop": [
+            {
+              "word": "tokens",
+              "icon": "Coins"
+            }
+          ],
+          "voice": "और पढ़ने को दिया 300 billion tokens. Token मतलब शब्द के छोटे टुकड़े।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Itna text aaya kahan se?",
+          "pop": [],
+          "voice": "इतना text आया कहाँ से?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Internet se. Common Crawl. 45TB kachcha text, CHHANNI se chhaan ke bacha sirf 570GB.",
+          "pop": [
+            {
+              "word": "chhanni",
+              "icon": "Search"
+            }
+          ],
+          "voice": "Internet से। Common Crawl. 45TB कच्चा text, छन्नी से छान के बचा सिर्फ़ 570GB."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Bilkul chai ki tarah. Patti zyada, pyaala chhota.",
+          "pop": [],
+          "voice": "बिल्कुल चाय की तरह। पत्ती ज़्यादा, प्याला छोटा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Aur poori THALI thi. 60% internet, 22% achhe web pages, 16% kitaabein, 3% Wikipedia.",
+          "pop": [
+            {
+              "word": "thali",
+              "icon": "Database"
+            }
+          ],
+          "voice": "और पूरी थाली थी। 60% internet, 22% अच्छे web pages, 16% किताबें, 3% Wikipedia."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur itna khaana pakaya kisne?",
+          "pop": [],
+          "voice": "और इतना खाना पकाया किसने?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Microsoft ke diye bade cluster pe, V100 GPUS pe. Aur Tom Brown aur saathiyon ne training ka poora INFRASTRUCTURE banaya.",
+          "pop": [
+            {
+              "word": "gpus",
+              "icon": "Cpu"
+            },
+            {
+              "word": "infrastructure",
+              "icon": "Server"
+            }
+          ],
+          "voice": "Microsoft के दिए बड़े cluster पे, V100 GPUs पे। और Tom Brown और साथियों ने training का पूरा infrastructure बनाया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Matlab rasoi bhi unhone banayi, chulha bhi.",
+          "pop": [],
+          "voice": "मतलब रसोई भी उन्होंने बनाई, चूल्हा भी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur kitni mehnat lagi?",
+          "pop": [],
+          "voice": "और कितनी मेहनत लगी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Paper ke hisaab se, hazaaron petaflop-days ka COMPUTE.",
+          "pop": [
+            {
+              "word": "compute",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "Paper के हिसाब से, हज़ारों petaflop-days का compute."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Hazaaron? Mera laptop toh ek reel pe garam ho jaata hai.",
+          "pop": [],
+          "voice": "हज़ारों? मेरा laptop तो एक reel पे गरम हो जाता है।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Few-shot",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "excited",
+          "text": "Ab asli JADOO. GPT-3 ko naya kaam sikhane ke liye dobara train nahi kiya.",
+          "pop": [
+            {
+              "word": "jadoo",
+              "icon": "Wand"
+            }
+          ],
+          "voice": "अब असली जादू। GPT-3 को नया काम सिखाने के लिए दोबारा train नहीं किया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Toh seekha kaise?",
+          "pop": [],
+          "voice": "तो सीखा कैसे?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Bas sawaal ke saath kuch examples de do. Isse kehte FEW-SHOT.",
+          "pop": [
+            {
+              "word": "few-shot",
+              "icon": "Target"
+            }
+          ],
+          "voice": "बस सवाल के साथ कुछ examples दे दो। इसे कहते few-shot."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Ek example do na, Dadi.",
+          "pop": [],
+          "voice": "एक example दो ना, दादी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Jaise English se FRENCH. Pehle 2-3 shabd aur unka French dikhao. Phir naya shabd do, model khud French bata dega.",
+          "pop": [
+            {
+              "word": "french",
+              "icon": "Languages"
+            }
+          ],
+          "voice": "जैसे English से French. पहले 2-3 शब्द और उनका French दिखाओ। फिर नया शब्द दो, model खुद French बता देगा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Matlab tuition ke bina tuition!",
+          "pop": [],
+          "voice": "मतलब tuition के बिना tuition!"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur ek bhi example na do toh?",
+          "pop": [],
+          "voice": "और एक भी example ना दो तो?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Woh ZERO-SHOT. Sirf hukum do, aur kaam karo. Ek example, toh one-shot.",
+          "pop": [
+            {
+              "word": "zero-shot",
+              "icon": "Zap"
+            }
+          ],
+          "voice": "वो zero-shot. सिर्फ़ हुकुम दो, और काम करो। एक example, तो one-shot."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Zero-shot matlab Papa. Kuch samjhaate nahi, seedha result chahiye.",
+          "pop": [],
+          "voice": "Zero-shot मतलब Papa. कुछ समझाते नहीं, सीधा result चाहिए।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Aur ek test sabko hila gaya. GPT-3 ne NEWS articles likhe, aur logon se poocha, insaan ne likha ya machine ne?",
+          "pop": [
+            {
+              "word": "news",
+              "icon": "Newspaper"
+            }
+          ],
+          "voice": "और एक test सबको हिला गया। GPT-3 ने news articles लिखे, और लोगों से पूछा, इंसान ने लिखा या machine ने?",
+          "pause_before": 0.7
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Pakda gaya na?",
+          "pop": [],
+          "voice": "पकड़ा गया ना?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Sirf 52% sahi pakde. Matlab lagbhag SIKKA uchhaal ke andaza.",
+          "pop": [
+            {
+              "word": "sikka",
+              "icon": "Coins"
+            }
+          ],
+          "voice": "सिर्फ़ 52% सही पकड़े। मतलब लगभग सिक्का उछाल के अंदाज़ा।"
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Chahe insaan likhe ya machine... main toh akhbaar pe so hi jaata hoon.",
+          "pop": [],
+          "voice": "चाहे इंसान लिखे या machine... मैं तो अख़बार पे सो ही जाता हूँ।",
+          "pause_before": 0.8
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Par paper ne khud chetaavni bhi di. Model mein data ka BIAS reh jaata hai, aur galat haathon mein iska MISUSE ho sakta hai.",
+          "pop": [
+            {
+              "word": "bias",
+              "icon": "Scale"
+            },
+            {
+              "word": "misuse",
+              "icon": "Shield"
+            }
+          ],
+          "voice": "आप सो जाइए। पर paper ने खुद चेतावनी भी दी। Model में data का bias रह जाता है, और गलत हाथों में इसका misuse हो सकता है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "serious",
+          "text": "Toh banane walon ko khud pata tha ki yeh khatarnak ho sakta hai.",
+          "pop": [],
+          "voice": "तो बनाने वालों को खुद पता था कि ये खतरनाक हो सकता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Haan. Aur ek baat yaad rakhna. Itni training mein BIJLI bhi bahut lagti hai. Paper ne yeh bhi likha.",
+          "pop": [
+            {
+              "word": "bijli",
+              "icon": "Zap"
+            }
+          ],
+          "voice": "हाँ। और एक बात याद रखना। इतनी training में बिजली भी बहुत लगती है। Paper ने ये भी लिखा।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "city",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "June to December 2020",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Phir GPT-3 duniya ke paas pahuncha?",
+          "pop": [],
+          "voice": "फिर GPT-3 दुनिया के पास पहुँचा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "11 June 2020 ko OpenAI ne ek API kholi. Private BETA mein. Text andar daalo, text bahar aata hai.",
+          "pop": [
+            {
+              "word": "beta",
+              "icon": "Lock"
+            }
+          ],
+          "voice": "11 June 2020 को OpenAI ने एक API खोली। Private beta में। Text अंदर डालो, text बाहर आता है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Matlab sirf chune hue logon ko access?",
+          "pop": [],
+          "voice": "मतलब सिर्फ़ चुने हुए लोगों को access?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Haan. Request karo, approval mile, toh apne app mein GPT-3 jod lo.",
+          "pop": [],
+          "voice": "हाँ। Request करो, approval मिले, तो अपने app में GPT-3 जोड़ लो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Shaadi ke rishte jaisa. Pehle approval, phir entry.",
+          "pop": [],
+          "voice": "शादी के रिश्ते जैसा। पहले approval, फिर entry."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Aur phir December 2020 mein, AI ke ek bade sammelan NEURIPS mein, is paper ko Best Paper AWARD mila.",
+          "pop": [
+            {
+              "word": "neurips",
+              "icon": "University"
+            },
+            {
+              "word": "award",
+              "icon": "Trophy"
+            }
+          ],
+          "voice": "और फिर December 2020 में, AI के एक बड़े सम्मेलन NeurIPS में, इस paper को Best Paper award मिला।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "B-minus wale ka paper, best paper! Dadi, mujhe bhi umeed hai.",
+          "pop": [],
+          "voice": "B-minus वाले का paper, best paper! दादी, मुझे भी उम्मीद है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Umeed ke saath padhai bhi chahiye. Tom ne mahino khud baith ke padha tha.",
+          "pop": [],
+          "voice": "उम्मीद के साथ पढ़ाई भी चाहिए। Tom ने महीनों खुद बैठ के पढ़ा था।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "exit",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "2021",
+      "name_card": {
+        "text": "Tom Brown | Co-founder, Anthropic | Source: Business Insider, Aug 2025",
+        "line": 7
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur phir Tom Brown ka kya hua?",
+          "pop": [],
+          "voice": "और फिर Tom Brown का क्या हुआ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "2021 mein woh Dario, Daniela aur saathiyon ke saath OpenAI se nikle. Aur bani ANTHROPIC.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sprout"
+            }
+          ],
+          "voice": "2021 में वो Dario, Daniela और साथियों के साथ OpenAI से निकले। और बनी Anthropic."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Saat co-founders wali company!",
+          "pop": [],
+          "voice": "सात co-founders वाली company!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Haan. Unhone khud bataya, pehle saal unka kaam tha model train karne ka INFRASTRUCTURE banana, aur COMPUTE jutaana.",
+          "pop": [
+            {
+              "word": "infrastructure",
+              "icon": "Server"
+            },
+            {
+              "word": "compute",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "हाँ। उन्होंने खुद बताया, पहले साल उनका काम था model train करने का infrastructure बनाना, और compute जुटाना।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Matlab Claude ka ghar Tom ne banaya. Aur bijli ka connection bhi.",
+          "pop": [],
+          "voice": "मतलब Claude का घर Tom ने बनाया। और बिजली का connection भी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Tom ke hisaab se, Anthropic GPUs, TPUs aur Trainium, teeno tarah ke chips use karti hai.",
+          "pop": [],
+          "voice": "Tom के हिसाब से, Anthropic GPUs, TPUs और Trainium, तीनों तरह के chips use करती है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Teen alag chulhe? Dadi, yeh toh shaadi ka khaana ho gaya.",
+          "pop": [],
+          "voice": "तीन अलग चूल्हे? दादी, ये तो शादी का खाना हो गया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Unki ek salah bhi hai. Surround yourself with people you want to be like.",
+          "pop": [],
+          "voice": "उनकी एक सलाह भी है। Surround yourself with people you want to be like."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "playful",
+          "text": "Toh main Sharma ji ke bete ke saath rahoon?",
+          "pop": [],
+          "voice": "तो मैं Sharma जी के बेटे के साथ रहूँ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Pehle uske notes le aa.",
+          "pop": [],
+          "voice": "पहले उसके notes ले आ।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. Bunty ne cousin se CARD game kaise seekha? Zero-shot, one-shot, ya few-shot?",
+          "pop": [
+            {
+              "word": "card",
+              "icon": "Puzzle"
+            }
+          ],
+          "voice": "अब सवाल। Bunty ने cousin से card game कैसे सीखा? Zero-shot, one-shot, या few-shot?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Main toh bas khel raha tha!",
+          "pop": [],
+          "voice": "मैं तो बस खेल रहा था!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Wahi toh. Kitne round dekhe the, yaad kar.",
+          "pop": [],
+          "voice": "वही तो। कितने round देखे थे, याद कर।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "MessageSquare"
+            }
+          ],
+          "voice": "Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 28 May 2020 ko GPT-3 aaya, 175 billion parameters ka, jo bina dobara train kiye, sirf EXAMPLES dekh ke seekh leta tha. Aur uske peechhe pehla naam tha Tom Brown.",
+          "pop": [
+            {
+              "word": "examples",
+              "icon": "Eye"
+            }
+          ],
+          "voice": "तो आज की कहानी: 28 May 2020 को GPT-3 आया, 175 billion parameters का, जो बिना दोबारा train किए, सिर्फ़ examples देख के सीख लेता था। और उसके पीछे पहला नाम था Tom Brown."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Jawab, FEW-SHOT. 3 round, matlab 3 examples.",
+          "pop": [
+            {
+              "word": "few-shot",
+              "icon": "Target"
+            }
+          ],
+          "voice": "जवाब, few-shot. 3 round, मतलब 3 examples."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal 2021. SAAT log, ek faisla. Badi company chhod ke, ek nayi shuruaat. Kyun?",
+          "pop": [
+            {
+              "word": "saat",
+              "icon": "Users"
+            }
+          ],
+          "voice": "कल 2021. सात लोग, एक फ़ैसला। बड़ी company छोड़ के, एक नई शुरुआत। क्यों?",
+          "pause_before": 0.6
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Main bhi kal college chhod ke nayi shuruaat karoon?",
+          "pop": [],
+          "voice": "मैं भी कल college छोड़ के नई शुरुआत करूँ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Pehle B-minus se upar aa. Ab so ja.",
+          "pop": [],
+          "voice": "पहले B-minus से ऊपर आ। अब सो जा।"
+        }
+      ]
+    }
+  ]
+}
