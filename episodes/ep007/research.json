@@ -1,0 +1,186 @@
+{
+  "episode": 7,
+  "summary": "In December 2020 Dario Amodei, OpenAI's VP of Research, left with a small group of colleagues. Seven people originally left, including his sister Daniela, and in 2021 they founded Anthropic. In their own later words, they believed both in scaling and in the need for safety alongside it, trusted each other, and wanted an organization with safety and responsibility at the forefront.",
+  "facts": [
+    {
+      "fact": "On 29 December 2020 OpenAI announced that Dario Amodei, its VP of Research, was leaving after nearly five years with the company.",
+      "date": "2020-12-29",
+      "source_title": "Organizational update from OpenAI",
+      "source_url": "https://openai.com/index/organizational-update/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "OpenAI's post says Dario collaborated with the team to build GPT-2 and GPT-3.",
+      "date": "2020-12-29",
+      "source_title": "Organizational update from OpenAI",
+      "source_url": "https://openai.com/index/organizational-update/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "OpenAI's post says Dario and a handful of OpenAI colleagues planned a new project that would probably focus less on product development and more on research.",
+      "date": "2020-12-29",
+      "source_title": "Organizational update from OpenAI",
+      "source_url": "https://openai.com/index/organizational-update/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "OpenAI's post says Dario always shared its goal of responsible AI and that OpenAI supported their move; it does not name the new company.",
+      "date": "2020-12-29",
+      "source_title": "Organizational update from OpenAI",
+      "source_url": "https://openai.com/index/organizational-update/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Daniela Amodei said seven people originally left (herself, Dario and five other co-founders) and a number of others came over shortly after; the interviewer dated the departure to December 2020.",
+      "date": "2026-06-29",
+      "source_title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB View From The Top)",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic lists seven co-founders: Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish and Chris Olah.",
+      "date": "2026-12-20",
+      "source_title": "Leadership at Anthropic",
+      "source_url": "https://www.anthropic.com/company/leadership",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Daniela Amodei said she and Dario managed the other co-founders, most of whom reported to both of them at OpenAI.",
+      "date": "2026-06-29",
+      "source_title": "Stanford GSB View From The Top",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Before co-founding Anthropic, Daniela Amodei worked in risk management at Stripe and became OpenAI's VP of safety and policy.",
+      "date": "2026-11-24",
+      "source_title": "The new Anthropic multibillionaires (The Week); Open Magazine",
+      "source_url": "https://theweek.com/tech/the-new-anthropic-multibillionaires",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In a July 2023 Fortune interview Dario said there was a group within OpenAI who were among the first believers that more compute makes models better and better.",
+      "date": "2023-09-26",
+      "source_title": "Fortune: Anthropic CEO on why he quit OpenAI",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Dario said the same group believed you needed something in addition to scaling the models up: alignment or safety; and that they trusted each other and wanted to work together.",
+      "date": "2023-09-26",
+      "source_title": "Fortune: Anthropic CEO on why he quit OpenAI",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Business Today reports Dario told Bloomberg's The Circuit with Emily Chang: why argue with someone when you don't have the same vision and you don't trust them.",
+      "date": "2026-06-23",
+      "source_title": "Business Today",
+      "source_url": "https://www.businesstoday.in/technology/news/story/why-argue-with-someone-when-you-dont-have-anthropic-ceo-dario-amodei-on-why-he-left-openai-538764-2026-06-23",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "Daniela said they were running towards something rather than away from something: an organization with safety and responsibility at the forefront, which is why they incorporated as a public benefit corporation.",
+      "date": "2026-06-29",
+      "source_title": "Stanford GSB View From The Top",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Tom Brown led GPT-3 engineering at OpenAI and is now Anthropic's Chief Compute Officer.",
+      "date": "2026-11-19",
+      "source_title": "Open Magazine: Meet Anthropic's seven cofounders",
+      "source_url": "https://openthemagazine.com/technology/quick-take-meet-anthropics-seven-cofounders-seven-things-to-know-about-the-people-behind-claude",
+      "confidence": "reported"
+    },
+    {
+      "fact": "Jared Kaplan is a physicist, formerly a Johns Hopkins professor, known for AI scaling laws; now Anthropic's Chief Science Officer.",
+      "date": "2026-11-24",
+      "source_title": "The Week",
+      "source_url": "https://theweek.com/tech/the-new-anthropic-multibillionaires",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Sam McCandlish has a physics PhD from Stanford and is Anthropic's Chief Architect.",
+      "date": "2026-11-24",
+      "source_title": "The Week",
+      "source_url": "https://theweek.com/tech/the-new-anthropic-multibillionaires",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "Jack Clark was a technology journalist at Bloomberg, joined OpenAI in 2016 and became its policy director.",
+      "date": "2026-11-24",
+      "source_title": "The Week; Open Magazine",
+      "source_url": "https://theweek.com/tech/the-new-anthropic-multibillionaires",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Chris Olah led interpretability research at OpenAI, worked at Google Brain before that, and is an Anthropic co-founder.",
+      "date": "2026-12-20",
+      "source_title": "Christopher Olah: About",
+      "source_url": "https://colah.github.io/about.html",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The 80,000 Hours podcast (Aug 2021) says Chris Olah did his work without a university degree and took a Thiel Fellowship in 2012.",
+      "date": "2021-08-04",
+      "source_title": "80,000 Hours podcast #107",
+      "source_url": "https://80000hours.org/podcast/episodes/chris-olah-interpretability-research/",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "Anthropic was founded in 2021 by Dario Amodei, his sister Daniela and other former OpenAI employees.",
+      "date": "2023-09-26",
+      "source_title": "Fortune",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment",
+      "confidence": "confirmed"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "Dario Amodei",
+      "quote": "there was a group of us within OpenAI",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment"
+    },
+    {
+      "speaker": "Dario Amodei",
+      "quote": "the idea that you needed something in addition to just scaling the models up, which is alignment or safety.",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment"
+    },
+    {
+      "speaker": "Dario Amodei",
+      "quote": "why argue with someone when you don't have the same vision and you don't trust them",
+      "source_url": "https://www.businesstoday.in/technology/news/story/why-argue-with-someone-when-you-dont-have-anthropic-ceo-dario-amodei-on-why-he-left-openai-538764-2026-06-23"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "We were running towards something versus running away from something.",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "there were seven of us that originally left, me and Dario and our five co-founders",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "speaker": "OpenAI (blog)",
+      "quote": "Dario has always shared our goal of responsible AI.",
+      "source_url": "https://openai.com/index/organizational-update/"
+    }
+  ],
+  "explainer": "The group believed two things together: bigger models with more compute get better (scaling), and scaling alone is not enough, you also need alignment and safety. Rather than argue over a different vision, they left to build their own company where those values come first.",
+  "funny_angles": [
+    "Friends leaving the hostel for their own flat with their own rules",
+    "Siblings in the same office as in the same house",
+    "Journalist who became the news",
+    "Seven baraatis first, then the whole mohalla"
+  ],
+  "avoid": [
+    "Any claim about personal conflicts or specific people at OpenAI beyond the quoted words",
+    "Calling the OpenAI interpretability team 'Clarity' (not confirmed)",
+    "Exact departure dates for co-founders other than Dario",
+    "Saying Daniela is younger or older than Dario (not in sources)",
+    "Reports about OpenAI deals with other countries",
+    "Any opinion on which company is better"
+  ]
+}
