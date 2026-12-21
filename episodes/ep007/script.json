@@ -1,0 +1,961 @@
+{
+  "episode": 7,
+  "title": "Saat Log, Ek Faisla",
+  "youtube_title": "7 log OpenAI chhod ke kyun nikle? Anthropic ki shuruaat | Claude Ki Kahani Ep 7",
+  "description_hook": "Dadi ki kahani: December 2020 mein OpenAI ke research VP Dario Amodei, unki behen Daniela aur 5 saathi OpenAI chhod ke nikle. Unhe scaling pe bharosa tha, par safety ke bina nahi. Saat log, ek faisla, aur 2021 mein bani Anthropic.",
+  "thumbnail_text": "7 LOG, EK FAISLA",
+  "sources": [
+    {
+      "title": "Organizational update from OpenAI (OpenAI, Dec 2020)",
+      "url": "https://openai.com/index/organizational-update/"
+    },
+    {
+      "title": "Leadership at Anthropic (Anthropic)",
+      "url": "https://www.anthropic.com/company/leadership"
+    },
+    {
+      "title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB, Jun 2026)",
+      "url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "title": "Anthropic CEO on why he quit OpenAI (Fortune, Sep 2023)",
+      "url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment"
+    },
+    {
+      "title": "Dario Amodei on why he left OpenAI (Business Today, Jun 2026)",
+      "url": "https://www.businesstoday.in/technology/news/story/why-argue-with-someone-when-you-dont-have-anthropic-ceo-dario-amodei-on-why-he-left-openai-538764-2026-06-23"
+    },
+    {
+      "title": "The new Anthropic multibillionaires (The Week, Nov 2026)",
+      "url": "https://theweek.com/tech/the-new-anthropic-multibillionaires"
+    },
+    {
+      "title": "Meet Anthropic's seven cofounders (Open Magazine, Nov 2026)",
+      "url": "https://openthemagazine.com/technology/quick-take-meet-anthropics-seven-cofounders-seven-things-to-know-about-the-people-behind-claude"
+    },
+    {
+      "title": "Christopher Olah: About (colah.github.io)",
+      "url": "https://colah.github.io/about.html"
+    },
+    {
+      "title": "Chris Olah on what is going on inside neural networks (80,000 Hours, Aug 2021)",
+      "url": "https://80000hours.org/podcast/episodes/chris-olah-interpretability-research/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dadi, mere teen dost HOSTEL chhod ke apna flat le rahe hain.",
+          "pop": [
+            {
+              "word": "hostel",
+              "icon": "Building"
+            }
+          ],
+          "voice": "दादी, मेरे तीन दोस्त hostel छोड़ के अपना flat ले रहे हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Kyun? Hostel mein kya kami thi?",
+          "pop": [],
+          "voice": "क्यों? Hostel में क्या कमी थी?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Warden kehta hai raat 10 baje lights off. Unhe raat bhar padhna hai.",
+          "pop": [],
+          "voice": "Warden कहता है रात 10 बजे lights off. उन्हें रात भर पढ़ना है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Padhna, ya reels dekhna?",
+          "pop": [],
+          "voice": "पढ़ना, या reels देखना?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Dono. Par apne NIYAM se.",
+          "pop": [
+            {
+              "word": "niyam",
+              "icon": "ScrollText"
+            }
+          ],
+          "voice": "दोनों। पर अपने नियम से।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Aur sun, rent bhi teeno milke denge. Teen dost, ek faisla.",
+          "pop": [],
+          "voice": "और सुन, rent भी तीनों मिलके देंगे। तीन दोस्त, एक फ़ैसला।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Hmm. Apne niyam, apna GHAR. 2020 mein kuch bade logon ne bhi yahi socha tha.",
+          "pop": [
+            {
+              "word": "ghar",
+              "icon": "House"
+            }
+          ],
+          "voice": "हम्म। अपने नियम, अपना घर। 2020 में कुछ बड़े लोगों ने भी यही सोचा था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kaun log? Unka bhi warden tha?",
+          "pop": [],
+          "voice": "कौन लोग? उनका भी warden था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, 2020 mein GPT-3 aaya, aur uske paper ka pehla naam tha TOM Brown.",
+          "pop": [
+            {
+              "word": "tom",
+              "icon": "User"
+            }
+          ],
+          "voice": "कल दादी ने बताया, 2020 में GPT-3 आया, और उसके paper का पहला नाम था Tom Brown."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "2020",
+      "name_card": {
+        "text": "Dario Amodei | VP of Research, OpenAI, until 2020 | Source: OpenAI blog, Dec 2020",
+        "line": 2
+      },
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "2020. OpenAI ke andar ek chhota sa GROUP tha.",
+          "pop": [
+            {
+              "word": "group",
+              "icon": "Users"
+            }
+          ],
+          "voice": "2020. OpenAI के अंदर एक छोटा सा group था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Kaunsa group? WhatsApp wala?",
+          "pop": [],
+          "voice": "कौनसा group? WhatsApp वाला?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Nahi re. Soch wala group. Aur sabse aage the Dario Amodei, wahan RESEARCH ke VP.",
+          "pop": [
+            {
+              "word": "research",
+              "icon": "Microscope"
+            }
+          ],
+          "voice": "नहीं रे। सोच वाला group. और सबसे आगे थे Dario Amodei, वहाँ research के VP."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "VP! Matlab bade saahab.",
+          "pop": [],
+          "voice": "VP! मतलब बड़े साहब।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "OpenAI ne khud likha, Dario ne team ke saath GPT-2 aur GPT-3 banaye. Wahan lagbhag 5 SAAL rahe.",
+          "pop": [
+            {
+              "word": "saal",
+              "icon": "Calendar"
+            }
+          ],
+          "voice": "OpenAI ने ख़ुद लिखा, Dario ने team के साथ GPT-2 और GPT-3 बनाए। वहाँ लगभग 5 साल रहे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh is group ki soch kya thi?",
+          "pop": [],
+          "voice": "तो इस group की सोच क्या थी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Pehli baat. Model mein zyada COMPUTE daalo, toh woh behtar hota jaata hai. Dario ne baad mein kaha, hum iske shuruaati maanne walon mein the.",
+          "pop": [
+            {
+              "word": "compute",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "पहली बात। Model में ज़्यादा compute डालो, तो वो बेहतर होता जाता है। Dario ने बाद में कहा, हम इसके शुरुआती मानने वालों में थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Yeh toh Kaplan wala SCALING hai!",
+          "pop": [
+            {
+              "word": "scaling",
+              "icon": "TrendingUp"
+            }
+          ],
+          "voice": "ये तो Kaplan वाला scaling है!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Haan. Par doosri baat zyada zaroori thi. Sirf bada karna kaafi nahi. Saath mein SAFETY bhi chahiye.",
+          "pop": [
+            {
+              "word": "safety",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "हाँ। पर दूसरी बात ज़्यादा ज़रूरी थी। सिर्फ़ बड़ा करना काफ़ी नहीं। साथ में safety भी चाहिए।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Matlab gaadi tez bhi, aur BRAKE bhi?",
+          "pop": [
+            {
+              "word": "brake",
+              "icon": "Car"
+            }
+          ],
+          "voice": "मतलब गाड़ी तेज़ भी, और brake भी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Bilkul. Dario ke shabdon mein, alignment or safety. Aur teesri baat, yeh log ek doosre pe bahut BHAROSA karte the.",
+          "pop": [
+            {
+              "word": "bharosa",
+              "icon": "Handshake"
+            }
+          ],
+          "voice": "बिल्कुल। Dario के शब्दों में, alignment or safety. और तीसरी बात, ये लोग एक दूसरे पे बहुत भरोसा करते थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Meri group project wali team jaisi. Bas usmein bharosa hai, kaam koi nahi karta.",
+          "pop": [],
+          "voice": "मेरी group project वाली team जैसी। बस उसमें भरोसा है, काम कोई नहीं करता।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Dario ne khud kaha, hum ek doosre pe bharosa karte the, aur saath kaam karna chahte the. Company sirf idea se nahi banti. TEAM se banti hai.",
+          "pop": [
+            {
+              "word": "team",
+              "icon": "Users"
+            }
+          ],
+          "voice": "Dario ने ख़ुद कहा, हम एक दूसरे पे भरोसा करते थे, और साथ काम करना चाहते थे। Company सिर्फ़ idea से नहीं बनती। Team से बनती है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur baaki OpenAI wale? Unki soch kya thi?",
+          "pop": [],
+          "voice": "और बाकी OpenAI वाले? उनकी सोच क्या थी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Main wahi bataungi jo likha hai. Doosron ke mann ki baat sirf ANDAZA hoti hai.",
+          "pop": [
+            {
+              "word": "andaza",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "मैं वही बताऊँगी जो लिखा है। दूसरों के मन की बात सिर्फ़ अंदाज़ा होती है।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "Saat Log",
+      "name_card": {
+        "text": "Daniela Amodei | Co-founder and President, Anthropic | Source: Stanford GSB, 2026",
+        "line": 0
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Ab mil SAAT logon se. Pehle do, Dario aur unki behen, Daniela Amodei.",
+          "pop": [
+            {
+              "word": "saat",
+              "icon": "Users"
+            }
+          ],
+          "pause_before": 0.5,
+          "voice": "अब मिल सात लोगों से। पहले दो, Dario और उनकी बहन, Daniela Amodei."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Bhai-behen ek hi office mein? Ghar mein bhi saath, office mein bhi saath!",
+          "pop": [],
+          "voice": "भाई-बहन एक ही office में? घर में भी साथ, office में भी साथ!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur dono hi BOSS. Daniela ne khud bataya, baaki co-founders mein se zyaadatar unhi dono ko report karte the.",
+          "pop": [
+            {
+              "word": "boss",
+              "icon": "Crown"
+            }
+          ],
+          "voice": "और दोनों ही boss. Daniela ने ख़ुद बताया, बाकी co-founders में से ज़्यादातर उन्हीं दोनों को report करते थे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Daniela pehle Stripe mein risk sambhaalti thi. Phir OpenAI mein safety aur POLICY ki VP bani.",
+          "pop": [
+            {
+              "word": "policy",
+              "icon": "Scale"
+            }
+          ],
+          "voice": "Daniela पहले Stripe में risk संभालती थी। फिर OpenAI में safety और policy की VP बनी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur baaki paanch?",
+          "pop": [],
+          "voice": "और बाकी पाँच?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Teesre, Tom Brown. GPT-3 wale. Chauthe, Jared Kaplan, PHYSICS ke professor, scaling wale.",
+          "pop": [
+            {
+              "word": "physics",
+              "icon": "Atom"
+            }
+          ],
+          "voice": "तीसरे, Tom Brown. GPT-3 वाले। चौथे, Jared Kaplan, physics के professor, scaling वाले।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Dono toh pichhle episodes ke HERO hain!",
+          "pop": [
+            {
+              "word": "hero",
+              "icon": "Star"
+            }
+          ],
+          "voice": "दोनों तो पिछले episodes के hero हैं!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Reports ke hisaab se, Tom ne GPT-3 ki ENGINEERING sambhaali thi. Aur Kaplan Johns Hopkins mein padhaate the.",
+          "pop": [
+            {
+              "word": "engineering",
+              "icon": "Wrench"
+            }
+          ],
+          "voice": "Reports के हिसाब से, Tom ने GPT-3 की engineering संभाली थी। और Kaplan Johns Hopkins में पढ़ाते थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Professor bhi naukri chhod ke aaye? Hamare professor toh chhutti bhi nahi chhodte.",
+          "pop": [],
+          "voice": "Professor भी नौकरी छोड़ के आए? हमारे professor तो छुट्टी भी नहीं छोड़ते।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Paanchve, Sam McCandlish. Woh bhi physics wale. Reports ke hisaab se, Stanford se PHD.",
+          "pop": [
+            {
+              "word": "phd",
+              "icon": "GraduationCap"
+            }
+          ],
+          "voice": "पाँचवें, Sam McCandlish. वो भी physics वाले। Reports के हिसाब से, Stanford से PhD."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Chhathe, Jack Clark. Pehle Bloomberg mein tech PATRAKAAR the. 2016 mein OpenAI aaye, aur policy sambhaali.",
+          "pop": [
+            {
+              "word": "patrakaar",
+              "icon": "Newspaper"
+            }
+          ],
+          "voice": "छठे, Jack Clark. पहले Bloomberg में tech पत्रकार थे। 2016 में OpenAI आए, और policy संभाली।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Khabar likhne wala, khud khabar ban gaya!",
+          "pop": [],
+          "voice": "ख़बर लिखने वाला, ख़ुद ख़बर बन गया!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur saatve, Chris Olah. OpenAI mein INTERPRETABILITY research ke leader. Matlab AI ke dimaag ke andar jhaankna.",
+          "pop": [
+            {
+              "word": "interpretability",
+              "icon": "Search"
+            }
+          ],
+          "voice": "और सातवें, Chris Olah. OpenAI में interpretability research के leader. मतलब AI के दिमाग़ के अंदर झांकना।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Usse pehle woh Google BRAIN mein bhi kaam kar chuke the.",
+          "pop": [
+            {
+              "word": "brain",
+              "icon": "Brain"
+            }
+          ],
+          "voice": "उससे पहले वो Google Brain में भी काम कर चुके थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Woh toh bade degree wale honge.",
+          "pop": [],
+          "voice": "वो तो बड़े degree वाले होंगे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Kaha jaata hai, unke paas college DEGREE hi nahi thi.",
+          "pop": [
+            {
+              "word": "degree",
+              "icon": "GraduationCap"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कहा जाता है, उनके पास college degree ही नहीं थी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Kya! Aur main teen saal se semester ke peechhe pada hoon.",
+          "pop": [],
+          "voice": "क्या! और मैं तीन साल से semester के पीछे पड़ा हूँ।"
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Bina degree ke itni badi company... yeh baat Sharma ji ke bete ko mat batana.",
+          "pop": [],
+          "pause_before": 0.8,
+          "voice": "बिना degree के इतनी बड़ी company... ये बात Sharma जी के बेटे को मत बताना।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Aur Bunty, tu semester khatam kar.",
+          "pop": [],
+          "voice": "आप सो जाइए। और Bunty, तू semester ख़त्म कर।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2020",
+      "setting": "exit",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "29 December 2020",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Phir aaya 29 December 2020. OpenAI ne apne blog pe ek ELAAN kiya.",
+          "pop": [
+            {
+              "word": "elaan",
+              "icon": "Bell"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "फिर आया 29 December 2020. OpenAI ने अपने blog पे एक ऐलान किया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kya likha?",
+          "pop": [],
+          "voice": "क्या लिखा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Dario ja rahe hain. Unke saath kuch SAATHI bhi. Ek naya project, jo product se zyada research pe dhyaan dega.",
+          "pop": [
+            {
+              "word": "saathi",
+              "icon": "Users"
+            }
+          ],
+          "voice": "Dario जा रहे हैं। उनके साथ कुछ साथी भी। एक नया project, जो product से ज़्यादा research पे ध्यान देगा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Baaki chhe ka naam?",
+          "pop": [],
+          "voice": "बाकी छह का नाम?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Blog mein sirf Dario ka naam tha. Baaki ke liye likha, a handful of colleagues. Matlab MUTTHI bhar saathi.",
+          "pop": [
+            {
+              "word": "mutthi",
+              "icon": "Package"
+            }
+          ],
+          "voice": "Blog में सिर्फ़ Dario का नाम था। बाकी के लिए लिखा, a handful of colleagues. मतलब मुट्ठी भर साथी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Mutthi bhar! Jaise mummy ki daal mein namak.",
+          "pop": [],
+          "voice": "मुट्ठी भर! जैसे mummy की दाल में नमक।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Ladai hui thi kya? DRAMA?",
+          "pop": [
+            {
+              "word": "drama",
+              "icon": "Film"
+            }
+          ],
+          "voice": "लड़ाई हुई थी क्या? Drama?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Blog mein koi drama nahi. Likha tha, Dario hamesha responsible AI ka lakshya maante the. Aur OpenAI unke faisle ke saath hai.",
+          "pop": [],
+          "voice": "Blog में कोई drama नहीं। लिखा था, Dario हमेशा responsible AI का लक्ष्य मानते थे। और OpenAI उनके फ़ैसले के साथ है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "suspicious",
+          "text": "Toh phir jaana kyun?",
+          "pop": [],
+          "voice": "तो फिर जाना क्यों?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Reports ke hisaab se, Dario ne baad mein ek INTERVIEW mein seedhi baat kahi.",
+          "pop": [
+            {
+              "word": "interview",
+              "icon": "Mic"
+            }
+          ],
+          "voice": "Reports के हिसाब से, Dario ने बाद में एक interview में सीधी बात कही।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Why argue with someone when you don't have the same VISION and you don't trust them.",
+          "pop": [
+            {
+              "word": "vision",
+              "icon": "Eye"
+            }
+          ],
+          "voice": "Why argue with someone when you don't have the same vision and you don't trust them."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab soch alag hai, toh roz bahas kyun karo?",
+          "pop": [],
+          "voice": "मतलब सोच अलग है, तो रोज़ बहस क्यों करो?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Haan. Apni soch hai, toh apna ghar banao.",
+          "pop": [],
+          "voice": "हाँ। अपनी सोच है, तो अपना घर बनाओ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Bilkul mere doston ki tarah! Apna FLAT, apne niyam!",
+          "pop": [
+            {
+              "word": "flat",
+              "icon": "DoorOpen"
+            }
+          ],
+          "voice": "बिल्कुल मेरे दोस्तों की तरह! अपना flat, अपने नियम!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Farak itna hai, unke niyam mein research thi. Reels nahi.",
+          "pop": [],
+          "voice": "फ़र्क इतना है, उनके नियम में research थी। Reels नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "city",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "2021",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur Daniela ne kya kaha? Gussa thi?",
+          "pop": [],
+          "voice": "और Daniela ने क्या कहा? गुस्सा थी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Ulta. Daniela ne kaha, hum kisi cheez se BHAAG nahi rahe the. Hum kisi cheez ki taraf daud rahe the.",
+          "pop": [
+            {
+              "word": "bhaag",
+              "icon": "Rocket"
+            }
+          ],
+          "voice": "उल्टा। Daniela ने कहा, हम किसी चीज़ से भाग नहीं रहे थे। हम किसी चीज़ की तरफ़ दौड़ रहे थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Kiski taraf?",
+          "pop": [],
+          "voice": "किसकी तरफ़?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Ek aisi company ki taraf, jahan safety aur ZIMMEDAARI sabse aage ho.",
+          "pop": [
+            {
+              "word": "zimmedaari",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "एक ऐसी company की तरफ़, जहाँ safety और ज़िम्मेदारी सबसे आगे हो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab naraazgi nahi, ek SAPNA tha?",
+          "pop": [
+            {
+              "word": "sapna",
+              "icon": "Sparkles"
+            }
+          ],
+          "voice": "मतलब नाराज़गी नहीं, एक सपना था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Haan. Bhaagne mein bhi pair chalte hain, daudne mein bhi. Fark sirf DISHA ka hai.",
+          "pop": [
+            {
+              "word": "disha",
+              "icon": "Compass"
+            }
+          ],
+          "voice": "हाँ। भागने में भी पैर चलते हैं, दौड़ने में भी। फ़र्क सिर्फ़ दिशा का है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Saat log pehle nikle. Phir kuch aur log bhi jaldi hi PEECHHE peechhe aa gaye.",
+          "pop": [
+            {
+              "word": "peechhe",
+              "icon": "Users"
+            }
+          ],
+          "voice": "सात लोग पहले निकले। फिर कुछ और लोग भी जल्दी ही पीछे पीछे आ गए।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Jaise shaadi mein pehle saat BARAATI, phir poora mohalla.",
+          "pop": [
+            {
+              "word": "baraati",
+              "icon": "PartyPopper"
+            }
+          ],
+          "voice": "जैसे शादी में पहले सात बाराती, फिर पूरा मोहल्ला।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Aur 2021 mein bani ek nayi company. Naam, ANTHROPIC.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sprout"
+            }
+          ],
+          "pause_before": 0.5,
+          "voice": "और 2021 में बनी एक नई company. नाम, Anthropic."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Claude ka ghar!",
+          "pop": [],
+          "voice": "Claude का घर!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "whisper",
+          "text": "Haan... par Claude abhi paida bhi nahi hua tha. Pehle ghar, phir BACHCHA.",
+          "pop": [
+            {
+              "word": "bachcha",
+              "icon": "Baby"
+            }
+          ],
+          "voice": "हाँ... पर Claude अभी पैदा भी नहीं हुआ था। पहले घर, फिर बच्चा।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. OpenAI ke blog ke hisaab se, Dario ne team ke saath kaunse do MODELS banaye the?",
+          "pop": [
+            {
+              "word": "models",
+              "icon": "Bot"
+            }
+          ],
+          "voice": "अब सवाल। OpenAI के blog के हिसाब से, Dario ने team के साथ कौनसे दो models बनाए थे?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Ek toh kal wala tha. Doosra?",
+          "pop": [],
+          "voice": "एक तो कल वाला था। दूसरा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Soch. Dono ke naam mein GPT hai.",
+          "pop": [],
+          "voice": "सोच। दोनों के नाम में GPT है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 2020 ke end mein saat log, jinmein do bhai-behen the, OpenAI chhod ke nikle. Kyunki unhe scaling ke saath SAFETY sabse aage rakhni thi. Aur 2021 mein bani Anthropic.",
+          "pop": [
+            {
+              "word": "safety",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "तो आज की कहानी: 2020 के end में सात लोग, जिनमें दो भाई-बहन थे, OpenAI छोड़ के निकले। क्योंकि उन्हें scaling के साथ safety सबसे आगे रखनी थी। और 2021 में बनी Anthropic."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Jawab, GPT-2 aur GPT-3.",
+          "pop": [],
+          "voice": "जवाब, GPT-2 और GPT-3."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal 2021. Anthropic ka JANAM. Ek aisi company, jiske kaagazon mein hi PUBLIC ka bhala likha tha.",
+          "pop": [
+            {
+              "word": "janam",
+              "icon": "Baby"
+            },
+            {
+              "word": "public",
+              "icon": "Globe"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कल 2021. Anthropic का जनम। एक ऐसी company, जिसके कागज़ों में ही public का भला लिखा था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Toh main bhi kal apna flat le loon?",
+          "pop": [],
+          "voice": "तो मैं भी कल अपना flat ले लूँ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Pehle hostel ka kiraya bhar. Ab so ja.",
+          "pop": [],
+          "voice": "पहले hostel का किराया भर। अब सो जा।"
+        }
+      ]
+    }
+  ]
+}
