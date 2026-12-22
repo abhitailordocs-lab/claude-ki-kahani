@@ -1,0 +1,878 @@
+{
+  "episode": 8,
+  "title": "Anthropic ka Janam",
+  "youtube_title": "Anthropic normal company kyun nahi bani? PBC ka raaz | Claude Ki Kahani Ep 8",
+  "description_hook": "Dadi ki kahani: 2021 mein saat logon ne Anthropic banayi, par normal company nahi. Ek public benefit corporation, jiske certificate mein likha hai: advanced AI, insaaniyat ke lambe bhale ke liye. PBC kya hota hai, aur yeh vaada aaj bhi kyun likha hai?",
+  "sources": [
+    {
+      "title": "Anthropic raises $124 million to build more reliable, general AI systems (Anthropic, May 2021)",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "title": "The Long-Term Benefit Trust (Anthropic, Sep 2023)",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust"
+    },
+    {
+      "title": "Company (Anthropic)",
+      "url": "https://www.anthropic.com/company"
+    },
+    {
+      "title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB, 2026)",
+      "url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "title": "Anthropic CEO on why he quit OpenAI (Fortune, Sep 2023)",
+      "url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment"
+    },
+    {
+      "title": "Public Purpose and Founder Control at Anthropic (CLS Blue Sky Blog, Oct 2026)",
+      "url": "https://clsbluesky.law.columbia.edu/2026/10/02/public-purpose-and-founder-control-at-anthropic/"
+    },
+    {
+      "title": "Ahead of its IPO filing, Anthropic pledges to prioritize humanity's benefit (AP via Fast Company, Nov 2026)",
+      "url": "https://www.fastcompany.com/91643002/ahead-ipo-filing-anthropic-pledges-prioritize-humanitys-benefit-heres-how"
+    },
+    {
+      "title": "Anthropic has pledged to benefit humanity. Who will hold them to it? (B Lab, Dec 2026)",
+      "url": "https://www.bcorporation.net/en-us/news/blog/anthropic-has-pledged-to-benefit-humanity-who-will-hold-them-to-it/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dadi, hum teen dost ab apni STARTUP bana rahe hain. Flat mein hi office!",
+          "pop": [
+            {
+              "word": "startup",
+              "icon": "Rocket"
+            }
+          ],
+          "voice": "दादी, हम तीन दोस्त अब अपनी startup बना रहे हैं। Flat में ही office!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Waah. Company ka registration kaunsa karwaoge?",
+          "pop": [],
+          "voice": "वाह। Company का registration कौनसा करवाओगे?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Pvt Ltd lenge. Ya LLP. Chacha bolte hain jo sasta ho.",
+          "pop": [],
+          "voice": "Pvt Ltd लेंगे। या LLP. चाचा बोलते हैं जो सस्ता हो।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Aur company ka MAQSAD kya likhoge? Paisa kamaana?",
+          "pop": [
+            {
+              "word": "maqsad",
+              "icon": "Target"
+            }
+          ],
+          "voice": "और company का मकसद क्या लिखोगे? पैसा कमाना?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Haan Dadi, aur kya? Business hai, NGO thodi.",
+          "pop": [],
+          "voice": "हाँ दादी, और क्या? Business है, NGO थोड़ी।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "sighing",
+          "text": "Hmm. Yahi toh sab sochte hain.",
+          "pop": [],
+          "voice": "हम्म। यही तो सब सोचते हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "2021 mein saat logon ne bhi company banayi. Par unhone KAAGAZ pe paise ke saath ek aur cheez likhi.",
+          "pop": [
+            {
+              "word": "kaagaz",
+              "icon": "FileText"
+            }
+          ],
+          "voice": "2021 में सात लोगों ने भी company बनाई। पर उन्होंने कागज़ पे पैसे के साथ एक और चीज़ लिखी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kaunsi cheez?",
+          "pop": [],
+          "voice": "कौनसी चीज़?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal Dadi ne bataya, 2020 ke end mein SAAT log OpenAI chhod ke nikle, kyunki unhe scaling ke saath safety chahiye thi.",
+          "pop": [
+            {
+              "word": "saat",
+              "icon": "Users"
+            }
+          ],
+          "voice": "कल दादी ने बताया, 2020 के end में सात लोग OpenAI छोड़ के निकले, क्योंकि उन्हें scaling के साथ safety चाहिए थी।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "2021",
+      "name_card": {
+        "text": "Dario Amodei, CEO | Daniela Amodei, President | Source: Anthropic, May 2021",
+        "line": 3
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "2021. Woh saat log ab ek nayi company bana rahe the. Naam, ANTHROPIC.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sprout"
+            }
+          ],
+          "voice": "2021. वो सात लोग अब एक नई company बना रहे थे। नाम, Anthropic."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Naam ka matlab kya hai?",
+          "pop": [],
+          "voice": "नाम का मतलब क्या है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Woh kal. Aaj sirf yeh, ki ghar ka mukhiya kaun bana.",
+          "pop": [],
+          "voice": "वो कल। आज सिर्फ़ ये, कि घर का मुखिया कौन बना।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Company ne khud likha. Dario Amodei bane CEO. Aur unki behen Daniela bani PRESIDENT.",
+          "pop": [
+            {
+              "word": "president",
+              "icon": "Award"
+            }
+          ],
+          "voice": "Company ने खुद लिखा। Dario Amodei बने CEO. और उनकी बहन Daniela बनी President."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Bhai CEO, behen President. Ghar mein bhi yahi hota hai, ek bolta hai, doosra decide karta hai.",
+          "pop": [],
+          "voice": "भाई CEO, बहन President. घर में भी यही होता है, एक बोलता है, दूसरा decide करता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Ab dhyaan se sun. Asli baat kaagaz mein hai. Har company ka ek CERTIFICATE hota hai, uska janam patra.",
+          "pop": [
+            {
+              "word": "certificate",
+              "icon": "ScrollText"
+            }
+          ],
+          "voice": "अब ध्यान से सुन। असली बात कागज़ में है। हर company का एक certificate होता है, उसका जन्म पत्र।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kundli jaisa?",
+          "pop": [],
+          "voice": "कुंडली जैसा?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Haan, bas isme grah nahi, NIYAM likhe hote hain.",
+          "pop": [
+            {
+              "word": "niyam",
+              "icon": "Scale"
+            }
+          ],
+          "voice": "हाँ, बस इसमें ग्रह नहीं, नियम लिखे होते हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Aur Anthropic ne khud ko banaya ek PUBLIC BENEFIT CORPORATION. Chhote mein, PBC.",
+          "pop": [
+            {
+              "word": "public",
+              "icon": "Globe"
+            },
+            {
+              "word": "pbc",
+              "icon": "Landmark"
+            }
+          ],
+          "voice": "और Anthropic ने खुद को बनाया एक public benefit corporation. छोटे में, PBC."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "PBC? Yeh kaunsa naya course hai?",
+          "pop": [],
+          "voice": "PBC? ये कौनसा नया course है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Course nahi. Ek alag tarah ki company. Daniela ne baad mein bataya, unhe aisi company chahiye thi jahan safety aur ZIMMEDAARI sabse aage ho. Isiliye PBC chuni.",
+          "pop": [
+            {
+              "word": "zimmedaari",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "Course नहीं। एक अलग तरह की company. Daniela ने बाद में बताया, उन्हें ऐसी company चाहिए थी जहाँ safety और ज़िम्मेदारी सबसे आगे हो। इसीलिए PBC चुनी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Achha, woh B Corp wala tag? Jo chocolate pe chhapa hota hai?",
+          "pop": [],
+          "voice": "अच्छा, वो B Corp वाला tag? जो chocolate पे छपा होता है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Nahi. Woh ek alag certificate hai, apni marzi ka. PBC kanoon wali company ka roop hai.",
+          "pop": [],
+          "voice": "नहीं। वो एक अलग certificate है, अपनी मर्ज़ी का। PBC कानून वाली company का रूप है।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Delaware, America",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Par Dadi, normal company aur PBC mein FARAK kya hai?",
+          "pop": [
+            {
+              "word": "farak",
+              "icon": "Scale"
+            }
+          ],
+          "voice": "पर दादी, normal company और PBC में फ़र्क क्या है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Normal company ka board pehle SHAREHOLDERS ka paisa dekhta hai. Jinhone paisa lagaya, unka munafa.",
+          "pop": [
+            {
+              "word": "shareholders",
+              "icon": "Coins"
+            }
+          ],
+          "voice": "Normal company का board पहले shareholders का पैसा देखता है। जिन्होंने पैसा लगाया, उनका मुनाफ़ा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Sharma ji ka beta bhi yahi karta hai. Sirf apna munafa.",
+          "pop": [],
+          "voice": "शर्मा जी का बेटा भी यही करता है। सिर्फ़ अपना मुनाफ़ा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "PBC mein, kanoon board ko ijaazat deta hai ki woh paise ke saath ek public MAQSAD ko bhi tole. TARAAZU ke do palde.",
+          "pop": [
+            {
+              "word": "maqsad",
+              "icon": "Target"
+            },
+            {
+              "word": "taraazu",
+              "icon": "Scale"
+            }
+          ],
+          "voice": "PBC में, कानून board को इजाज़त देता है कि वो पैसे के साथ एक public मकसद को भी तोले। तराज़ू के दो पलड़े।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Aur sirf do nahi. Kanoon kehta hai, jin logon pe company ke kaam ka asar padta hai, unka bhi dhyaan rakho.",
+          "pop": [],
+          "voice": "और सिर्फ़ दो नहीं। कानून कहता है, जिन लोगों पे company के काम का असर पड़ता है, उनका भी ध्यान रखो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Teen palde? Yeh taraazu hai ya mixer grinder?",
+          "pop": [],
+          "voice": "तीन पलड़े? ये तराज़ू है या mixer grinder?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Toh Anthropic ka maqsad kya likha hai?",
+          "pop": [],
+          "voice": "तो Anthropic का मकसद क्या लिखा है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Certificate mein, English mein, yeh likha hai... the responsible development and maintenance of advanced AI for the long-term benefit of HUMANITY.",
+          "pop": [
+            {
+              "word": "humanity",
+              "icon": "Globe"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "Certificate में, English में, ये लिखा है... the responsible development and maintenance of advanced AI for the long-term benefit of humanity."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Dadi, Hindi mein bolo na.",
+          "pop": [],
+          "voice": "दादी, Hindi में बोलो ना।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Taakatwar AI ko zimmedaari se BANAANA, aur sambhaal ke rakhna. Poori INSAANIYAT ke lambe bhale ke liye.",
+          "pop": [
+            {
+              "word": "banaana",
+              "icon": "Hammer"
+            },
+            {
+              "word": "insaaniyat",
+              "icon": "Users"
+            }
+          ],
+          "voice": "ताकतवर AI को ज़िम्मेदारी से बनाना, और संभाल के रखना। पूरी इंसानियत के लंबे भले के लिए।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Lambe bhale ke liye? Mera toh plan sirf agle mahine ka rent hai.",
+          "pop": [],
+          "voice": "लंबे भले के लिए? मेरा तो plan सिर्फ़ अगले महीने का rent है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aur dhyaan rakh. PBC paisa kama sakti hai. Yeh NGO nahi hai. Bas akele paise ke liye nahi chalti.",
+          "pop": [],
+          "voice": "और ध्यान रख। PBC पैसा कमा सकती है। ये NGO नहीं है। बस अकेले पैसे के लिए नहीं चलती।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur yeh certificate bana kahan?",
+          "pop": [],
+          "voice": "और ये certificate बना कहाँ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "America ke DELAWARE state mein. Company ne khud likha, Anthropic ek Delaware PBC hai.",
+          "pop": [
+            {
+              "word": "delaware",
+              "icon": "MapPin"
+            }
+          ],
+          "voice": "America के Delaware state में। Company ने खुद लिखा, Anthropic एक Delaware PBC है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Delaware? Naam sun ke laga koi kapde ka brand hai.",
+          "pop": [],
+          "voice": "Delaware? नाम सुन के लगा कोई कपड़े का brand है।"
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Mere zamaane mein company ka maqsad ek hi tha... time pe tankhwah.",
+          "pop": [],
+          "pause_before": 0.8,
+          "voice": "मेरे ज़माने में company का मकसद एक ही था... time पे तनख़्वाह।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Tankhwah aapki pension ban chuki hai.",
+          "pop": [],
+          "voice": "आप सो जाइए। तनख़्वाह आपकी pension बन चुकी है।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "city",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "May 2021",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Phir aaya MAY 2021. Anthropic ne duniya ko apna parichay diya.",
+          "pop": [
+            {
+              "word": "may",
+              "icon": "Calendar"
+            }
+          ],
+          "voice": "फिर आया May 2021. Anthropic ने दुनिया को अपना परिचय दिया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kya bola? Hum duniya ki sabse badi AI company hain?",
+          "pop": [],
+          "voice": "क्या बोला? हम दुनिया की सबसे बड़ी AI company हैं?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Nahi. Seedha likha, an AI SAFETY and research company.",
+          "pop": [
+            {
+              "word": "safety",
+              "icon": "ShieldCheck"
+            }
+          ],
+          "voice": "नहीं। सीधा लिखा, an AI safety and research company."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Safety pehle, research baad mein. Achha. Aur karna kya tha?",
+          "pop": [],
+          "voice": "Safety पहले, research बाद में। अच्छा। और करना क्या था?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Bade AI systems banaane the. Teen gun wale. STEERABLE, INTERPRETABLE aur ROBUST.",
+          "pop": [
+            {
+              "word": "steerable",
+              "icon": "Compass"
+            },
+            {
+              "word": "interpretable",
+              "icon": "Search"
+            },
+            {
+              "word": "robust",
+              "icon": "Shield"
+            }
+          ],
+          "voice": "बड़े AI systems बनाने थे। तीन गुण वाले। Steerable, Interpretable और Robust."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Dadi, yeh teeno toh mere syllabus se bhi bhaari hain.",
+          "pop": [],
+          "voice": "दादी, ये तीनों तो मेरे syllabus से भी भारी हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aasaan hai. Steerable matlab STEERING. Gaadi wahi jaaye jahan tum le jaana chaho.",
+          "pop": [
+            {
+              "word": "steering",
+              "icon": "Car"
+            }
+          ],
+          "voice": "आसान है। Steerable मतलब steering. गाड़ी वही जाए जहाँ तुम ले जाना चाहो।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Bengaluru mein toh gaadi wahi jaati hai jahan traffic le jaaye.",
+          "pop": [],
+          "voice": "Bengaluru में तो गाड़ी वही जाती है जहाँ traffic ले जाए।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Interpretable matlab woh TEACHER jo sirf answer nahi, poora working dikhaaye. Taaki pata chale AI ne jo kiya, kyun kiya.",
+          "pop": [
+            {
+              "word": "teacher",
+              "icon": "School"
+            }
+          ],
+          "voice": "Interpretable मतलब वो teacher जो सिर्फ़ answer नहीं, पूरा working दिखाए। ताकि पता चले AI ने जो किया, क्यों किया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aur robust matlab purana Nokia phone. Gire, bheege, phir bhi chale.",
+          "pop": [],
+          "voice": "और robust मतलब पुराना Nokia phone. गिरे, भीगे, फिर भी चले।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur yeh teeno kyun? Seedha smart AI kyun nahi?",
+          "pop": [],
+          "voice": "और ये तीनों क्यों? सीधा smart AI क्यों नहीं?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Kyunki taakat bina control ke khatarnaak hai. Yahi toh kal wali soch thi. Gaadi tez, toh brake bhi.",
+          "pop": [],
+          "voice": "क्योंकि ताकत बिना control के खतरनाक है। यही तो कल वाली सोच थी। गाड़ी तेज़, तो brake भी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Aur iske liye paisa? Research mein toh bahut COMPUTE lagta hai.",
+          "pop": [
+            {
+              "word": "compute",
+              "icon": "Cpu"
+            }
+          ],
+          "voice": "और इसके लिए पैसा? Research में तो बहुत compute लगता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Usi parichay mein ek bada AANKDA bhi tha. 124 million dollar. Kisne diya, kyun diya, woh do episode baad.",
+          "pop": [
+            {
+              "word": "aankda",
+              "icon": "ChartBar"
+            }
+          ],
+          "voice": "उसी परिचय में एक बड़ा आँकड़ा भी था। 124 million dollar. किसने दिया, क्यों दिया, वो दो episode बाद।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "124 million! Mera startup toh chai ke paise se chal raha hai.",
+          "pop": [],
+          "voice": "124 million! मेरा startup तो चाय के पैसे से चल रहा है।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "vault",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Series A ke kaagaz",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Ek baat aur. Usi paise ke kaagazon mein, 2021 mein hi, ek COMMITTEE likhi gayi thi.",
+          "pop": [
+            {
+              "word": "committee",
+              "icon": "Users"
+            }
+          ],
+          "voice": "एक बात और। उसी पैसे के कागज़ों में, 2021 में ही, एक committee लिखी गई थी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "suspicious",
+          "text": "Committee? Society wali? Jo parking pe meeting karti hai?",
+          "pop": [],
+          "voice": "Committee? Society वाली? जो parking पे meeting करती है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Naam tha, LONG-TERM Benefit Committee. Naam hi bata deta hai, lambe samay ka bhala.",
+          "pop": [
+            {
+              "word": "long-term",
+              "icon": "Hourglass"
+            }
+          ],
+          "voice": "नाम था, Long-Term Benefit Committee. नाम ही बता देता है, लंबे समय का भला।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab paisa lene se pehle hi shart likh di?",
+          "pop": [],
+          "voice": "मतलब पैसा लेने से पहले ही शर्त लिख दी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Haan. Aur 2023 mein yahi committee badi hoke ek TRUST bani. Uski kahani aage aayegi.",
+          "pop": [
+            {
+              "word": "trust",
+              "icon": "Handshake"
+            }
+          ],
+          "voice": "हाँ। और 2023 में यही committee बड़ी होके एक trust बनी। उसकी कहानी आगे आएगी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Aur aaj? Itni badi company ban gayi, ab bhi PBC?",
+          "pop": [],
+          "voice": "और आज? इतनी बड़ी company बन गई, अब भी PBC?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Haan. November 2026 mein, share bazaar mein utarne se pehle bhi, khabron ne yahi likha. Anthropic ek PBC hai.",
+          "pop": [],
+          "voice": "हाँ। November 2026 में, share बाज़ार में उतरने से पहले भी, खबरों ने यही लिखा। Anthropic एक PBC है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Aur aaj bhi company ki website pe wahi MAQSAD likha hai. Wahi shabd, jo certificate mein hain.",
+          "pop": [
+            {
+              "word": "maqsad",
+              "icon": "Target"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "और आज भी company की website पे वही मकसद लिखा है। वही शब्द, जो certificate में हैं।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sighing",
+          "text": "Ek main hoon, roz apna New Year RESOLUTION badal deta hoon.",
+          "pop": [
+            {
+              "word": "resolution",
+              "icon": "NotebookPen"
+            }
+          ],
+          "voice": "एक मैं हूँ, रोज़ अपना New Year resolution बदल देता हूँ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Isiliye toh kehti hoon, vaada likhna aasaan hai. Saalon tak nibhaana mushkil.",
+          "pop": [],
+          "voice": "इसीलिए तो कहती हूँ, वादा लिखना आसान है। सालों तक निभाना मुश्किल।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. Anthropic kis American STATE ki public benefit corporation hai?",
+          "pop": [
+            {
+              "word": "state",
+              "icon": "MapPin"
+            }
+          ],
+          "voice": "अब सवाल। Anthropic किस American state की public benefit corporation है?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "California? Wahin toh sab tech wale rehte hain.",
+          "pop": [],
+          "voice": "California? वहीं तो सब tech वाले रहते हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Dhyaan se suna hota toh pata hota. Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "ध्यान से सुना होता तो पता होता। Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: 2021 mein Anthropic bani, ek public benefit corporation. Paisa bhi, par saath mein likha hua MAQSAD, insaaniyat ka lamba bhala.",
+          "pop": [
+            {
+              "word": "maqsad",
+              "icon": "Target"
+            }
+          ],
+          "voice": "तो आज की कहानी: 2021 में Anthropic बनी, एक public benefit corporation. पैसा भी, पर साथ में लिखा हुआ मकसद, इंसानियत का लंबा भला।"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Jawab, DELAWARE.",
+          "pop": [
+            {
+              "word": "delaware",
+              "icon": "MapPin"
+            }
+          ],
+          "voice": "जवाब, Delaware."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Arre! Kapde ka brand nahi, state tha!",
+          "pop": [],
+          "voice": "अरे! कपड़े का brand नहीं, state था!"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal ek sawaal jo tu shuru se pooch raha hai. ANTHROPIC naam ka matlab kya hai?",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कल एक सवाल जो तू शुरू से पूछ रहा है। Anthropic नाम का मतलब क्या है?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Toh main bhi apne startup ke kaagaz mein likh doon, duniya ka bhala?",
+          "pop": [],
+          "voice": "तो मैं भी अपने startup के कागज़ में लिख दूँ, दुनिया का भला?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Pehle apna bhala kar. Kal exam hai. Ab so ja.",
+          "pop": [],
+          "voice": "पहले अपना भला कर। कल exam है। अब सो जा।"
+        }
+      ]
+    }
+  ],
+  "thumbnail_text": "NORMAL COMPANY NAHI?"
+}

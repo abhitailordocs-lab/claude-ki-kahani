@@ -1,0 +1,162 @@
+{
+  "episode": 8,
+  "summary": "In 2021 the seven people who left OpenAI founded Anthropic, led by siblings Dario Amodei (CEO) and Daniela Amodei (President). Instead of an ordinary company they set it up as a Delaware public benefit corporation (PBC), whose certificate states its public benefit purpose: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. Delaware law lets a PBC's directors balance stockholders' financial interests with that purpose. In May 2021 it described itself as an AI safety and research company aiming to build steerable, interpretable and robust AI systems, and its Series A documents already contained a Long-Term Benefit Committee. In 2026 it was still a PBC when it filed for its IPO.",
+  "facts": [
+    {
+      "fact": "Anthropic was founded in 2021 by Dario Amodei, his sister Daniela and other former OpenAI employees.",
+      "date": "2023-09-26",
+      "source_title": "Fortune: Anthropic CEO on why he quit OpenAI",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic's May 2021 announcement says the company is led by siblings Dario Amodei (CEO) and Daniela Amodei (President).",
+      "date": "2021-05-28",
+      "source_title": "Anthropic raises $124 million to build more reliable, general AI systems (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In May 2021 Anthropic described itself as 'an AI safety and research company'.",
+      "date": "2021-05-28",
+      "source_title": "Anthropic raises $124 million (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic said it would do computationally intensive research to develop large-scale AI systems that are steerable, interpretable and robust.",
+      "date": "2021-05-28",
+      "source_title": "Anthropic raises $124 million (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "On 28 May 2021 Anthropic announced a $124 million Series A led by Skype co-founder Jaan Tallinn (details in a later episode).",
+      "date": "2021-05-28",
+      "source_title": "Anthropic raises $124 million (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic is a Delaware Public Benefit Corporation (PBC).",
+      "date": "2023-09-19",
+      "source_title": "The Long-Term Benefit Trust (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The public benefit purpose stated in Anthropic's certificate is 'the responsible development and maintenance of advanced AI for the long-term benefit of humanity'.",
+      "date": "2023-09-19",
+      "source_title": "The Long-Term Benefit Trust (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Delaware law expressly permits the directors of a PBC to balance the financial interests of stockholders with the public benefit purpose; Anthropic says this gives its board legal latitude to weigh long- and short-term externalities.",
+      "date": "2023-09-19",
+      "source_title": "The Long-Term Benefit Trust (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "A Long-Term Benefit Committee was written into Anthropic's Series A investment documents in 2021; it was the forerunner of the Long-Term Benefit Trust announced in 2023.",
+      "date": "2023-09-19",
+      "source_title": "The Long-Term Benefit Trust (Anthropic)",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "AI Business reported in June 2021 that 'Anthropic, PBC' was initially registered in Delaware and that the company later registered in California on 3 February.",
+      "date": "2021-06-02",
+      "source_title": "Eleven OpenAI Employees Break Off to Establish Anthropic, Raise $124 Million (AI Business)",
+      "source_url": "https://www.aibusiness.com/verticals/eleven-openai-employees-break-off-to-establish-anthropic-raise-124m",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "AI Business reported that besides Dario and Daniela, at least nine other OpenAI employees had joined Anthropic by June 2021.",
+      "date": "2021-06-02",
+      "source_title": "AI Business",
+      "source_url": "https://www.aibusiness.com/verticals/eleven-openai-employees-break-off-to-establish-anthropic-raise-124m",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "Daniela Amodei said the founders wanted an organization with safety and responsibility at the forefront, which is why they incorporated as a public benefit corporation.",
+      "date": "2026-06-29",
+      "source_title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB)",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "As a PBC, Anthropic must balance shareholders' financial interests, the interests of those materially affected by its conduct, and its stated public purpose.",
+      "date": "2026-10-02",
+      "source_title": "Public Purpose and Founder Control at Anthropic (CLS Blue Sky Blog, Columbia Law School)",
+      "source_url": "https://clsbluesky.law.columbia.edu/2026/10/02/public-purpose-and-founder-control-at-anthropic/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "A benefit corporation is a legal form, distinct from B Corp Certification, which is a voluntary standard.",
+      "date": "2026-12-03",
+      "source_title": "Anthropic has pledged to benefit humanity. Who will hold them to it? (B Lab)",
+      "source_url": "https://www.bcorporation.net/en-us/news/blog/anthropic-has-pledged-to-benefit-humanity-who-will-hold-them-to-it/",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "AP reported in November 2026, ahead of its IPO, that Anthropic is a public benefit corporation, a legal designation used by companies that pledge to balance shareholder interests with the public good.",
+      "date": "2026-11-16",
+      "source_title": "Ahead of its IPO filing, Anthropic pledges to prioritize humanity's benefit (AP via Fast Company)",
+      "source_url": "https://www.fastcompany.com/91643002/ahead-ipo-filing-anthropic-pledges-prioritize-humanitys-benefit-heres-how",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic's company page today says: 'Anthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.'",
+      "date": "2026-12-21",
+      "source_title": "Company (Anthropic)",
+      "source_url": "https://www.anthropic.com/company",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In December 2021 Anthropic published its first assistant paper, 'A General Language Assistant as a Laboratory for Alignment', first author Amanda Askell, describing an assistant that is helpful, honest and harmless (covered in a later episode).",
+      "date": "2021-12-01",
+      "source_title": "A General Language Assistant as a Laboratory for Alignment (arXiv 2112.00861)",
+      "source_url": "https://arxiv.org/abs/2112.00861",
+      "confidence": "confirmed"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "Anthropic certificate (via Anthropic blog)",
+      "quote": "the responsible development and maintenance of advanced AI for the long-term benefit of humanity",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust"
+    },
+    {
+      "speaker": "Anthropic",
+      "quote": "Anthropic, an AI safety and research company, has raised $124 million in a Series A.",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "speaker": "Anthropic",
+      "quote": "develop large-scale AI systems that are steerable, interpretable, and robust",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "We were running towards something versus running away from something.",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    }
+  ],
+  "explainer": "A normal company's directors mainly answer to shareholders' profit. A public benefit corporation (PBC) writes a public purpose into its founding certificate, and the law lets its directors balance shareholders' money against that purpose and against people affected by the company. Anthropic's written purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity. Steerable = you can guide it, interpretable = you can see why it does what it does, robust = it does not break in unexpected situations.",
+  "funny_angles": [
+    "Bunty registering his startup: Pvt Ltd, LLP or PBC?",
+    "Shaadi ka card vs company ka certificate: what you print is what you promise",
+    "Family business where the board must think about the whole mohalla, not just the ghar",
+    "Steerable like a car with steering, interpretable like a teacher who shows the working, robust like a Nokia phone"
+  ],
+  "avoid": [
+    "Claiming a PBC cannot make profit or is a non-profit",
+    "Exact incorporation date (only reported)",
+    "Detailed Series A investor list (Episode 10) and HHH paper details (Episode 11)",
+    "The meaning of the name Anthropic (Episode 9)",
+    "Comparisons with OpenAI's structure or any opinion on which is better",
+    "Founder share voting proposals and IPO governance disputes"
+  ]
+}
