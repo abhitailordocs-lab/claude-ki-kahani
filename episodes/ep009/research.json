@@ -1,0 +1,161 @@
+{
+  "episode": 9,
+  "summary": "Anthropic's name comes from the English word 'anthropic', meaning 'of or relating to human beings', from the Greek anthropos ('human being'). Daniela Amodei said in 2023 that the name was chosen because 'anthropic' means relating to humans and humans stay at the center of the story, including training with human feedback. Before settling on it, the founders considered bird-themed names such as 'Sparrow Systems', as Daniela Amodei recalled at Stanford in 2026. A 2025 profile reports the name connoted being human-centered and was an available domain in early 2021. The same word appears in physics as the 'anthropic principle', first named by Brandon Carter at a 1973 Krakow symposium; the company's own explanations of its name do not mention that principle.",
+  "facts": [
+    {
+      "fact": "The adjective 'anthropic' means 'of or relating to human beings or their span of existence on earth'.",
+      "date": "2026-12-23",
+      "source_title": "anthropic (Dictionary.com)",
+      "source_url": "https://www.dictionary.com/browse/anthropic",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "'Anthropic' comes from the Greek word anthropikos ('human'), and Dictionary.com says it was first recorded in English in 1795-1805.",
+      "date": "2026-12-23",
+      "source_title": "anthropic (Dictionary.com)",
+      "source_url": "https://www.dictionary.com/browse/anthropic",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The Greek root anthropos means 'man; human being', including women, as opposed to the gods.",
+      "date": "2026-12-23",
+      "source_title": "anthropic (Online Etymology Dictionary)",
+      "source_url": "https://www.etymonline.com/word/anthropic",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The combining form 'anthropo-' means 'human being', borrowed from Greek anthropos ('human being, person'); an example is 'anthropogenic'.",
+      "date": "2026-12-23",
+      "source_title": "anthropo- (Merriam-Webster)",
+      "source_url": "https://www.merriam-webster.com/dictionary/anthropo",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Asked in a July 2023 interview what is behind the name, Daniela Amodei said 'anthropic' means relating to humans.",
+      "date": "2023-07-12",
+      "source_title": "Daniela Amodei of Anthropic on how she keeps her head (Stripe, Jul 2023)",
+      "source_url": "https://stripe.com/us/newsroom/stories/anthropic-interview",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In the same interview Daniela Amodei said humans are still at the center of the story, linking the name to keeping people central to the work, including training with human feedback.",
+      "date": "2023-07-12",
+      "source_title": "Daniela Amodei of Anthropic on how she keeps her head (Stripe, Jul 2023)",
+      "source_url": "https://stripe.com/us/newsroom/stories/anthropic-interview",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "At Stanford GSB in 2026, Daniela Amodei recalled that the founders were 'very into birds' when choosing a name and considered 'Sparrow Systems'.",
+      "date": "2026-06-29",
+      "source_title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB, Jun 2026)",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Daniela Amodei said she had no idea where the 'Sparrow Systems' idea came from, that better decisions prevailed, and that it is now impossible to imagine Anthropic as not their name.",
+      "date": "2026-06-29",
+      "source_title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB, Jun 2026)",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Alex Kantrowitz's 2025 profile reports that the name was chosen as a word connoting being human-centered and human-oriented, and that it happened to be an available domain name in early 2021.",
+      "date": "2025-08-01",
+      "source_title": "The Making of Anthropic CEO Dario Amodei (CMSWire, Aug 2025)",
+      "source_url": "https://www.cmswire.com/digital-experience/the-making-of-anthropic-ceo-dario-amodei",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "The same profile reports that an early team naming spreadsheet, which also listed 'Sparrow Systems', had the comment 'We like the name it is good.' next to Anthropic.",
+      "date": "2025-08-01",
+      "source_title": "The Making of Anthropic CEO Dario Amodei (CMSWire, Aug 2025)",
+      "source_url": "https://www.cmswire.com/digital-experience/the-making-of-anthropic-ceo-dario-amodei",
+      "confidence": "single_source"
+    },
+    {
+      "fact": "Anthropic was founded in 2021 by Dario Amodei, his sister Daniela and other former OpenAI employees.",
+      "date": "2023-09-26",
+      "source_title": "Anthropic CEO on why he quit OpenAI (Fortune, Sep 2023)",
+      "source_url": "https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "Anthropic is a public benefit corporation whose stated purpose is 'the responsible development and maintenance of advanced AI for the long-term benefit of humanity'.",
+      "date": "2023-09-19",
+      "source_title": "The Long-Term Benefit Trust (Anthropic, Sep 2023)",
+      "source_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "On 28 May 2021 Anthropic announced a $124 million Series A (details in Episode 10).",
+      "date": "2021-05-28",
+      "source_title": "Anthropic raises $124 million to build more reliable, general AI systems (Anthropic, May 2021)",
+      "source_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "The phrase 'anthropic principle' first appeared in physicist Brandon Carter's contribution to a 1973 symposium in Krakow honouring the 500th birthday of Copernicus; the talk was published in 1974.",
+      "date": "1973-09-10",
+      "source_title": "Editorial note to 'Large number coincidences and the anthropic principle in cosmology' (General Relativity and Gravitation, via arXiv)",
+      "source_url": "https://arxiv.org/abs/1105.2462",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In simple terms, the anthropic principle says we can only observe a universe that is capable of producing observers like us.",
+      "date": "2026-12-14",
+      "source_title": "Anthropic principle (Wikipedia)",
+      "source_url": "https://en.wikipedia.org/wiki/Anthropic_principle",
+      "confidence": "confirmed"
+    },
+    {
+      "fact": "In the founder interviews checked (Stripe 2023, Stanford GSB 2026), Anthropic's name is explained as 'relating to humans'; the anthropic principle in physics is not mentioned as the source of the name.",
+      "date": "2026-12-23",
+      "source_title": "Daniela Amodei of Anthropic on how she keeps her head (Stripe, Jul 2023)",
+      "source_url": "https://stripe.com/us/newsroom/stories/anthropic-interview",
+      "confidence": "single_source"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "'anthropic' means relating to humans",
+      "source_url": "https://stripe.com/us/newsroom/stories/anthropic-interview"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "humans are still at the center of that story",
+      "source_url": "https://stripe.com/us/newsroom/stories/anthropic-interview"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "We were very into birds, at the time.",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "speaker": "Daniela Amodei",
+      "quote": "Thankfully, better decisions prevailed, and we named it Anthropic",
+      "source_url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "speaker": "Early Anthropic naming spreadsheet (as reported by Alex Kantrowitz)",
+      "quote": "We like the name it is good.",
+      "source_url": "https://www.cmswire.com/digital-experience/the-making-of-anthropic-ceo-dario-amodei"
+    }
+  ],
+  "explainer": "Anthropic = 'relating to human beings', from Greek anthropos (human being). The founders picked it because the company's work keeps humans at the center, from human-feedback training to a purpose written as the long-term benefit of humanity. A bird name, Sparrow Systems, was on the list first. The physics 'anthropic principle' (Carter, 1973) shares the word but is not given by the founders as the source of the name.",
+  "funny_angles": [
+    "Bunty can't get a domain for his startup name; Anthropic's domain reportedly was free in early 2021",
+    "Sparrow Systems = 'Gauraiya Systems'; a sparrow that chirps from 4 am, like an AI that never stops talking",
+    "The spreadsheet review 'We like the name it is good' is shorter than any professor's remark",
+    "Bunty thinks 'Anthro-pic' means a picture of humans",
+    "Dadaji: in our time the pandit chose the name by the kundli, not the domain"
+  ],
+  "avoid": [
+    "Claiming the company was named after the anthropic principle",
+    "Inventing who proposed the name or the exact date it was chosen",
+    "Inventing dialogue for Daniela or Dario Amodei beyond their published words",
+    "How Claude itself got its name (Episode 2)",
+    "Series A investor details (Episode 10) and RLHF details (Episode 13)",
+    "Treating the domain and spreadsheet details as confirmed; they are single-source"
+  ]
+}

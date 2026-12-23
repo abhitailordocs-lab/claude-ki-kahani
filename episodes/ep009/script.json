@@ -1,0 +1,906 @@
+{
+  "episode": 9,
+  "title": "Naam mein kya rakha hai?",
+  "youtube_title": "Anthropic naam ka matlab kya hai? Sparrow Systems se Anthropic tak | Claude Ki Kahani Ep 9",
+  "description_hook": "Dadi ki kahani: 2021 mein nayi company ka naam lagbhag ek panchhi pe rakh diya gaya tha. Phir aaya Anthropic. Greek ka anthropos, matlab insaan. Naam mein kya rakha hai? Is baar, poori kahani.",
+  "thumbnail_text": "ANTHROPIC KA MATLAB?",
+  "sources": [
+    {
+      "title": "Daniela Amodei of Anthropic on how she keeps her head (Stripe, Jul 2023)",
+      "url": "https://stripe.com/us/newsroom/stories/anthropic-interview"
+    },
+    {
+      "title": "Daniela Amodei Says Curiosity Is Underrated (Stanford GSB, Jun 2026)",
+      "url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated"
+    },
+    {
+      "title": "The Making of Anthropic CEO Dario Amodei (CMSWire, Aug 2025)",
+      "url": "https://www.cmswire.com/digital-experience/the-making-of-anthropic-ceo-dario-amodei"
+    },
+    {
+      "title": "anthropic (Dictionary.com)",
+      "url": "https://www.dictionary.com/browse/anthropic"
+    },
+    {
+      "title": "anthropic (Online Etymology Dictionary)",
+      "url": "https://www.etymonline.com/word/anthropic"
+    },
+    {
+      "title": "anthropo- (Merriam-Webster)",
+      "url": "https://www.merriam-webster.com/dictionary/anthropo"
+    },
+    {
+      "title": "The Long-Term Benefit Trust (Anthropic, Sep 2023)",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust"
+    },
+    {
+      "title": "Anthropic raises $124 million (Anthropic, May 2021)",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "title": "Editorial note to Carter's 'Large number coincidences and the anthropic principle' (arXiv)",
+      "url": "https://arxiv.org/abs/1105.2462"
+    },
+    {
+      "title": "Anthropic principle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anthropic_principle"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "segment": "cold_open",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dadi, startup ka NAAM final! BuntyGPT dot com.",
+          "pop": [
+            {
+              "word": "naam",
+              "icon": "Sparkles"
+            }
+          ],
+          "voice": "दादी, startup का नाम final! BuntyGPT dot com."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "curious",
+          "text": "Waah. DOMAIN mil gaya?",
+          "pop": [
+            {
+              "word": "domain",
+              "icon": "Globe"
+            }
+          ],
+          "voice": "वाह। Domain मिल गया?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "sad",
+          "text": "Nahi. Koi pehle hi le gaya. Ab BuntyGPT123 try kar raha hoon.",
+          "pop": [],
+          "voice": "नहीं। कोई पहले ही ले गया। अब BuntyGPT123 try कर रहा हूँ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Aur koi doosra naam nahi socha?",
+          "pop": [],
+          "voice": "और कोई दूसरा नाम नहीं सोचा?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Poori LIST hai. ChaiCode, AssignmentWala, PlacementPro. Sabke domain pehle se bik chuke.",
+          "pop": [
+            {
+              "word": "list",
+              "icon": "NotebookPen"
+            }
+          ],
+          "voice": "पूरी list है। ChaiCode, AssignmentWala, PlacementPro. सबके domain पहले से बिक चुके।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "joking",
+          "text": "Matlab naam ke liye bhi placement drive chal rahi hai.",
+          "pop": [],
+          "voice": "मतलब नाम के लिए भी placement drive चल रही है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "laughing",
+          "text": "Naam rakhna bachcha paalne se bhi mushkil hai. Pooch Anthropic walon se.",
+          "pop": [],
+          "voice": "नाम रखना बच्चा पालने से भी मुश्किल है। पूछ Anthropic वालों से।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Haan! Kal aapne promise kiya tha. ANTHROPIC ka matlab kya hai?",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "हाँ! कल आपने promise किया था। Anthropic का मतलब क्या है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Toh sun... Ek samay ki baat hai.",
+          "pop": [],
+          "pause_before": 0.5,
+          "voice": "तो सुन... एक समय की बात है।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "segment": "recap",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Kal ki kahani: 2021 mein Anthropic bani, ek PUBLIC benefit corporation, jiske kaagaz mein likha hai insaaniyat ka lamba bhala.",
+          "pop": [
+            {
+              "word": "public",
+              "icon": "Landmark"
+            }
+          ],
+          "voice": "कल की कहानी: 2021 में Anthropic बनी, एक public benefit corporation, जिसके काग़ज़ में लिखा है इंसानियत का लंबा भला।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "lab",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "2021: Naam ki talaash",
+      "name_card": {
+        "text": "Daniela Amodei, President, Anthropic | Source: Stanford GSB, 2026",
+        "line": 4
+      },
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "2021. Nayi company ban rahi thi. Log the, kaam tha, par NAAM nahi tha.",
+          "pop": [
+            {
+              "word": "naam",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "2021. नई company बन रही थी। लोग थे, काम था, पर नाम नहीं था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Bina naam ke? Jaise shaadi ka card, jispe sirf weds likha ho?",
+          "pop": [],
+          "voice": "बिना नाम के? जैसे शादी का card, जिसपे सिर्फ़ weds लिखा हो?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Bilkul. Toh naamon ki ek LIST bani.",
+          "pop": [
+            {
+              "word": "list",
+              "icon": "NotebookPen"
+            }
+          ],
+          "voice": "बिल्कुल। तो नामों की एक list बनी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Kaise naam the? Cool wale?",
+          "pop": [],
+          "voice": "कैसे नाम थे? Cool वाले?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Daniela Amodei ne baad mein khud bataya. Us waqt unhe PANCHHI bahut pasand the.",
+          "pop": [
+            {
+              "word": "panchhi",
+              "icon": "Feather"
+            }
+          ],
+          "voice": "Daniela Amodei ने बाद में ख़ुद बताया। उस वक़्त उन्हें पंछी बहुत पसंद थे।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Panchhi? AI company ka naam tota-maina?",
+          "pop": [],
+          "voice": "पंछी? AI company का नाम तोता-मैना?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "laughing",
+          "text": "Lagbhag. Ek naam tha... SPARROW Systems.",
+          "pop": [
+            {
+              "word": "sparrow",
+              "icon": "Feather"
+            }
+          ],
+          "voice": "लगभग। एक नाम था... Sparrow Systems."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Sparrow! Matlab GAURAIYA Systems!",
+          "pop": [
+            {
+              "word": "gauraiya",
+              "icon": "Feather"
+            }
+          ],
+          "voice": "Sparrow! मतलब गौरैया Systems!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Daniela ne yeh bhi maana, unhe khud nahi pata woh naam kahan se aaya.",
+          "pop": [],
+          "voice": "Daniela ने यह भी माना, उन्हें ख़ुद नहीं पता वो नाम कहाँ से आया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Dadi, gauraiya toh subah chaar baje se chillaati hai. Woh naam hota, toh AI bhi bina ruke bolta.",
+          "pop": [],
+          "voice": "दादी, गौरैया तो सुबह चार बजे से चिल्लाती है। वो नाम होता, तो AI भी बिना रुके बोलता।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Soch, aaj tu kehta, main Sparrow ke Claude se assignment likhwa raha hoon.",
+          "pop": [],
+          "voice": "सोच, आज तू कहता, मैं Sparrow के Claude से assignment लिखवा रहा हूँ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Ya Gauraiya ka Claude! Sunne mein bachchon ki lori jaisa lagta hai.",
+          "pop": [],
+          "voice": "या गौरैया का Claude! सुनने में बच्चों की लोरी जैसा लगता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Phir, unhi ke shabdon mein, better decisions prevailed. Aur naam rakha gaya, ANTHROPIC.",
+          "pop": [
+            {
+              "word": "anthropic",
+              "icon": "Sparkles"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "फिर, उन्हीं के शब्दों में, better decisions prevailed. और नाम रखा गया, Anthropic."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Aur aaj woh kehti hain, ab koi doosra naam sochna bhi namumkin hai.",
+          "pop": [],
+          "voice": "और आज वो कहती हैं, अब कोई दूसरा नाम सोचना भी नामुमकिन है।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "segment": "kahani",
+      "era": "2021",
+      "setting": "paper",
+      "chhotu": "none",
+      "camera": "push",
+      "title_card": "Anthropic = insaan se juda",
+      "name_card": null,
+      "short": true,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Par Dadi, Anthropic sunne mein toh kisi DAWAI ka naam lagta hai.",
+          "pop": [
+            {
+              "word": "dawai",
+              "icon": "FlaskConical"
+            }
+          ],
+          "voice": "पर दादी, Anthropic सुनने में तो किसी दवाई का नाम लगता है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Dawai nahi. Yeh shabd GREEK bhasha se aaya hai.",
+          "pop": [
+            {
+              "word": "greek",
+              "icon": "Languages"
+            }
+          ],
+          "voice": "दवाई नहीं। यह शब्द Greek भाषा से आया है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Greek mein ek shabd hai, ANTHROPOS. Matlab, INSAAN.",
+          "pop": [
+            {
+              "word": "anthropos",
+              "icon": "User"
+            },
+            {
+              "word": "insaan",
+              "icon": "Users"
+            }
+          ],
+          "voice": "Greek में एक शब्द है, Anthropos. मतलब, इंसान।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Aur jab yeh anthropo kisi doosre shabd ke aage lagta hai, toh matlab hota hai, human being. Insaan.",
+          "pop": [],
+          "voice": "और जब यह anthropo किसी दूसरे शब्द के आगे लगता है, तो मतलब होता है, human being. इंसान।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Sirf aadmi? Ya auratein bhi?",
+          "pop": [],
+          "voice": "सिर्फ़ आदमी? या औरतें भी?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Sab. Purane Greek mein yeh shabd har insaan ke liye tha. Devtaon ke ulat.",
+          "pop": [],
+          "voice": "सब। पुराने Greek में यह शब्द हर इंसान के लिए था। देवताओं के उलट।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Matlab devta ek taraf, hum log doosri taraf. Jaise hostel mein seniors aur juniors.",
+          "pop": [],
+          "voice": "मतलब देवता एक तरफ़, हम लोग दूसरी तरफ़। जैसे hostel में seniors और juniors."
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Aur anthropic ka matlab? DICTIONARY kehti hai, insaanon se, aur dharti pe unke jeevan se juda hua.",
+          "pop": [
+            {
+              "word": "dictionary",
+              "icon": "BookOpen"
+            }
+          ],
+          "voice": "और anthropic का मतलब? Dictionary कहती है, इंसानों से, और धरती पे उनके जीवन से जुड़ा हुआ।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab Anthropic ka seedha matlab, insaanon wali company?",
+          "pop": [],
+          "voice": "मतलब Anthropic का सीधा मतलब, इंसानों वाली company?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Haan. Machine banaane wali company, par naam insaan pe. Yahi toh mazedaar baat hai.",
+          "pop": [],
+          "voice": "हाँ। Machine बनाने वाली company, पर नाम इंसान पे। यही तो मज़ेदार बात है।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Matlab yeh koi naya startup wala shabd nahi hai?",
+          "pop": [],
+          "voice": "मतलब यह कोई नया startup वाला शब्द नहीं है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "proud",
+          "text": "Bilkul nahi. English mein yeh 1800 ke aas-paas se likha milta hai. Do sau saal se PURANA.",
+          "pop": [
+            {
+              "word": "purana",
+              "icon": "Hourglass"
+            }
+          ],
+          "voice": "बिल्कुल नहीं। English में यह 1800 के आस-पास से लिखा मिलता है। दो सौ साल से पुराना।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Ek second. Anthro-PIC. Pic matlab picture? Insaan ki photo?",
+          "pop": [],
+          "voice": "एक second. Anthro-pic. Pic मतलब picture? इंसान की photo?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Beta, har shabd ko reels mat bana. Poora ek hi shabd hai. Insaan wala.",
+          "pop": [],
+          "voice": "बेटा, हर शब्द को reels मत बना। पूरा एक ही शब्द है। इंसान वाला।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "segment": "kahani",
+      "era": "2023",
+      "setting": "city",
+      "chhotu": "kid",
+      "camera": "pan",
+      "title_card": "Naam ka matlab",
+      "name_card": {
+        "text": "Daniela Amodei, President, Anthropic | Source: Stripe interview, July 2023",
+        "line": 1
+      },
+      "short": true,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Par AI company ka naam insaan pe kyun? Machine ka naam toh ROBOT jaisa hona chahiye.",
+          "pop": [
+            {
+              "word": "robot",
+              "icon": "Bot"
+            }
+          ],
+          "voice": "पर AI company का नाम इंसान पे क्यों? Machine का नाम तो robot जैसा होना चाहिए।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Yahi sawaal 2023 mein Daniela se bhi poocha gaya. Unka jawab seedha tha.",
+          "pop": [],
+          "voice": "यही सवाल 2023 में Daniela से भी पूछा गया। उनका जवाब सीधा था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "suspicious",
+          "text": "Kya bola? Kyunki naam cool lagta hai?",
+          "pop": [],
+          "voice": "क्या बोला? क्योंकि नाम cool लगता है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Nahi. Dhyaan se sun.",
+          "pop": [],
+          "voice": "नहीं। ध्यान से सुन।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Anthropic matlab, insaanon se juda. Aur is kahani ke BEECH mein, ab bhi insaan hi hain.",
+          "pop": [
+            {
+              "word": "beech",
+              "icon": "Target"
+            }
+          ],
+          "pause_before": 0.5,
+          "voice": "Anthropic मतलब, इंसानों से जुड़ा। और इस कहानी के बीच में, अब भी इंसान ही हैं।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Matlab?",
+          "pop": [],
+          "voice": "मतलब?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Matlab machine kitni bhi taakatwar ho, company ke kaam ke kendra mein insaan hain.",
+          "pop": [],
+          "voice": "मतलब machine कितनी भी ताक़तवर हो, company के काम के केंद्र में इंसान हैं।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Unhone HUMAN FEEDBACK ki baat bhi ki. Insaan bataate hain, kaunsa jawab achha, kaunsa bura.",
+          "pop": [
+            {
+              "word": "feedback",
+              "icon": "ThumbsUp"
+            }
+          ],
+          "voice": "उन्होंने human feedback की बात भी की। इंसान बताते हैं, कौनसा जवाब अच्छा, कौनसा बुरा।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "playful",
+          "text": "Jaise main reels pe like karta hoon?",
+          "pop": [],
+          "voice": "जैसे मैं reels पे like करता हूँ?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Haan, bas usme thodi zyada akal lagti hai. Uski kahani kuch episode baad.",
+          "pop": [],
+          "voice": "हाँ, बस उसमें थोड़ी ज़्यादा अकल लगती है। उसकी कहानी कुछ episode बाद।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "serious",
+          "text": "Aur kal ka certificate yaad hai? Wahan likha tha, HUMANITY ka lamba bhala. Naam mein bhi insaan, maqsad mein bhi insaaniyat.",
+          "pop": [
+            {
+              "word": "humanity",
+              "icon": "Globe"
+            }
+          ],
+          "voice": "और कल का certificate याद है? वहाँ लिखा था, humanity का लंबा भला। नाम में भी इंसान, मक़सद में भी इंसानियत।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Arre! Naam aur kaam, dono MATCH!",
+          "pop": [
+            {
+              "word": "match",
+              "icon": "Puzzle"
+            }
+          ],
+          "voice": "अरे! नाम और काम, दोनों match!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Isiliye kehte hain, naam sirf label nahi hota. Ek VAADA hota hai, jo roz yaad dilaata hai ki kiske liye kaam kar rahe ho.",
+          "pop": [
+            {
+              "word": "vaada",
+              "icon": "Handshake"
+            }
+          ],
+          "voice": "इसीलिए कहते हैं, नाम सिर्फ़ label नहीं होता। एक वादा होता है, जो रोज़ याद दिलाता है कि किसके लिए काम कर रहे हो।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Aur ek baat. Reports ke hisaab se... 2021 mein yeh naam ka domain bhi KHAALI tha.",
+          "pop": [
+            {
+              "word": "khaali",
+              "icon": "LockOpen"
+            }
+          ],
+          "voice": "और एक बात। Reports के हिसाब से... 2021 में यह नाम का domain भी ख़ाली था।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "excited",
+          "text": "Dekha! Domain sabse badi cheez hai! Main sahi tha!",
+          "pop": [],
+          "voice": "देखा! Domain सबसे बड़ी चीज़ है! मैं सही था!"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Aur kaha jaata hai, team ki naam wali SPREADSHEET mein kisi ne likha tha... We like the name it is good.",
+          "pop": [
+            {
+              "word": "spreadsheet",
+              "icon": "FileText"
+            }
+          ],
+          "voice": "और कहा जाता है, team की नाम वाली spreadsheet में किसी ने लिखा था... We like the name it is good."
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Bas? Itna chhota review? Mere PROFESSOR bhi isse zyada likhte hain.",
+          "pop": [
+            {
+              "word": "professor",
+              "icon": "GraduationCap"
+            }
+          ],
+          "voice": "बस? इतना छोटा review? मेरे professor भी इससे ज़्यादा लिखते हैं।"
+        },
+        {
+          "speaker": "dadaji",
+          "emotion": "sleepy",
+          "text": "Hamare zamaane mein naam pandit ji rakhte the. Domain nahi, KUNDLI dekhte the.",
+          "pop": [
+            {
+              "word": "kundli",
+              "icon": "Star"
+            }
+          ],
+          "pause_before": 0.8,
+          "voice": "हमारे ज़माने में नाम पंडित जी रखते थे। Domain नहीं, कुंडली देखते थे।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Aap so jaiye. Aapki kundli mein bhi neend hi likhi hai.",
+          "pop": [],
+          "voice": "आप सो जाइए। आपकी कुंडली में भी नींद ही लिखी है।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "segment": "kahani",
+      "era": "present",
+      "setting": "timeline",
+      "chhotu": "none",
+      "camera": "pan",
+      "title_card": "1973, Krakow",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Dadi, physics mein maine anthropic PRINCIPLE bhi suna tha. Woh bhi yahi hai?",
+          "pop": [
+            {
+              "word": "principle",
+              "icon": "Atom"
+            }
+          ],
+          "voice": "दादी, physics में मैंने anthropic principle भी सुना था। वो भी यही है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Shabd wahi, cheez alag. 1973 mein Poland ke KRAKOW shehar mein ek science sammelan hua.",
+          "pop": [
+            {
+              "word": "krakow",
+              "icon": "MapPin"
+            }
+          ],
+          "voice": "शब्द वही, चीज़ अलग। 1973 में Poland के Krakow शहर में एक science सम्मेलन हुआ।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Copernicus ke 500ve janamdin ki khushi mein. Wahan Brandon Carter naam ke scientist ki baat mein yeh shabd pehli baar aaya.",
+          "pop": [],
+          "voice": "Copernicus के 500वे जन्मदिन की ख़ुशी में। वहाँ Brandon Carter नाम के scientist की बात में यह शब्द पहली बार आया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Aur matlab kya hai?",
+          "pop": [],
+          "voice": "और मतलब क्या है?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "calm",
+          "text": "Seedha sa. Hum sirf aisa BRAHMAND dekh sakte hain, jisme hum jaise dekhne wale paida ho saken.",
+          "pop": [
+            {
+              "word": "brahmand",
+              "icon": "Telescope"
+            }
+          ],
+          "voice": "सीधा सा। हम सिर्फ़ ऐसा brahmand देख सकते हैं, जिसमें हम जैसे देखने वाले पैदा हो सकें।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "Dadi, yeh toh dimaag ghuma dene wali baat hai.",
+          "pop": [],
+          "voice": "दादी, यह तो दिमाग़ घुमा देने वाली बात है।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Soch. Agar brahmand aisa hota jisme taare hi na bante, toh koi dekhne wala bhi na hota. Sawaal kaun poochta?",
+          "pop": [],
+          "voice": "सोच। अगर brahmand ऐसा होता जिसमें तारे ही न बनते, तो कोई देखने वाला भी न होता। सवाल कौन पूछता?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "joking",
+          "text": "Aur assignment kaun likhta! Yeh principle mujhe pasand aaya.",
+          "pop": [],
+          "voice": "और assignment कौन लिखता! यह principle मुझे पसंद आया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Par dhyaan rakh. Company walon ne naam ka matlab insaan bataya. Is principle ko naam ki wajah nahi bataya.",
+          "pop": [],
+          "voice": "पर ध्यान रख। Company वालों ने नाम का मतलब इंसान बताया। इस principle को नाम की वजह नहीं बताया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Samajh gaya. Physics wala alag, company wala alag. Exam mein mix nahi karunga.",
+          "pop": [],
+          "voice": "समझ गया। Physics वाला अलग, company वाला अलग। Exam में mix नहीं करूँगा।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "warm",
+          "text": "Shabaash. Ek shabd, do duniya. Ek taraf taare, ek taraf insaan.",
+          "pop": [],
+          "voice": "शाबाश। एक शब्द, दो दुनिया। एक तरफ़ तारे, एक तरफ़ इंसान।"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "segment": "kahani_ka_sach",
+      "era": "present",
+      "setting": "chalkboard",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "Kahani ka Sach",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "playful",
+          "text": "Ab sawaal. Anthropic se pehle, naam ki list mein kis PANCHHI ka naam tha?",
+          "pop": [
+            {
+              "word": "panchhi",
+              "icon": "Feather"
+            }
+          ],
+          "voice": "अब सवाल। Anthropic से पहले, नाम की list में किस पंछी का नाम था?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "confused",
+          "text": "Kabootar? Pigeon Systems?",
+          "pop": [],
+          "voice": "कबूतर? Pigeon Systems?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "curious",
+          "text": "Ya phir Tota Technologies?",
+          "pop": [],
+          "voice": "या फिर Tota Technologies?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "teasing",
+          "text": "Dhyaan se suna hota toh pata hota. Comment mein likho. JAWAB episode ke end mein.",
+          "pop": [
+            {
+              "word": "jawab",
+              "icon": "BadgeQuestionMark"
+            }
+          ],
+          "voice": "ध्यान से सुना होता तो पता होता। Comment में लिखो। जवाब episode के end में।"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "segment": "summary",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "bunty",
+          "emotion": "proud",
+          "text": "Toh aaj ki kahani: Anthropic matlab insaan se juda. Greek ke ANTHROPOS se aaya, aur company ke liye, kahani ke beech mein insaan.",
+          "pop": [
+            {
+              "word": "anthropos",
+              "icon": "User"
+            }
+          ],
+          "voice": "तो आज की कहानी: Anthropic मतलब इंसान से जुड़ा। Greek के Anthropos से आया, और company के लिए, कहानी के बीच में इंसान।"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "segment": "cliffhanger",
+      "era": "present",
+      "setting": "aangan",
+      "chhotu": "none",
+      "camera": "static",
+      "title_card": "",
+      "name_card": null,
+      "short": false,
+      "lines": [
+        {
+          "speaker": "dadi",
+          "emotion": "smug",
+          "text": "Jawab, SPARROW. Yaani gauraiya.",
+          "pop": [
+            {
+              "word": "sparrow",
+              "icon": "Feather"
+            }
+          ],
+          "voice": "जवाब, Sparrow. यानी गौरैया।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "laughing",
+          "text": "Arre! Kabootar bhi gaya, aur mera domain bhi.",
+          "pop": [],
+          "voice": "अरे! कबूतर भी गया, और मेरा domain भी।"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "eager",
+          "text": "Aur kal?",
+          "pop": [],
+          "voice": "और कल?"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "dramatic",
+          "text": "Kal company ka PEHLA PAISA. 124 million dollar. Kisne diya, aur kyun?",
+          "pop": [
+            {
+              "word": "paisa",
+              "icon": "Coins"
+            }
+          ],
+          "pause_before": 0.6,
+          "voice": "कल company का पहला पैसा। 124 million dollar. किसने दिया, और क्यों?"
+        },
+        {
+          "speaker": "bunty",
+          "emotion": "shocked",
+          "text": "124 million! Main toh abhi domain ke paise bhi nahi de paaya.",
+          "pop": [],
+          "voice": "124 million! मैं तो अभी domain के पैसे भी नहीं दे पाया।"
+        },
+        {
+          "speaker": "dadi",
+          "emotion": "stern",
+          "text": "Pehle naam soch, paisa baad mein. Ab so ja.",
+          "pop": [],
+          "voice": "पहले नाम सोच, पैसा बाद में। अब सो जा।"
+        }
+      ]
+    }
+  ]
+}
